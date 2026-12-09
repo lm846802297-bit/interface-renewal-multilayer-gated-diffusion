@@ -137,6 +137,8 @@ The first-hit kernel is understood kernelwise: for bounded measurable \(\varphi\
 \]
 This integral is absolutely convergent for \(\operatorname{Re}s>0\), since the transition kernels are probability kernels and \(f_{j,r}\) is a first-exit subdensity. Tonelli's theorem applies to nonnegative integrands, and Fubini's theorem applies to bounded complex-valued \(\varphi\). Thus the joint kernel is the expectation of the tensor-product gate transition at the single random Brownian first-hit time. It is not obtained by multiplying separately Laplace-transformed one-gate kernels, which would integrate the gate factors over independent time variables.
 
+The transition measure \(\mathcal T_t^{(N)}(\mathbf z,\cdot)\) may have singular age components. For a gate currently in state \(g\) at age \(a\), the event of no switch over \([0,t]\) contributes an atom at \((g,a+t)\), with mass \(\mathbb P(\tau_{r,g}>a+t\mid \tau_{r,g}>a)\). Formula (3.3) retains this atom and acts directly on bounded measurable observables; no Lebesgue density in the age coordinates is assumed.
+
 ### 3.2 Source functions and restart rules
 
 Let \(U_{r,\pm}(x,s)\) denote the full resolvent from restart point \(z_{r,\pm}\) to observation point \(x\). In the finite-state matrix convention, rows index the final gate state and columns the initial gate state. Let \(P_r^C,P_r^O\) be the diagonal projections onto configurations in which gate \(r\) is closed/open. Define
@@ -188,7 +190,50 @@ Assume:
 4. closed and open interface restarts follow the rules in Section 2;
 5. \(\operatorname{Re}s>0\).
 
-Then the \(2N\) restart-source functions satisfy (3.6), with the joint age transition semigroup used for semi-Markov gates. Conversely, the unique bounded solution of this source system reconstructs the full finite-offset resolvent. For an initial point \(y\in I_j\),
+Then the \(2N\) restart-source functions satisfy (3.6) in the finite-state forward matrix convention. For general semi-Markov gates, the statement is an operator identity on bounded measurable terminal observables. Let
+\[
+\mathsf X=\bigsqcup_{j=1}^{N+1}I_j,\qquad
+\mathsf Z_N=\{C,O\}^N\times\mathbb R_+^N,\qquad
+\mathsf E=\mathsf X\times\mathsf Z_N,
+\]
+and let \(\varphi\in B_b(\mathsf E)\). Define
+\[
+(R_\epsilon(s)\varphi)(y,\mathbf z)
+=\mathbb E_{y,\mathbf z}\!\left[\int_0^\infty e^{-st}
+\varphi(X_t,\mathbf Z_t)\,dt\right].
+\]
+For each restart source, set
+\[
+u_{r,\pm}^{\varphi}(\mathbf z;s)
+=(R_\epsilon(s)\varphi)(z_{r,\pm},\mathbf z),
+\]
+and define the killed-layer contribution
+\[
+g_j^\varphi(y,\mathbf z;s)
+=\mathbb E_{y,\mathbf z}\!\left[\int_0^{T_j}e^{-st}
+\varphi(X_t,\mathbf Z_t)\,dt\right].
+\]
+Writing \(\ell(r,-)=r\) and \(\ell(r,+)=r+1\), the backward age-function source equations are
+\[
+u_{r,\pm}^{\varphi}(\cdot;s)
+=g_{\ell(r,\pm)}^\varphi(z_{r,\pm},\cdot;s)
++\sum_{q\in\partial I_{\ell(r,\pm)}}
+\mathcal K_{\ell(r,\pm),q}^{(N)}(z_{r,\pm},s)
+\mathcal B_{q,\operatorname{side}(\ell(r,\pm),q)}
+u_{q,\operatorname{side}(\ell(r,\pm),q)}^\varphi(\cdot;s).
+\]
+For \(y\in I_j\), the corresponding reconstruction is
+\[
+(R_\epsilon(s)\varphi)(y,\mathbf z)
+=g_j^\varphi(y,\mathbf z;s)
++\sum_{r\in\partial I_j}
+\left[
+\mathcal K_{j,r}^{(N)}(y,s)
+\mathcal B_{r,\operatorname{side}(j,r)}
+u_{r,\operatorname{side}(j,r)}^\varphi(\cdot;s)
+\right](\mathbf z).
+\]
+The unique bounded solution therefore determines the resolvent action for every \(\varphi\in B_b(\mathsf E)\). In the finite-state case, choosing terminal-state indicator observables recovers the matrix formulas (3.6) and (3.7). For an initial point \(y\in I_j\),
 \[
 \boxed{
 R_\epsilon(x,y;s)
@@ -230,8 +275,8 @@ converges in the source-function supremum norm and is the unique bounded solutio
 
 The contraction constant depends on fixed \(\epsilon\) and generally approaches one as \(\epsilon\downarrow0\). The theorem establishes fixed-offset well-posedness; it is not a uniform Hilbert-resolvent estimate.
 
-**Remark 3.2 (Uniqueness of the complete finite-offset resolvent).**  
-Theorem 3.1 is not only a uniqueness statement for the \(2N\) source values. For every bounded measurable terminal observable \(\varphi\) on the joint particle--gate--age state, the source solution reconstructs \(R_\epsilon(s)\varphi\) through (3.7). Hence the complete finite-offset resolvent family is uniquely determined by the killed-layer kernels and the restart rules. If two candidate transition kernels have this same resolvent for every real \(s>0\), uniqueness of the scalar Laplace transform implies equality of their transition expectations for almost every \(t\), for each initial state and bounded terminal observable. If the transition semigroups are stochastically continuous on the chosen observable class (in particular, in the usual Feller setting), this equality extends to every \(t\geq0\). Thus the Renewal construction uniquely determines the full transition kernel within the stated process class; the pointwise-in-time conclusion uses the stated stochastic-continuity condition.
+**Remark 3.2 (Determination of the transition law).**  
+Theorem 3.1 determines the Laplace transform of the transition expectation for every bounded measurable terminal observable on the joint particle--gate--age state. Uniqueness of scalar Laplace transforms therefore determines these transition expectations for almost every \(t\), for each initial state and observable; stochastic continuity gives the corresponding equality for every \(t\) on the usual Feller observable class. The age transition measures retain their no-switch atoms throughout this construction.
 
 
 
@@ -579,7 +624,7 @@ For fixed \(\epsilon>0\), the equation \((s-\mathcal A_\epsilon)u=f\) is a finit
 
 For bounded data, the edgewise \(H^2\) solution has bounded continuous edge representatives. Applying the piecewise Itô/Dynkin formula between phase changes and interface hits, the boundary conditions identify the boundary value with the conditional expectation of the restarted value. The interface contributions cancel, while phase transitions contribute \(Qu\). Thus the BVP resolvent agrees with the probabilistic resolvent on bounded data. The equality extends to the common Hilbert space by density and the resolvent bound.
 
-#### Strong convergence on the full Hilbert space
+#### Strong and operator-norm resolvent convergence on the full Hilbert space
 
 The zero-offset operator has the edgewise domain
 \[
@@ -671,6 +716,27 @@ Now take arbitrary \(f\in\mathcal H_{\rm ph}\) and set \(u_0=(s-\mathcal A_0)^{-
 \end{aligned}
 \]
 where we used the uniform estimate (5.12) and (5.15). This proves strong resolvent convergence for every \(f\in\mathcal H_{\rm ph}\) directly on the full edgewise \(H^2\) domain; no separately constructed regular graph core is required.
+
+The same estimate yields an operator-norm rate uniformly on compact subsets of the right half-plane. Since \(\|\cdot\|_{\mathcal Y_N}\) is equivalent to the graph norm of \(\mathcal A_0\), and
+\[
+\|\mathcal A_0(s-\mathcal A_0)^{-1}f\|
+\le |s|\,\|(s-\mathcal A_0)^{-1}f\|+\|f\|,
+\]
+the dissipative resolvent bound gives
+\[
+\sup_{s\in K}\|(s-\mathcal A_0)^{-1}\|_{\mathcal H_{\rm ph}\to\mathcal Y_N}
+\le C_{K,N,D,Q}
+\]
+for every compact \(K\subset\{s:\operatorname{Re}s>0\}\). Applying (5.15) to \(u_0=(s-\mathcal A_0)^{-1}f\), followed by the uniform finite-offset resolvent estimate (5.12), gives
+\[
+\boxed{
+\sup_{s\in K}
+\left\|(s-\mathcal A_\epsilon)^{-1}-(s-\mathcal A_0)^{-1}\right\|_{\mathcal L(\mathcal H_{\rm ph})}
+\le C_{K,N,D,Q}\sqrt{\epsilon}.
+}
+\tag{5.16}
+\]
+Thus the finite-phase resolvents converge in operator norm at rate \(O(\sqrt{\epsilon})\) on every such compact set.
 
 ### 5.2 Continuous-age Weibull gates
 
@@ -2670,10 +2736,11 @@ t\in\{0.1,0.25,0.5,1,2,4,8,12\}.
 \]
 For each model, the stationary product distribution of the discretized Weibull gate-age generators is used as the primary initial age law. All deterministic gate configurations with every gate age in its first age bin are also evaluated.
 
-The finite-offset values at \(\epsilon/\ell=0.01\) and \(0.005\) are both computed with Talbot degree 16. The reported zero-offset estimates use
+The finite-offset values at \(\epsilon/\ell=0.01\) and \(0.005\) are both computed with Talbot degree 16. The reported zero-offset curves are first-order Richardson numerical estimates based on
 \[
 P_j^{(0)}(t)\simeq 2P_j(t;\epsilon/\ell=0.005)-P_j(t;\epsilon/\ell=0.01).
 \]
+Their first-order offset dependence is checked independently at \(t=1\) using the same stationary initial age law and the third offset \(\epsilon/\ell=0.0025\), as reported below.
 An independent direct finite-volume evolution is obtained from the sparse joint spatial-age generator using \(\exp(tA)\) via \`scipy.sparse.linalg.expm_multiply\`. Four and eight spatial cells per layer are used for the spatial refinement check; the Renewal and FV calculations share the same upwind Weibull age generator.
 
 For the stationary product initial age law, the Richardson-extrapolated layer occupations are:
@@ -2726,6 +2793,19 @@ The numerical checks give:
 
 The age-grid refinement is reported separately. Increasing from four to six bins per gate state for N=2 and from two to three for N=3 changes the stationary-initial curves by at most \(1.56\%\) and \(1.41\%\), respectively. Across all deterministic initial gate configurations, the maximum changes are \(3.23\%\) and \(3.32\%\). An additional N=2 check at \(t=1\) gives a \(1.007\%\) change in the stationary-initial profile between six and eight age bins per state. We also refined N=3 from three to four age bins per gate state at \(t=(0.1,0.5,1,4,12)\), using the same finite offset \(\epsilon/\ell=0.01\) and Talbot degree 16 for both age grids. The stationary-initial Renewal curves change by \(1.4486\%,0.6265\%,0.5037\%,0.0870\%,5.61\times10^{-5}\%\), respectively. The maximum over the eight deterministic initial gate configurations is \(1.5986\%,3.3743\%,2.9808\%,0.2316\%,1.00\times10^{-4}\%\). Direct FV with four spatial cells per layer reproduces the same age-grid trend. Talbot degree-12/16 differences are below \(2.2\times10^{-8}\), the degree-16 mass error is below \(2.4\times10^{-11}\), and the direct-FV mass error is \(8.1\times10^{-14}\). Thus the four-bin refinement confirms the transient profiles and quantifies the remaining early-time age-discretization sensitivity. The N=3 age-grid refinement is summarized in Figure 10.
 
+A targeted third-offset check tests the first-order error law for the same time-domain observable at \(t=1\). For each \(N\), all three offsets use the same stationary product initial age law, the same initial particle position \(x_0=0.31\ell\), the primary age discretization, and Talbot degree 16. The resulting stationary-initial layer-occupation vectors are:
+
+| \(N\) | \(\epsilon/\ell\) | \(P(t=1)\) |
+|---:|---:|---|
+| 2 | 0.01 | (0.417814236, 0.326365703, 0.255820061) |
+| 2 | 0.005 | (0.417481451, 0.326900768, 0.255617781) |
+| 2 | 0.0025 | (0.417315828, 0.327166937, 0.255517235) |
+| 3 | 0.01 | (0.385569642, 0.285496250, 0.194521945, 0.134412163) |
+| 3 | 0.005 | (0.385195575, 0.285887769, 0.194730921, 0.134185735) |
+| 3 | 0.0025 | (0.385009620, 0.286082569, 0.194834734, 0.134073077) |
+
+Let \(\Delta_{01}=P(0.01)-P(0.005)\) and \(\Delta_{12}=P(0.005)-P(0.0025)\). The successive full-vector difference ratios are 2.0102 (N=2) and 2.0108 (N=3); the corresponding deepest-layer scalar ratios are 2.0118 and 2.0099. The Richardson estimates from the two adjacent offset pairs differ by \(5.69\times10^{-6}\) and \(6.31\times10^{-6}\) in relative Euclidean norm. The maximum probability-mass errors over all initial gate configurations are \(8.34\times10^{-12}\) and \(2.17\times10^{-11}\). These values verify first-order offset convergence for the selected time, initial age law, and layer-occupation observable.
+
 At \(t=12\), a second offset extrapolation using \(\epsilon/\ell=0.005\) and \(0.0025\) gives
 \[
 \begin{aligned}
@@ -2759,7 +2839,7 @@ The deepest-layer occupation is:
 | 2 | 0.188167 | 0.145725 | 0.042442 |
 | 4 | 0.242362 | 0.225249 | 0.017113 |
 
-The full four-layer occupation vectors differ by 14.1%, 19.8%, 15.9%, and 5.29% in relative Euclidean norm at these four times. The largest separation occurs around \(t=1\), where the Weibull model gives \(P_4=0.09104\), compared with \(0.05645\) for the mean-matched exponential model. The memory effect therefore changes the transient penetration profile even when the mean open and closed residence times are held fixed.
+The full four-layer occupation vectors have relative Euclidean differences of 14.1%, 19.8%, 15.9%, and 5.29% at \(t=0.5,1,2,4\), respectively; the maximum vector-level difference is 19.8% at \(t=1\). The deepest-layer absolute difference is a separate scalar metric: it peaks at \(t=2\), where \(P_4=0.188167\) for the Weibull model and \(0.145725\) for the mean-matched exponential model, giving \(0.042442\) (4.24 percentage points). At \(t=1\), the deepest-layer absolute difference is \(0.034595\). For this parameter set and the all-closed, zero-age initialization, the non-exponential residence-time law changes the transient layer-occupation profile while the mean open and closed residence times are held fixed.
 
 The numerical separation is larger than the measured discretization changes. At the same eight-cell spatial grid, increasing the Weibull age resolution from three to four bins per state changes the full occupation vector by 3.36%, 2.98%, 1.33%, and 0.231% at \(t=0.5,1,2,4\), respectively; the corresponding exponential results change by less than \(4\times10^{-13}\). Refining the spatial grid from four to eight cells per layer changes the age-four full occupation vector by at most 0.113% for the Weibull model and 0.074% for the exponential control over these times. Both models conserve total probability to better than \(4\times10^{-13}\), and all layer occupations remain positive. Figure 11 shows the deepest-layer comparison over the full sampled time window.
 
@@ -2791,11 +2871,11 @@ The plotting data files are:
 
 The Renewal construction separates spatial propagation from gate-state evolution. Its central reduction is the replacement of spatially distributed unknowns by two restart/source functions per interface. For finite \(N\), the source system couples only neighboring interfaces and is block tridiagonal after pairing the two source points at each interface.
 
-The central contribution is the finite-(N) Renewal reduction itself. Its key mechanism is the common-random-time propagation of the full collection of gate states and ages during each layer crossing; this produces an exact (2N)-source system with nearest-neighbour interface coupling. The matched-mean exponential control is a secondary physical application of this construction. At fixed mean gate times and identical initialization, it shows that the retained residence-time memory changes the N=3 deepest-layer transient profile, with a maximum 19.8% relative difference in the full layer-occupation vector over the sampled window. In the tested models, the spatial-age unknown count is reduced by factors of six for \(N=2\) and \(5.33\) for \(N=3\). The reported Renewal--FV probe discrepancy decreases approximately linearly across the sampled offsets. The measured runtime depends on the timing protocol and implementation. The corrected N=2 run shows no speedup. For N=3, the corrected direct comparison shows no speedup at the smaller age dimension and a 2.07x speedup at the larger one; a separate Block Thomas benchmark reports 1.81--2.29x.
+The central contribution is the finite-(N) Renewal reduction itself. Its key mechanism is the common-random-time propagation of the full collection of gate states and ages during each layer crossing; this produces an exact (2N)-source system with nearest-neighbour interface coupling. The matched-mean exponential control is a secondary physical application of this construction. For the tested all-closed, zero-age N=3 initialization, the full layer-occupation vector has a maximum relative Euclidean difference of 19.8% at \(t=1\), while the deepest-layer absolute difference peaks at 0.042442 at \(t=2\). In the tested models, the spatial-age unknown count is reduced by factors of six for \(N=2\) and \(5.33\) for \(N=3\). The reported Renewal--FV probe discrepancy decreases approximately linearly across the sampled offsets. The measured runtime depends on the timing protocol and implementation. The corrected N=2 run shows no speedup. For N=3, the corrected direct comparison shows no speedup at the smaller age dimension and a 2.07x speedup at the larger one; a separate Block Thomas benchmark reports 1.81--2.29x.
 
 Talbot inversion of the layer-integrated resolvent yields the time-domain layer occupations at eight sampled times. The zero-offset Richardson estimates agree with direct space-age FV evolution to within \(0.0812\%\) for N=2 and \(0.0502\%\) for N=3. The eight N=3 initial gate configurations exhibit distinct early-time penetration profiles and approach the width-proportional equilibrium. The tested age-grid refinements change stationary-initial curves by at most \(1.56\%\) for N=2 (four to six bins) and \(1.45\%\) for N=3 (three to four bins); the corresponding deterministic-initial changes reach \(3.23\%\) and \(3.37\%\). For the N=3 three-to-four-bin refinement, the maximum deterministic-initial change falls to \(0.232\%\) by \(t=4\) and below \(10^{-4}\%\) by \(t=12\), quantifying the concentration of age-discretization sensitivity in the early transient.
 
-The operator-theoretic results have distinct scopes. The finite-phase-type model has a complete uniform Hilbert-resolvent estimate and whole-space strong resolvent convergence. The continuous-age Weibull model has a stationary-age invariant measure and an \(L^2\)-contractive age semigroup. The finite-offset spatial process preserves a common triangularly depleted invariant density, and its pathwise semigroups and resolvents converge strongly after unitary identification of the offset-dependent Hilbert spaces. For continuous-age Weibull shapes \(k_{r,g}\ge1\), the zero-offset generator domain is characterized by the no-switch tensor-product generator, with the reset gain a perturbation of zero relative bound; the algebraic spatial-age sum has a common core. The finite-offset Markov realization has the corresponding core in its invariant Hilbert space. The numerical Weibull resolvent comparisons provide finite-resolution benchmarks. For the finite-phase finite-offset model, the unweighted boundary-value resolvent and the invariant-space Markov resolvent satisfy an identity-embedding intertwining. The Radon--Nikodym unitary instead produces a singular differential expression with weighted interface traces and derivative jumps. For each fixed \(\epsilon>0\), the unweighted boundary-value operator has an independent smooth generator core and generates a positive \(C_0\) semigroup on unweighted \(L^2(dx\otimes\pi)\). The forward-density renewal estimate supplies its fixed-offset Hille--Yosida bounds. The exact edge-transfer boundary matrix gives the low-frequency graph-Laplacian/capacity decomposition, compact-frequency invertibility, and high-frequency diagonal dominance. The four \(N=2\) configurations have also been expanded explicitly and independently checked against the generic edge assembly. These estimates yield a uniform sectorial resolvent bound, a semigroup bound independent of \(\epsilon\), and compact-time strong semigroup convergence to the zero-offset finite-phase process.
+The operator-theoretic results have distinct scopes. The finite-phase-type model has a complete uniform Hilbert-resolvent estimate, whole-space strong resolvent convergence, and (O(\sqrt{\epsilon})) operator-norm resolvent convergence uniformly on compact subsets of the right half-plane. The continuous-age Weibull model has a stationary-age invariant measure and an \(L^2\)-contractive age semigroup. The finite-offset spatial process preserves a common triangularly depleted invariant density, and its pathwise semigroups and resolvents converge strongly after unitary identification of the offset-dependent Hilbert spaces. For continuous-age Weibull shapes \(k_{r,g}\ge1\), the zero-offset generator domain is characterized by the no-switch tensor-product generator, with the reset gain a perturbation of zero relative bound; the algebraic spatial-age sum has a common core. The finite-offset Markov realization has the corresponding core in its invariant Hilbert space. The numerical Weibull resolvent comparisons provide finite-resolution benchmarks. For the finite-phase finite-offset model, the unweighted boundary-value resolvent and the invariant-space Markov resolvent satisfy an identity-embedding intertwining. The Radon--Nikodym unitary instead produces a singular differential expression with weighted interface traces and derivative jumps. For each fixed \(\epsilon>0\), the unweighted boundary-value operator has an independent smooth generator core and generates a positive \(C_0\) semigroup on unweighted \(L^2(dx\otimes\pi)\). The forward-density renewal estimate supplies its fixed-offset Hille--Yosida bounds. The exact edge-transfer boundary matrix gives the low-frequency graph-Laplacian/capacity decomposition, compact-frequency invertibility, and high-frequency diagonal dominance. The four \(N=2\) configurations have also been expanded explicitly and independently checked against the generic edge assembly. These estimates yield a uniform sectorial resolvent bound, a semigroup bound independent of \(\epsilon\), and compact-time strong semigroup convergence to the zero-offset finite-phase process.
 
 ## 8. Conclusion
 
@@ -2803,17 +2883,17 @@ We have studied single-particle transport through a heterogeneous layered medium
 
 The first-exit construction is the principal result of this work. It resolves the multilayer transport problem by representing each interface encounter through two restart values. For \(N\) interfaces, the resulting exact Renewal system has exactly \(2N\) source functions and couples only neighbouring interface pairs. Its defining feature is that the complete collection of gate states and ages is propagated to the same random Brownian first-passage time through the operator-valued first-hit kernel. The construction therefore gives an exact finite-interface representation of the single-particle propagator while retaining the full joint gate-state and age-state space. The layer-occupation formula and the matched-mean Weibull/exponential comparison are subsequent consequences and applications of this principal reduction.
 
-The operator analysis establishes two distinct levels of results. For finite-phase-type gates, we prove a uniform Hilbert-resolvent estimate for the finite-offset generators and strong resolvent convergence on the entire Hilbert space. For continuous-age Weibull gates, we establish the stationary-age invariant measure and the \(L^2\)-contractivity of the joint age semigroup. The zero-offset joint process preserves the product measure \(dx\,\Pi_N\), so its equilibrium particle density is uniform in space and the equilibrium occupation of layer \(j\) is \(\ell_j/L_{\rm tot}\). The finite-offset interlaced semigroup and resolvent now converge strongly to the zero-offset realization after unitary identification of the invariant Hilbert spaces. For continuous-age Weibull shapes \(k_{r,g}\ge1\), the full zero-offset generator domain is characterized by the no-switch tensor-product generator plus the reset-gain operator, and the algebraic spatial-age sum is a core. The finite-offset Markov realization has the corresponding core in its invariant Hilbert space. For finite-phase gates, the unweighted and invariant-space resolvents are connected by a bounded dense identity embedding, while their unitary identification yields a distinct singular operator. For each fixed finite offset, the unweighted boundary-value operator has a smooth generator core and generates a positive \(C_0\) semigroup on \(L^2(dx\otimes\pi)\). The boundary-matrix sectorial estimate gives a uniform semigroup bound and compact-time strong semigroup convergence to the zero-offset finite-phase process.
+The operator analysis establishes two distinct levels of results. For finite-phase-type gates, we prove a uniform Hilbert-resolvent estimate for the finite-offset generators, strong resolvent convergence on the entire Hilbert space, and operator-norm resolvent convergence at rate \(O(\sqrt{\epsilon})\) uniformly on compact subsets of the right half-plane. For continuous-age Weibull gates, we establish the stationary-age invariant measure and the \(L^2\)-contractivity of the joint age semigroup. The zero-offset joint process preserves the product measure \(dx\,\Pi_N\), so its equilibrium particle density is uniform in space and the equilibrium occupation of layer \(j\) is \(\ell_j/L_{\rm tot}\). The finite-offset interlaced semigroup and resolvent now converge strongly to the zero-offset realization after unitary identification of the invariant Hilbert spaces. For continuous-age Weibull shapes \(k_{r,g}\ge1\), the full zero-offset generator domain is characterized by the no-switch tensor-product generator plus the reset-gain operator, and the algebraic spatial-age sum is a core. The finite-offset Markov realization has the corresponding core in its invariant Hilbert space. For finite-phase gates, the unweighted and invariant-space resolvents are connected by a bounded dense identity embedding, while their unitary identification yields a distinct singular operator. For each fixed finite offset, the unweighted boundary-value operator has a smooth generator core and generates a positive \(C_0\) semigroup on \(L^2(dx\otimes\pi)\). The boundary-matrix sectorial estimate gives a uniform semigroup bound and compact-time strong semigroup convergence to the zero-offset finite-phase process.
 
 The numerical examples demonstrate the spatial reduction and the layer-resolved transport predictions in two- and three-interface Weibull media. Compared with direct space-age finite-volume discretization, the Renewal formulation reduces the tested spatial-age unknown counts by factors of \(6\) and \(5.33\). The pointwise Renewal--finite-volume discrepancy metrics are below \(0.7\%\), while the computed layer-integrated occupation resolvents agree with direct FV to within \(0.38\%\). The layer sums satisfy \(\sum_j\widehat P_j(s)=1/s\) to within \(10^{-12}\). Runtime depends on the implementation and resolution: the corrected two-interface benchmark shows no speed advantage, while the three-interface Block Thomas benchmark is faster at the higher tested age resolution.
 
-The Talbot time-domain reconstruction makes the gate-history dependence explicit. For the sampled N=2 and N=3 Weibull models, Richardson-extrapolated Renewal trajectories agree with direct space-age FV to within \(0.0812\%\) and \(0.0502\%\). The initial gate configuration changes the early-time probability transferred into deeper layers. A mean-matched exponential control further shows that non-exponential residence-time memory changes the N=3 deepest-layer occupation profile by up to 19.8% in relative norm, while age-grid refinement and spatial-grid refinement remain separately quantified.
+The Talbot time-domain reconstruction makes the gate-history dependence explicit. For the sampled N=2 and N=3 Weibull models, first-order Richardson estimates of the zero-offset Renewal trajectories agree with direct space-age FV to within \(0.0812\%\) and \(0.0502\%\). The third-offset check at \(t=1\) gives successive full-vector difference ratios of 2.0102 and 2.0108, and deepest-layer ratios of 2.0118 and 2.0099. The initial gate configuration changes the early-time probability transferred into deeper layers. In the matched-mean N=3 control, the full layer-occupation vector has a maximum sampled relative difference of 19.8% at \(t=1\); the deepest-layer absolute difference peaks separately at 0.042442 at \(t=2\). Age-grid refinement and spatial-grid refinement remain separately quantified.
 
 The results provide a probabilistic and operator-theoretic framework for analysing transport through serial collections of dynamic barriers. They make it possible to relate the diffusion time scales of the layers to the residence-time statistics of the gates and to calculate the resulting single-particle propagator through a finite system of interface sources.
 
 ## Reproducibility record
 
-The N=2 and N=3 layer-integrated and time-domain calculations are reproducible from the source, fixed inputs, native numerical arrays, machine-readable results, and provenance records in \`manuscript/code/\`, \`manuscript/figure-data/\`, and \`manuscript/provenance/\`. The time-domain reconstruction uses the fixed Talbot contour at degree 16 for the primary curves and degree 12 at selected times for the contour-order check. The two-offset Richardson estimate uses epsilon/ell=0.01 and 0.005; the t=12 equilibrium check additionally uses epsilon/ell=0.0025. Direct-FV semigroup evolution uses four and eight spatial cells per layer. Timing values for N=2 and N=3 are separate model-specific benchmarks rather than a controlled scaling curve in \(N\).
+The N=2 and N=3 layer-integrated and time-domain calculations are reproducible from the source, fixed inputs, native numerical arrays, machine-readable results, and provenance records in \`manuscript/code/\`, \`manuscript/figure-data/\`, and \`manuscript/provenance/\`. The time-domain reconstruction uses the fixed Talbot contour at degree 16 for the primary curves and degree 12 at selected times for the contour-order check. The primary time curves use first-order Richardson numerical estimates from epsilon/ell=0.01 and 0.005. The targeted t=1 offset-order check uses epsilon/ell=0.01, 0.005, and 0.0025 at degree 16; the t=12 equilibrium check additionally uses epsilon/ell=0.0025. Direct-FV semigroup evolution uses four and eight spatial cells per layer. Timing values for N=2 and N=3 are separate model-specific benchmarks rather than a controlled scaling curve in \(N\).
 
 The matched-mean Weibull/exponential control is reproducible from the self-contained scripts, fixed inputs, native FV outputs, and plotting source in \`manuscript/reproducibility_minimal/\`. The two gate laws use identical mean closed and open residence times, identical initialization, four age bins per state, and eight spatial cells per layer. The Talbot contour-node audit is stored alongside the minimal reproduction materials. The independent \(N=2\) finite-dimensional boundary-matrix check is archived in \`manuscript/verification/n2_boundary_matrix/\`, including its exact source, fixed input, native result, and SHA-256 provenance. It verifies the four gate configurations \(CC,CO,OC,OO\), the low-frequency transfer expansions, weighted symmetry, positive capacity matrices, sampled sector invertibility, and high-frequency row diagonal dominance.
 

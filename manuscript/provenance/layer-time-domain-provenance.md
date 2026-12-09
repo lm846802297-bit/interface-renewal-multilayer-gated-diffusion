@@ -94,3 +94,25 @@ N=2 at \(t=1\), \(\epsilon/\ell=0.01\), degree 16: 6-to-8 age-bin relative chang
 ## Interpretation and remaining numerical refinement
 
 The sampled time-domain profiles, Talbot-order comparison, probability conservation, positivity, and direct-FV spatial comparison pass the fixed checks. The main remaining numerical refinement is age resolution, particularly for deterministic gate-age initial conditions. This affects the precision of the transient curves and is kept distinct from the verified spatial Renewal reduction and probability-conservation identities.
+
+## Third-offset first-order convergence check
+
+The additional targeted check evaluates the stationary-initial layer-occupation vector at \(t=1\) for three offsets, \(\epsilon/\ell=0.01,0.005,0.0025\), with Talbot degree 16. Within each N model, the same discretized stationary product age law and the same initial particle position \(x_0=0.31\ell\) are used at all offsets.
+
+- N=2 (six age bins per gate state): full-vector difference ratio 2.0101516233; deepest-layer difference ratio 2.0118086113; successive Richardson-estimate relative difference \(5.6902\times10^{-6}\).
+- N=3 (three age bins per gate state): full-vector difference ratio 2.0108362053; deepest-layer difference ratio 2.0098664176; successive Richardson-estimate relative difference \(6.3110\times10^{-6}\).
+- Maximum probability-mass errors over all initial gate configurations: \(8.34\times10^{-12}\) (N=2) and \(2.17\times10^{-11}\) (N=3).
+
+The full vectors at all three offsets and all deterministic initial gate configurations are stored in offset_convergence_native.npz; the machine-readable summary is offset-convergence-results.json.
+
+Source and run fingerprints:
+- Solver Git blob SHA-1: 402088b60da07f31e37e433e4080872aa05e60e9.
+- Solver SHA-256: 8c29397ae49bb994d6e1f6b94ee36ef706de0ba6caedea49c9a12579f3f33655.
+- Runner SHA-256: 966c5975e8b83719be00e48c8ecce50e165c05dbe12073aeb64f80a7e98fe83f.
+- Input manifest SHA-256: 3ef34b95f53136126bc4b614faaacaa25345da89c8feb9e3323f3c2eb21bb91b.
+- Native JSON SHA-256: f1a6f10f12825b49bcfc6152c3ac27596a29eacaff04a39dc9773957e3416ae1.
+- Native NPZ SHA-256: 270db3af89b82ae536377af4636b2916033f3836394400ba121f414f2660d9e6.
+- Environment: Linux x86_64, Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, OpenBLAS single-threaded.
+
+All predeclared acceptance checks pass. This is a pointwise order check at the common reference time \(t=1\); it supports the first-order Richardson estimate used for the sampled curves.
+

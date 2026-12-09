@@ -1,0 +1,52 @@
+{
+  "task": "Third-offset first-order convergence check for the time-domain Renewal layer-occupation observable",
+  "source": {
+    "repository": "lm846802297-bit/interface-renewal-multilayer-gated-diffusion",
+    "branch_base": "38ff8f583e09f70de2a0a2f37a0774952498933b",
+    "solver_path": "manuscript/code/layer_time_domain.py",
+    "solver_git_blob_sha1": "402088b60da07f31e37e433e4080872aa05e60e9"
+  },
+  "geometry": "Unit interval with equal-width layers and reflecting outer boundaries.",
+  "initial_particle_position_fraction_of_first_layer": 0.31,
+  "initial_gate_age_law": "Stationary product distribution of the discretized Weibull gate-age generators.",
+  "time": 1.0,
+  "talbot_degree": 16,
+  "epsilon_over_layer_width": [0.01, 0.005, 0.0025],
+  "models": [
+    {
+      "N": 2,
+      "age_bins_per_gate_state": 6,
+      "D": [0.7, 1.2, 0.5],
+      "kC": 1.5,
+      "tauC": 0.8,
+      "kO": 1.8,
+      "tauO": 1.1,
+      "age_cutoff_multiple": 10.0
+    },
+    {
+      "N": 3,
+      "age_bins_per_gate_state": 3,
+      "D": [0.7, 1.2, 0.5, 1.0],
+      "kC": 1.4,
+      "tauC": 0.8,
+      "kO": 1.8,
+      "tauO": 1.05,
+      "age_cutoff_multiple": 8.0
+    }
+  ],
+  "observables": [
+    "Full layer-occupation vector P(t) under the stationary product initial gate-age law.",
+    "Deepest-layer component of the same vector."
+  ],
+  "acceptance": {
+    "full_vector_successive_difference_ratio": [1.8, 2.2],
+    "deepest_layer_successive_difference_ratio": [1.8, 2.2],
+    "maximum_probability_mass_error": 1e-9,
+    "successive_richardson_estimate_relative_difference": 1e-5
+  },
+  "execution": {
+    "mode": "Local Linux CPU",
+    "openblas_threads": 1,
+    "rerun_physical_transport_simulations": false
+  }
+}

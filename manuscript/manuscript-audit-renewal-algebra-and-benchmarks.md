@@ -2284,3 +2284,44 @@ The generated binary outputs, plotting sources, actual-build manifest, README, a
 Bundle SHA-256: `e5f5c588a850c3150f625f94281a4f2fc82092412812e482e028459fa5608eaa`.
 
 The bundle is attached to the current ChatGPT conversation for delivery. Its PDF/PNG binaries are not committed to the GitHub PR branch; the manifest, updated plotting sources, and provenance are committed there. Direct local Git transport remains unavailable because the container cannot resolve `github.com`.
+
+## 48. Independent pre-submission review and targeted corrections (2026-12-10)
+
+An independent researcher reviewed the integrated manuscript at commit 3cc9c4dfd6b19724796805ca9676532494389e5d. The review found the principal first-exit decomposition, operator ordering, and compression estimate in Theorems 3.1–3.2 persuasive, with no core algebraic error. It identified three focused corrections before submission: sharpen the bounded-observable statement and the novelty description; distinguish operator-norm resolvent convergence from point-source time-domain offset error; and correct the interpretation of the matched-mean memory-control percentages.
+
+### 48.1 Bounded-observable formulation and age atoms
+
+Theorem 3.1 now states the semi-Markov Renewal representation on \(B_b(\mathsf E)\), with the resolvent action, killed-layer potential, backward age-function source equations, and reconstruction formula written explicitly. The finite-state matrix equations follow by choosing terminal-state indicator observables. The first-hit kernel is treated as a measure-valued transition operator. The no-switch event is recorded as an atom at the age-shifted state, with conditional survival mass \(\mathbb P(\tau_{r,g}>a+t\mid\tau_{r,g}>a)\); no ordinary age density is assumed.
+
+The Introduction now identifies the novelty as the common-random-time propagation of all gate histories and the exact \(2N\)-source nearest-neighbour reduction for arbitrary finite \(N\). The prior multilayer Renewal and single-gate stochastic-interface comparisons remain explicit.
+
+### 48.2 Operator-norm resolvent rate
+
+The estimate in Section 5.1, together with graph-norm equivalence and the uniform resolvent bound on compact \(K\subset\{\operatorname{Re}s>0\}\), yields
+\[
+\sup_{s\in K}
+\left\|(s-\mathcal A_\epsilon)^{-1}-(s-\mathcal A_0)^{-1}\right\|_{\mathcal L(\mathcal H_{\rm ph})}
+\le C_{K,N,D,Q}\sqrt{\epsilon}.
+\]
+This is now stated as an operator-norm resolvent result for the finite-phase boundary-value realization. It is kept distinct from the point-source time-domain offset check below.
+
+### 48.3 Third-offset time-domain convergence check
+
+The targeted calculation uses the exact repository solver manuscript/code/layer_time_domain.py (Git blob 402088b60da07f31e37e433e4080872aa05e60e9) and holds fixed, within each N model, the stationary product initial gate-age law, \(x_0=0.31\ell\), the age discretization, the observation time \(t=1\), and Talbot degree 16. The offsets are \(\epsilon/\ell=0.01,0.005,0.0025\).
+
+- N=2, six age bins per gate state: full-vector successive-difference ratio 2.0101516233; deepest-layer ratio 2.0118086113; successive Richardson-estimate relative difference \(5.6902\times10^{-6}\).
+- N=3, three age bins per gate state: full-vector successive-difference ratio 2.0108362053; deepest-layer ratio 2.0098664176; successive Richardson-estimate relative difference \(6.3110\times10^{-6}\).
+- Maximum probability-mass errors over all deterministic initial gate configurations: \(8.34\times10^{-12}\) (N=2) and \(2.17\times10^{-11}\) (N=3).
+
+All predeclared acceptance checks pass. The raw arrays, input manifest, JSON summary, runner, and environment record are archived with the manuscript. No space-age finite-volume simulation or physical transport parameter scan was rerun in this targeted check.
+
+### 48.4 Matched-mean memory-control metric
+
+The manuscript now distinguishes the two reported metrics. The 19.8% maximum is the relative Euclidean difference of the full four-layer occupation vector at \(t=1\). The deepest-layer absolute difference is a separate quantity; its sampled maximum is \(0.042442\), or 4.24 percentage points, at \(t=2\). The conclusion now reports both with their corresponding observables and times, under the stated all-closed, zero-age initialization.
+
+### 48.5 Reproduction record
+
+The minimal requirements now include SymPy for the independent N=2 boundary-matrix verification. REPRODUCE.md points all 24 PDF/PNG output hashes to figure-build-manifest-20261210.json; final-figure-provenance.md remains the record of plotting-source and input-data fingerprints. The third-offset calculation is directly runnable with python manuscript/code/run_layer_time_domain_offset_convergence.py.
+
+This section supersedes the intermediate delivery status recorded in Section 47. The earlier PR #19 was merged before this dedicated-repository revision. The 24 formal PDF/PNG binaries remain a separate archive-import item.
+

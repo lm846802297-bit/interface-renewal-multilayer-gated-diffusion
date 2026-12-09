@@ -56,10 +56,16 @@ The two runner scripts regenerate the Weibull and mean-matched exponential nativ
 
 The main calculation sources are in manuscript/code/; fixed inputs, native arrays, numerical summaries, and source fingerprints are indexed in manuscript/provenance/. The plotting-only build in Section 1 intentionally reuses those archived outputs. Re-run a physical calculation only when changing an input, changing a numerical method, or testing a specific new claim; retain the exact source, input, environment, parameters, and native output hashes with the new run.
 
+The targeted third-offset time-domain convergence check is reproduced from the repository root with:
+
+    python manuscript/code/run_layer_time_domain_offset_convergence.py
+
+It evaluates the same stationary-initial layer-occupation observable at \(t=1\) for \(\epsilon/\ell=0.01,0.005,0.0025\), for N=2 (six age bins per state) and N=3 (three age bins per state), using Talbot degree 16. The input, JSON results, native NPZ arrays, and provenance are stored in manuscript/provenance/ and manuscript/reproducibility_minimal/results/.
+
 ## 5. Reproducibility layers
 
 - Scientific data: original inputs, native arrays, JSON/CSV results, and provenance.
 - Plotting source: Python scripts and their SHA-256 fingerprints.
 - Presentation: PDF/PNG figures generated from the archived data.
 
-The vector-PDF fingerprints for the intended figure set are recorded in manuscript/provenance/final-figure-provenance.md. After running the figure-only build, compare the generated files against those recorded fingerprints. A mismatch should be investigated as a plotting-source, dependency, or rendering-environment change; it does not by itself imply a change in the underlying physical calculation.
+The SHA-256 fingerprints for all 24 PDF/PNG outputs from the 2026-12-10 build are recorded in manuscript/provenance/figure-build-manifest-20261210.json. The final-figure-provenance.md file records the plotting-source and input-data fingerprints. After running the figure-only build, compare generated output files against the build manifest. A mismatch should be investigated as a plotting-source, dependency, or rendering-environment change; it does not by itself imply a change in the underlying physical calculation.

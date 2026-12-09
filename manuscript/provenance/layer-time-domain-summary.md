@@ -4,7 +4,7 @@
 
 The layer-integrated Renewal resolvent was inverted at eight discrete times using the fixed Talbot contour (degree 16). The corresponding degree-12 results provide an independent contour-order check. For each model, the inversion was carried out for the stationary product distribution of the discretized Weibull gate-age processes and for every deterministic gate configuration with each age in its first bin.
 
-The displayed values below are the first-order restart-offset Richardson estimates
+The displayed values below are first-order restart-offset Richardson numerical estimates
 \[
 P_j^{(0)}(t)\simeq 2P_j(t;\epsilon/\ell=0.005)-P_j(t;\epsilon/\ell=0.01),
 \]
@@ -57,6 +57,21 @@ P_{OOO}(4)=(0.252163,0.250900,0.249200,0.247736).
 \]
 The early-time spatial distribution therefore retains a clear dependence on the initial gate configuration, which relaxes as the gate-age process evolves.
 
+## Third-offset first-order convergence check
+
+At \(t=1\), the stationary product initial age law and \(x_0=0.31\ell\) are held fixed while the offset is reduced through \(\epsilon/\ell=0.01,0.005,0.0025\), with Talbot degree 16.
+
+| \(N\) | \(\epsilon/\ell\) | \(P(t=1)\) |
+|---:|---:|---|
+| 2 | 0.01 | (0.417814236, 0.326365703, 0.255820061) |
+| 2 | 0.005 | (0.417481451, 0.326900768, 0.255617781) |
+| 2 | 0.0025 | (0.417315828, 0.327166937, 0.255517235) |
+| 3 | 0.01 | (0.385569642, 0.285496250, 0.194521945, 0.134412163) |
+| 3 | 0.005 | (0.385195575, 0.285887769, 0.194730921, 0.134185735) |
+| 3 | 0.0025 | (0.385009620, 0.286082569, 0.194834734, 0.134073077) |
+
+The successive full-vector difference ratios are 2.0102 (N=2) and 2.0108 (N=3); the deepest-layer ratios are 2.0118 and 2.0099. The successive Richardson estimates differ by \(5.69\times10^{-6}\) and \(6.31\times10^{-6}\) in relative Euclidean norm. Maximum probability-mass errors over all initial gate configurations are \(8.34\times10^{-12}\) and \(2.17\times10^{-11}\). All predeclared acceptance checks pass.
+
 ## Zero-offset equilibrium recovery
 
 At \(t=12\), a second first-order Richardson extrapolation using \(\epsilon/\ell=0.005\) and \(0.0025\) gives:
@@ -77,4 +92,4 @@ The N=3 age-grid refinement inputs, result summary, selected raw curves, FV refe
 
 ## Final manuscript figures
 
-The ten planned figures have been generated as local vector PDFs and PNGs from the committed plotting sources and archived figure data. Figures 1-6 use plot_paper_figures_1_to_6.py; Figure 7 and the gate/diffusion diagnostic use plot_layer_occupation.py; Figures 8-9 use plot_layer_time_domain.py; Figure 10 uses plot_n3_age4_refinement.py. The exact PDF SHA-256 fingerprints and repository input blob IDs are recorded in manuscript/provenance/final-figure-provenance.md. The complete figure bundle contains the PDF/PNG outputs, plotting sources, data snapshots, and provenance.
+The eleven numbered figures have been generated as local vector PDFs and PNGs from the committed plotting sources and archived figure data. Figures 1-6 use plot_paper_figures_1_to_6.py; Figure 7 and the gate/diffusion diagnostic use plot_layer_occupation.py; Figures 8-9 use plot_layer_time_domain.py; Figure 10 uses plot_n3_age4_refinement.py; Figure 11 uses plot_memory_control.py. The 24 PDF/PNG SHA-256 fingerprints are recorded in manuscript/provenance/figure-build-manifest-20261210.json; plotting-source and input blob IDs are recorded in manuscript/provenance/final-figure-provenance.md. The complete figure bundle contains the PDF/PNG outputs, plotting sources, data snapshots, and provenance.
