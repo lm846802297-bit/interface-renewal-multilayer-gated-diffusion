@@ -1,0 +1,184 @@
+{
+  "benchmark": {
+    "weibull_cases": [
+      [
+        1,
+        0.8
+      ],
+      [
+        1.4,
+        0.8
+      ],
+      [
+        2,
+        1.1
+      ],
+      [
+        3,
+        0.9
+      ],
+      [
+        1,
+        1.5
+      ]
+    ],
+    "moment_orders": [
+      1,
+      2,
+      3
+    ],
+    "quadrature": "scipy.integrate.quad on [0,infinity], epsabs=epsrel=1e-12",
+    "formula": "integral h(a)^p Psi(a) da = k^(p-1) tau^(1-p) Gamma(p-(p-1)/k)"
+  },
+  "source_sha256": "22f32b4695813465facdd155c70a647e64c172174ee7ab9d314897e23495da59",
+  "input_manifest_sha256": "a2cfe4a893d32a89c3d0e34bc0e6669b1f545cf1e2a61e4ad2d0525bd5d86d53",
+  "runtime_environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "results": [
+    {
+      "shape": 1,
+      "scale": 0.8,
+      "moment_order": 1,
+      "analytic_integral_hazard_power_times_survival": 1,
+      "quadrature_integral": 1,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 1,
+      "scale": 0.8,
+      "moment_order": 2,
+      "analytic_integral_hazard_power_times_survival": 1.25,
+      "quadrature_integral": 1.25,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 1,
+      "scale": 0.8,
+      "moment_order": 3,
+      "analytic_integral_hazard_power_times_survival": 1.5625,
+      "quadrature_integral": 1.5625,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 1.4,
+      "scale": 0.8,
+      "moment_order": 1,
+      "analytic_integral_hazard_power_times_survival": 1,
+      "quadrature_integral": 1,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 1.4,
+      "scale": 0.8,
+      "moment_order": 2,
+      "analytic_integral_hazard_power_times_survival": 1.4699819445142537,
+      "quadrature_integral": 1.469981944514254,
+      "absolute_error": 2.220446049250313e-16,
+      "relative_error": 1.510526999387738e-16
+    },
+    {
+      "shape": 1.4,
+      "scale": 0.8,
+      "moment_order": 3,
+      "analytic_integral_hazard_power_times_survival": 2.315917720275305,
+      "quadrature_integral": 2.315917720275305,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 2,
+      "scale": 1.1,
+      "moment_order": 1,
+      "analytic_integral_hazard_power_times_survival": 1,
+      "quadrature_integral": 1,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 2,
+      "scale": 1.1,
+      "moment_order": 2,
+      "analytic_integral_hazard_power_times_survival": 1.6115702479338843,
+      "quadrature_integral": 1.6115702479338843,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 2,
+      "scale": 1.1,
+      "moment_order": 3,
+      "analytic_integral_hazard_power_times_survival": 2.828859398134331,
+      "quadrature_integral": 2.828859398134331,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 3,
+      "scale": 0.9,
+      "moment_order": 1,
+      "analytic_integral_hazard_power_times_survival": 1,
+      "quadrature_integral": 1,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 3,
+      "scale": 0.9,
+      "moment_order": 2,
+      "analytic_integral_hazard_power_times_survival": 2.469135802469136,
+      "quadrature_integral": 2.469135802469136,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 3,
+      "scale": 0.9,
+      "moment_order": 3,
+      "analytic_integral_hazard_power_times_survival": 6.858710562414266,
+      "quadrature_integral": 6.858710562414266,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 1,
+      "scale": 1.5,
+      "moment_order": 1,
+      "analytic_integral_hazard_power_times_survival": 1,
+      "quadrature_integral": 1,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 1,
+      "scale": 1.5,
+      "moment_order": 2,
+      "analytic_integral_hazard_power_times_survival": 0.6666666666666666,
+      "quadrature_integral": 0.6666666666666666,
+      "absolute_error": 0,
+      "relative_error": 0
+    },
+    {
+      "shape": 1,
+      "scale": 1.5,
+      "moment_order": 3,
+      "analytic_integral_hazard_power_times_survival": 0.4444444444444444,
+      "quadrature_integral": 0.4444444444444444,
+      "absolute_error": 0,
+      "relative_error": 0
+    }
+  ],
+  "max_absolute_error": 3.552713678800501e-15,
+  "max_relative_error": 1.887379141862766e-15,
+  "runtime_seconds": 0.006269621000683401
+}

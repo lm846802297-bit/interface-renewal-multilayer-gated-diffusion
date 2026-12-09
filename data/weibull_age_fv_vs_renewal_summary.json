@@ -1,0 +1,64 @@
+{
+  "task": "Corrected N=2 Weibull age-grid direct space-age FV versus Renewal source solver",
+  "age_bins_per_gate_state": [
+    4,
+    6
+  ],
+  "joint_age_dimensions": [
+    64,
+    144
+  ],
+  "direct_unknowns": [
+    1536,
+    3456
+  ],
+  "renewal_source_unknowns": [
+    256,
+    576
+  ],
+  "epsilon_fractions": [
+    0.04,
+    0.02,
+    0.01,
+    0.005
+  ],
+  "full_probe_errors_age4": [
+    0.026543139599442652,
+    0.012963515096117975,
+    0.0063205092961926895,
+    0.003051367107622682
+  ],
+  "full_probe_errors_age6": [
+    0.02646222387719117,
+    0.012921189163730817,
+    0.006297282131183503,
+    0.0030376522395827036
+  ],
+  "max_age_marginal_error_at_eps001": [
+    0.007218671208710527,
+    0.007269275585161372
+  ],
+  "empirical_epsilon_slopes_age4": [
+    1.03388,
+    1.03634,
+    1.05059
+  ],
+  "empirical_epsilon_slopes_age6": [
+    1.0342,
+    1.03694,
+    1.05177
+  ],
+  "max_linear_residual": 2.958874977962e-13,
+  "min_renewal_entry": 1.8835489772596306e-12,
+  "tensor_inverse_relative_error": 2.1514251483268675e-15,
+  "six_bin_three_run_direct_median_seconds": 0.3349780290000126,
+  "six_bin_three_run_renewal_median_seconds": 0.3494753920003859,
+  "six_bin_three_run_fv_over_renewal_speed_ratio": 0.9585167844940645,
+  "age_grid_4_to_6_relative_change": 0.06421388377529175,
+  "spatial_grid_6_to_8_relative_change": 0.016937593624519617,
+  "spatial_grid_8_to_10_relative_change": 0.010963256914960116,
+  "source_sha256": "05fdb16c1c190ce5502edd856b0bab64718cac53af714e580f72eb2b2904e542",
+  "input_sha256": "806c10e3f182ce4841bdc3437dc2275381710867b1c6a3e9566c5d4c91388f32",
+  "result_sha256": "e32106b7cf9c3ef9686295eeda1aa6ab3ba65454e20a912398717be06d0369f8",
+  "archive_sha256": "b5144ad2415f844c2d0eab32716e337103f24336cd4b91d1851386415aea740b"
+}

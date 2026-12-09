@@ -1,0 +1,13 @@
+{
+  "task": "N=3 independent Weibull gate joint-age factorization Monte Carlo validation",
+  "N": 3,
+  "trajectories": 500000,
+  "seed": 20261208,
+  "joint_vs_product_max_abs_difference": 0.0007309395445417033,
+  "max_difference_in_standard_errors": 1.5239319311501276,
+  "exponential_limit_kronecker_sum_max_abs_error": 2.220446049250313e-16,
+  "exponential_limit_mass_error": 1.3322676295501878e-15,
+  "runtime_seconds": 0.8152040779996241,
+  "source_sha256": "51b2f85db119db54aeba0f2dbca90c038f918532553b418a87d8c0679ff7eb05",
+  "input_sha256": "9292ecf216a07ec3a7b308d441438b839384826079761fef2c2a6eb71e928785"
+}

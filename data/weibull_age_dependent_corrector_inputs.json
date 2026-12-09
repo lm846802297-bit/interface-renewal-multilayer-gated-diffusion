@@ -1,0 +1,18 @@
+{
+  "seed": 20261208,
+  "diffusion": [1.0, 2.0],
+  "delta": 0.25,
+  "epsilon_values": [0.04, 0.02, 0.01, 0.005],
+  "age_scales": {"C": 1.4, "O": 1.7},
+  "weibull_shapes": {"C": 1.4, "O": 2.0},
+  "weibull_scales": {"C": 0.8, "O": 1.1},
+  "closed_curvature_minus": 0.6,
+  "closed_cubic_minus": 0.3,
+  "closed_curvature_plus": 0.4,
+  "closed_cubic_plus": 0.2,
+  "open_slope": 0.7,
+  "open_curvature_minus": 0.5,
+  "open_curvature_plus": -0.2,
+  "open_cubic_minus": 0.1,
+  "open_cubic_plus": -0.15
+}

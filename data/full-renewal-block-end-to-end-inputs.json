@@ -1,0 +1,10 @@
+{
+  "N_values": [2, 3, 4, 5, 6, 7, 8],
+  "epsilon_fraction": 0.01,
+  "s": 0.7,
+  "initial_position_fraction_first_layer": 0.31,
+  "probe_fraction_each_layer": 0.69,
+  "gate_model": "independent Markov gates, Weibull k=1",
+  "BLAS_threads": 1,
+  "repeats": 5
+}

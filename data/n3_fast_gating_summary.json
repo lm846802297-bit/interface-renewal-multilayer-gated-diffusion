@@ -1,0 +1,178 @@
+{
+  "benchmark": {
+    "N": 3,
+    "bounds": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "D": [
+      0.7,
+      1.2,
+      0.5,
+      1
+    ],
+    "alpha_bar": [
+      1.3,
+      0.6,
+      0.9
+    ],
+    "beta_bar": [
+      0.8,
+      1.1,
+      0.4
+    ],
+    "x0": 0.1325,
+    "gammas": [
+      64,
+      256,
+      1024,
+      4096,
+      16384
+    ],
+    "laplace_s": [
+      0.2,
+      0.7,
+      2
+    ]
+  },
+  "effective_interface": {
+    "rho": [
+      2.363931191685431,
+      0.9735230896948831,
+      4.7641620716980055
+    ],
+    "law": "Exact finite-gamma resistance R_r(s,gamma)=alpha_bar_r/(beta_bar_r*sqrt(s+gamma*lambda_r))*[coth(q_minus*L_minus)/sqrt(D_r)+chi_plus/sqrt(D_(r+1))]; rho_r/sqrt(gamma)+O_K(gamma^(-3/2))",
+    "flux": "D_r U'_minus = D_(r+1) U'_plus",
+    "permeability": "sqrt(gamma)/rho_r",
+    "global_fpt_remainder": "O_K(gamma^-1) on compact subsets of Re(s)>0"
+  },
+  "mean_first_passage": {
+    "fully_open": 0.6414776785714286,
+    "sqrt_gamma_coefficient": 4.650865896542303,
+    "interface_contributions": [
+      0.5909827979213578,
+      0.48676154484744155,
+      3.573121553773504
+    ],
+    "formula": "E[T_R]=m_open + sum_{a_r>x0} a_r rho_r / sqrt(gamma) + O(gamma^-1)",
+    "richardson": [
+      {
+        "gamma": 1024,
+        "finite_volume": 0.7868172404280127,
+        "asymptotic": 0.7868172378383755,
+        "absolute_difference": 2.5896371713685085e-9
+      },
+      {
+        "gamma": 4096,
+        "finite_volume": 0.7141474885506446,
+        "asymptotic": 0.7141474582049021,
+        "absolute_difference": 3.034574247440247e-8
+      },
+      {
+        "gamma": 16384,
+        "finite_volume": 0.6778125837358837,
+        "asymptotic": 0.6778125683881653,
+        "absolute_difference": 1.534771842948146e-8
+      }
+    ]
+  },
+  "laplace_transform": {
+    "s_0_2": {
+      "open": 0.8844462842076714,
+      "C": -0.753294388104885,
+      "relative_error_contact_model_at_gamma_16384": 0.0000028461102965008407
+    },
+    "s_0_7": {
+      "open": 0.6764080986026828,
+      "C": -1.678356585353185,
+      "relative_error_contact_model_at_gamma_16384": 0.000008029787425730049
+    },
+    "s_2": {
+      "open": 0.3946605886220415,
+      "C": -2.0105086608831146,
+      "relative_error_contact_model_at_gamma_16384": 0.000015296507204418074
+    }
+  },
+  "provenance": {
+    "source_sha256": "1a1ed8035c5917d6162e4cd32a504a5bea2cfe32b507d0bc04e4cf5ca4cfa50a",
+    "input_sha256": "cda694228ff9de2d1ed002b932bfbefe5139abc8f2527f9cddfb8cce1b98c12e",
+    "native_json_sha256": "feb7990a6b95b8c5a4aeb7f267a84a74a489b86a98a98ee8073f020d16fb06b6",
+    "compressed_json_sha256": "6ea1f7fe57e2cefeaf4c87a1fd656f271033b5af3e979ad31d497d3e05871787",
+    "platform": "Linux 6.18.64 x86_64 glibc 2.41",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "runtime_seconds": 14.257545169999503,
+    "repository_source_git_blob": "9fb51f1a80979965d1e268b404fa5ee5f2a5739d"
+  },
+  "remainder_scan": {
+    "method": "Second-order Richardson extrapolation in the finite-volume mesh, then gamma times the residual after subtracting the first-order transform expansion",
+    "rows": [
+      {
+        "s": 0.2,
+        "values": [
+          {
+            "gamma": 1024,
+            "residual_times_gamma": 0.5620248595,
+            "relative_error": 0.000637529
+          },
+          {
+            "gamma": 4096,
+            "residual_times_gamma": 0.5677409517,
+            "relative_error": 0.000158832
+          },
+          {
+            "gamma": 16384,
+            "residual_times_gamma": 0.5706501465,
+            "relative_error": 0.000039644
+          }
+        ]
+      },
+      {
+        "s": 0.7,
+        "values": [
+          {
+            "gamma": 1024,
+            "residual_times_gamma": 3.4358179514,
+            "relative_error": 0.005377418
+          },
+          {
+            "gamma": 4096,
+            "residual_times_gamma": 3.541409359,
+            "relative_error": 0.001329781
+          },
+          {
+            "gamma": 16384,
+            "residual_times_gamma": 3.5966424445,
+            "relative_error": 0.000330956
+          }
+        ]
+      },
+      {
+        "s": 2,
+        "values": [
+          {
+            "gamma": 1024,
+            "residual_times_gamma": 7.6761055273,
+            "relative_error": 0.022590324
+          },
+          {
+            "gamma": 4096,
+            "residual_times_gamma": 8.1301139512,
+            "relative_error": 0.005464311
+          },
+          {
+            "gamma": 16384,
+            "residual_times_gamma": 8.3775849818,
+            "relative_error": 0.001349314
+          }
+        ]
+      }
+    ],
+    "max_residual_times_gamma": 8.3775849818
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "benchmark": {
+    "model": "one interface, two layers, Erlang-2 gate, finite-offset nonlocal boundary rows",
+    "layer_lengths": [
+      0.5,
+      0.5
+    ],
+    "diffusivities": [
+      1,
+      2
+    ],
+    "erlang_phase_rates": {
+      "closed": 1.3,
+      "open": 0.8
+    },
+    "laplace_parameter_s": 1,
+    "grid_nodes_per_layer_intervals": 100,
+    "epsilon_values": [
+      0.1,
+      0.05,
+      0.025,
+      0.01
+    ],
+    "grid_refinement_intervals": [
+      50,
+      100,
+      200,
+      400
+    ],
+    "grid_refinement_epsilon": 0.05,
+    "finite_difference": "second-order centered interior; second-order one-sided reflecting outer endpoints; exact grid-aligned nonlocal interface sampling",
+    "norm": "discrete L2 weighted by layer mesh width and stationary Erlang phase probabilities"
+  },
+  "source_sha256": "44ff5471ae397206b20e3f3882284521ab4e6c7097d04181cbe06b506b19e3be",
+  "input_manifest_sha256": "5de5660c5b20af9dda625d03dad863fd6e5859c1c0057696cbbbbdb96262e7c5",
+  "runtime_environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "results": [
+    {
+      "epsilon": 0.1,
+      "grid_spacing": 0.005,
+      "nodes_per_layer": 101,
+      "unknowns": 792,
+      "largest_singular_value_of_discrete_resolvent": 1.033510752842443,
+      "max_real_eigenvalue_of_discrete_generator": -3.901515706043176e-11,
+      "stationary_phase_weights": [
+        0.19047619047619047,
+        0.19047619047619047,
+        0.3095238095238095,
+        0.30952380952380953
+      ]
+    },
+    {
+      "epsilon": 0.05,
+      "grid_spacing": 0.005,
+      "nodes_per_layer": 101,
+      "unknowns": 792,
+      "largest_singular_value_of_discrete_resolvent": 1.015933004265229,
+      "max_real_eigenvalue_of_discrete_generator": 1.1854432421723672e-11,
+      "stationary_phase_weights": [
+        0.19047619047619047,
+        0.19047619047619047,
+        0.3095238095238095,
+        0.30952380952380953
+      ]
+    },
+    {
+      "epsilon": 0.025,
+      "grid_spacing": 0.005,
+      "nodes_per_layer": 101,
+      "unknowns": 792,
+      "largest_singular_value_of_discrete_resolvent": 1.0073874658573558,
+      "max_real_eigenvalue_of_discrete_generator": -5.53370682609966e-11,
+      "stationary_phase_weights": [
+        0.19047619047619047,
+        0.19047619047619047,
+        0.3095238095238095,
+        0.30952380952380953
+      ]
+    },
+    {
+      "epsilon": 0.01,
+      "grid_spacing": 0.005,
+      "nodes_per_layer": 101,
+      "unknowns": 792,
+      "largest_singular_value_of_discrete_resolvent": 1.0025176424152158,
+      "max_real_eigenvalue_of_discrete_generator": -3.552713678800501e-12,
+      "stationary_phase_weights": [
+        0.19047619047619047,
+        0.19047619047619047,
+        0.3095238095238095,
+        0.30952380952380953
+      ]
+    }
+  ],
+  "grid_refinement": [
+    {
+      "epsilon": 0.05,
+      "grid_spacing": 0.01,
+      "nodes_per_layer": 51,
+      "unknowns": 392,
+      "largest_singular_value_of_discrete_resolvent": 1.0150654908830616,
+      "max_real_eigenvalue_of_discrete_generator": 1.8388936004362183e-12,
+      "stationary_phase_weights": [
+        0.19047619047619047,
+        0.19047619047619047,
+        0.3095238095238095,
+        0.30952380952380953
+      ]
+    },
+    {
+      "epsilon": 0.05,
+      "grid_spacing": 0.005,
+      "nodes_per_layer": 101,
+      "unknowns": 792,
+      "largest_singular_value_of_discrete_resolvent": 1.015933004265242,
+      "max_real_eigenvalue_of_discrete_generator": 1.1854432421723672e-11,
+      "stationary_phase_weights": [
+        0.19047619047619047,
+        0.19047619047619047,
+        0.3095238095238095,
+        0.30952380952380953
+      ]
+    },
+    {
+      "epsilon": 0.05,
+      "grid_spacing": 0.0025,
+      "nodes_per_layer": 201,
+      "unknowns": 1592,
+      "largest_singular_value_of_discrete_resolvent": 1.0164012223240868,
+      "max_real_eigenvalue_of_discrete_generator": null,
+      "stationary_phase_weights": [
+        0.19047619047619047,
+        0.19047619047619047,
+        0.3095238095238095,
+        0.30952380952380953
+      ]
+    },
+    {
+      "epsilon": 0.05,
+      "grid_spacing": 0.00125,
+      "nodes_per_layer": 401,
+      "unknowns": 3192,
+      "largest_singular_value_of_discrete_resolvent": 1.016644213750935,
+      "max_real_eigenvalue_of_discrete_generator": null,
+      "stationary_phase_weights": [
+        0.19047619047619047,
+        0.19047619047619047,
+        0.3095238095238095,
+        0.30952380952380953
+      ]
+    }
+  ],
+  "runtime_seconds": 2.8205255689972546
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Finite-offset Renewal-FV probe discrepancy",
+  "x": [
+    0.04,
+    0.02,
+    0.01,
+    0.005
+  ],
+  "x_label": "epsilon / ell",
+  "y_label": "Archived relative discrepancy",
+  "N2_weibull": {
+    "age_bins_per_gate_state": [
+      4,
+      6
+    ],
+    "values": [
+      [
+        0.026543,
+        0.012964,
+        0.006320509,
+        0.003051
+      ],
+      [
+        0.026462,
+        0.012921,
+        0.0062973,
+        0.003038
+      ]
+    ],
+    "metric": "stacked three-probe Frobenius relative discrepancy; exact normalization recovered from corrected source"
+  },
+  "N3_weibull": {
+    "age_bins_per_gate_state": [
+      2,
+      3
+    ],
+    "values": [
+      [
+        0.028161299285316084,
+        0.013749548112757637,
+        0.006708945406925666,
+        0.0032399372713498944
+      ],
+      [
+        0.02810479617539431,
+        0.013724264104771178,
+        0.006699350134099055,
+        0.003238074157463032
+      ]
+    ],
+    "metric": "stacked four-probe full-resolvent Frobenius relative discrepancy; same numerator, denominator, and gate-age matrix aggregation as N2 Weibull"
+  },
+  "note": "N2 and N3 use the same stacked full-resolvent relative Frobenius definition. Probe counts and locations follow the layer geometry: three probes for N2 and four probes for N3. The archived values and epsilon scans are unchanged."
+}

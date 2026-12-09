@@ -1,0 +1,148 @@
+{
+  "benchmark": {
+    "x0": 0.1725,
+    "probe_points": [
+      0.1,
+      0.3,
+      0.5,
+      0.6,
+      0.8,
+      0.9
+    ],
+    "finite_volume_steps": [
+      0.01,
+      0.005,
+      0.0025,
+      0.00125
+    ],
+    "epsilon_values": [
+      0.01,
+      0.005,
+      0.0025,
+      0.00125
+    ],
+    "laplace_s": 0.7,
+    "layer_bounds": [
+      [
+        0.0,
+        0.4
+      ],
+      [
+        0.4,
+        0.7
+      ],
+      [
+        0.7,
+        1.0
+      ]
+    ],
+    "diffusivities": [
+      0.7,
+      1.2,
+      0.5
+    ],
+    "gate_state_order": [
+      "CC",
+      "CO",
+      "OC",
+      "OO"
+    ],
+    "finite_volume_interface_rule": "harmonic Fick conductance if open; zero conductance if closed",
+    "initial_gate_states_checked": "all four basis states"
+  },
+  "provenance": {
+    "source_sha256": "b5c9eb4035b29ff07c10bcc4b804f95d34f60109716a85797e1ac7c72d35aa2d",
+    "renewal_dependency_sha256": "9fb4e7f8022473857aa943c108c330bd8794a4a6378c72d42276fb89c6bab98c",
+    "input_sha256": "36aa63cea254db99e881de8f9f80b4d85033c676cd21f12c96eccf5de823c81a",
+    "run_date": "2026-12-07",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "finite_volume_refinement": [
+    {
+      "h": 0.01,
+      "max_probe_relative_difference_from_finest": 3.143267790588973e-05,
+      "max_mass_conservation_residual": 1.6162626792493029e-12,
+      "minimum_resolvent_entry": 0.05242183344019151,
+      "generator_column_sum_residual": 1.8189894035458565e-12
+    },
+    {
+      "h": 0.005,
+      "max_probe_relative_difference_from_finest": 4.684006903319487e-06,
+      "max_mass_conservation_residual": 7.451594896679126e-12,
+      "minimum_resolvent_entry": 0.05242347653435321,
+      "generator_column_sum_residual": 7.275957614183426e-12
+    },
+    {
+      "h": 0.0025,
+      "max_probe_relative_difference_from_finest": 1.8038533371005337e-06,
+      "max_mass_conservation_residual": 3.0665248118566524e-11,
+      "minimum_resolvent_entry": 0.05242388936251391,
+      "generator_column_sum_residual": 2.9103830456733704e-11
+    },
+    {
+      "h": 0.00125,
+      "max_probe_relative_difference_from_finest": 0.0,
+      "max_mass_conservation_residual": 1.1936784893862296e-10,
+      "minimum_resolvent_entry": 0.052423992082615875,
+      "generator_column_sum_residual": 1.1641532182693481e-10
+    }
+  ],
+  "renewal_to_finite_volume": [
+    {
+      "epsilon": 0.01,
+      "relative_frobenius_errors_at_probes": [
+        0.014184671095603922,
+        0.015582580969432314,
+        0.02153557142557262,
+        0.022153129995905876,
+        0.021731665077833195,
+        0.021695539026586413
+      ],
+      "max_relative_error": 0.022153129995905876
+    },
+    {
+      "epsilon": 0.005,
+      "relative_frobenius_errors_at_probes": [
+        0.007029703629261192,
+        0.0077226436787123905,
+        0.010652659967497808,
+        0.010957915290015172,
+        0.010749482749617362,
+        0.010731840600586871
+      ],
+      "max_relative_error": 0.010957915290015172
+    },
+    {
+      "epsilon": 0.0025,
+      "relative_frobenius_errors_at_probes": [
+        0.0034992317527932897,
+        0.0038442079742384097,
+        0.005297886541171447,
+        0.005449645103254877,
+        0.005346020816938141,
+        0.005337303748453476
+      ],
+      "max_relative_error": 0.005449645103254877
+    },
+    {
+      "epsilon": 0.00125,
+      "relative_frobenius_errors_at_probes": [
+        0.0017455609523056698,
+        0.001917668445251389,
+        0.0026417741900813985,
+        0.0027174354975984965,
+        0.0026658160509609964,
+        0.0026614842683866046
+      ],
+      "max_relative_error": 0.0027174354975984965
+    }
+  ],
+  "runtime_seconds": 0.20473345400000653,
+  "status": "INDEPENDENT_FV_CROSSCHECK_AT_FIXED_LAPLACE_S; RESOLVENT_LIMIT_SUPPORTED_NUMERICALLY_NOT_PROVED"
+}

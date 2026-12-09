@@ -1,0 +1,118 @@
+{
+  "benchmark": {
+    "model": "single internal interface, alternating semi-Markov Weibull gate",
+    "initial_state": 0,
+    "initial_age": 0.25,
+    "weibull_scales": [0.8, 1.1],
+    "weibull_shapes": [1.6, 2.1],
+    "final_time": 3.0,
+    "nonmarkov_grid_steps": [0.0005, 0.00025],
+    "exponential_rates_C_to_O_O_to_C": [1.3, 0.7],
+    "exponential_limit_time": 2.5,
+    "monte_carlo_trajectories": 250000,
+    "monte_carlo_seed": 20261208,
+    "first_hit_parameters": {
+      "left_layer": {
+        "length": 0.4,
+        "diffusivity": 0.7,
+        "start_distance_from_interface": 0.15,
+        "laplace_s": 0.9,
+        "transform": 0.9418954312568468
+      },
+      "right_layer": {
+        "length": 0.6,
+        "diffusivity": 1.2,
+        "start_distance_from_interface": 0.2,
+        "laplace_s": 0.9,
+        "transform": 0.9319348485239892
+      }
+    }
+  },
+  "source_sha256": "3d92af19357e00f85c54ab3d264e61072b0aee3e1c01b6b73ecd6b09e849aa91",
+  "input_sha256": "32a6834cf3bd9217c951c81cfda81df1c592217b1071a32f3780f16106eeddbd",
+  "runtime_environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "nonmarkov_weibull_path_expansion": {
+    "coarse": {
+      "state_masses": [0.42050183064255386, 0.579495102698028],
+      "total_mass": 0.9999969333405818,
+      "mass_defect": 3.066659418182738e-06,
+      "no_switch_mass": 9.469109738354943e-05,
+      "grid_steps": 6000,
+      "dt": 0.0005,
+      "max_switches": 40
+    },
+    "fine": {
+      "state_masses": [0.4205025415946055, 0.5794964517545181],
+      "total_mass": 0.9999989933491236,
+      "mass_defect": 1.0066508764339233e-06,
+      "no_switch_mass": 9.469109738354943e-05,
+      "grid_steps": 12000,
+      "dt": 0.00025,
+      "max_switches": 40
+    },
+    "monte_carlo": {
+      "trajectories": 250000,
+      "seed": 20261208,
+      "state_probabilities": [0.42066, 0.57934],
+      "standard_errors": [0.000987330065175775, 0.000987330065175775]
+    },
+    "fine_vs_mc_absolute_errors": [0.00015745840539449496, 0.00015645175451817206]
+  },
+  "exponential_markov_limit": {
+    "coarse": {
+      "rates_C_to_O": 1.3,
+      "rates_O_to_C": 0.7,
+      "initial_state": 0,
+      "renewal_state_probabilities": [0.3543796921326374, 0.6456203719973669],
+      "ctmc_expm_probabilities": [0.3543796655494057, 0.6456203344505943],
+      "absolute_errors": [2.6583231726995393e-08, 3.754677257994388e-08],
+      "max_absolute_error": 3.754677257994388e-08,
+      "renewal_mass_defect": -6.413000441796157e-08,
+      "dt": 0.0005
+    },
+    "fine": {
+      "rates_C_to_O": 1.3,
+      "rates_O_to_C": 0.7,
+      "initial_state": 0,
+      "renewal_state_probabilities": [0.3543796721952132, 0.6456203438372873],
+      "ctmc_expm_probabilities": [0.3543796655494057, 0.6456203344505943],
+      "absolute_errors": [6.645807515415214e-09, 9.386692978452515e-09],
+      "max_absolute_error": 9.386692978452515e-09,
+      "renewal_mass_defect": -1.6032500438356578e-08,
+      "dt": 0.00025
+    }
+  },
+  "stationary_age_distribution": {
+    "sojourn_means": [0.7172594240452784, 0.9742629753162544],
+    "cycle_mean": 1.6915223993615327,
+    "stationary_state_probabilities": [0.4240318805804812, 0.5759681194195189],
+    "stationary_age_density_masses": [0.4240318805804812, 0.5759681194195189],
+    "age_zero_inflow_each_state": [0.5911834217373955, 0.5911834217373955],
+    "normalization": 1.0
+  },
+  "diffusion_first_hit_laplace_checks": {
+    "left_layer": {
+      "length": 0.4,
+      "diffusivity": 0.7,
+      "start_distance_from_interface": 0.15,
+      "laplace_s": 0.9,
+      "transform": 0.9418954312568468
+    },
+    "right_layer": {
+      "length": 0.6,
+      "diffusivity": 1.2,
+      "start_distance_from_interface": 0.2,
+      "laplace_s": 0.9,
+      "transform": 0.9319348485239892
+    }
+  },
+  "runtime_seconds": 0.25720641600128147
+}

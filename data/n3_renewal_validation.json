@@ -1,0 +1,173 @@
+{
+  "benchmark": {
+    "N": 3,
+    "bounds": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "diffusivities": [
+      0.7,
+      1.2,
+      0.5,
+      1.0
+    ],
+    "alpha": [
+      1.3,
+      0.6,
+      0.9
+    ],
+    "beta": [
+      0.8,
+      1.1,
+      0.4
+    ],
+    "laplace_s": 0.7,
+    "gate_state_order": [
+      "CCC",
+      "CCO",
+      "COC",
+      "COO",
+      "OCC",
+      "OCO",
+      "OOC",
+      "OOO"
+    ],
+    "epsilon_values": [
+      0.02,
+      0.01
+    ],
+    "full_vs_reduced_probe_points": [
+      0.1,
+      0.33,
+      0.6,
+      0.9
+    ],
+    "mass_initial_position": 0.1325,
+    "quadrature_order_per_smooth_segment": 24
+  },
+  "provenance": {
+    "source_sha256": "5f83fad5c21c2ea6e8810a64eca18c806993f9d91aabbc2e5ff0fba9d181faa3",
+    "input_sha256": "5124df0ded577dae778f4b82af70cde5fdd88defb364cc5cfddc81804106d337",
+    "run_date": "2026-12-07",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "generator": {
+    "column_sums": [
+      -2.220446049250313e-16,
+      -2.220446049250313e-16,
+      3.3306690738754696e-16,
+      2.220446049250313e-16,
+      -2.220446049250313e-16,
+      -2.220446049250313e-16,
+      2.220446049250313e-16,
+      2.220446049250313e-16
+    ],
+    "eigenvalues": [
+      -5.1,
+      -3.799999999999999,
+      -3.4000000000000004,
+      -3.000000000000004,
+      -2.1000000000000045,
+      -1.6999999999999995,
+      -1.2999999999999992,
+      0.0
+    ],
+    "spectral_projector_sum_error": 5.551115123125783e-17,
+    "spectral_reconstruction_error": 1.609823385706477e-15
+  },
+  "full_vs_reduced": [
+    {
+      "epsilon": 0.02,
+      "x": 0.1,
+      "max_source_matrix_abs_difference": 6.744604874597826e-15,
+      "full_384_condition_number": 519.9706586425684
+    },
+    {
+      "epsilon": 0.02,
+      "x": 0.33,
+      "max_source_matrix_abs_difference": 6.480926906249351e-15,
+      "full_384_condition_number": 519.9706586425684
+    },
+    {
+      "epsilon": 0.02,
+      "x": 0.6,
+      "max_source_matrix_abs_difference": 7.28583859910259e-15,
+      "full_384_condition_number": 519.9706586425684
+    },
+    {
+      "epsilon": 0.02,
+      "x": 0.9,
+      "max_source_matrix_abs_difference": 7.015221736850208e-15,
+      "full_384_condition_number": 519.9706586425684
+    },
+    {
+      "epsilon": 0.01,
+      "x": 0.1,
+      "max_source_matrix_abs_difference": 1.2156942119645464e-14,
+      "full_384_condition_number": 1003.588135378856
+    },
+    {
+      "epsilon": 0.01,
+      "x": 0.33,
+      "max_source_matrix_abs_difference": 6.405986852087153e-14,
+      "full_384_condition_number": 1003.588135378856
+    },
+    {
+      "epsilon": 0.01,
+      "x": 0.6,
+      "max_source_matrix_abs_difference": 6.4698246760031e-14,
+      "full_384_condition_number": 1003.588135378856
+    },
+    {
+      "epsilon": 0.01,
+      "x": 0.9,
+      "max_source_matrix_abs_difference": 2.5077162568720723e-14,
+      "full_384_condition_number": 1003.588135378856
+    }
+  ],
+  "mass_and_positivity": [
+    {
+      "epsilon": 0.02,
+      "mass_by_initial_gate_state": [
+        1.4285714285714115,
+        1.428571428571404,
+        1.4285714285714197,
+        1.4285714285714,
+        1.4285714285713853,
+        1.4285714285713684,
+        1.4285714285714137,
+        1.4285714285713849
+      ],
+      "mass_residual": 6.017408793468348e-14,
+      "minimum_resolvent_entry": 3.118807475921229e-05,
+      "reduced_system_condition_number": 519.9706586425258
+    },
+    {
+      "epsilon": 0.01,
+      "mass_by_initial_gate_state": [
+        1.4285714285713962,
+        1.4285714285714106,
+        1.4285714285714155,
+        1.4285714285714157,
+        1.4285714285713094,
+        1.428571428571337,
+        1.4285714285713447,
+        1.4285714285713806
+      ],
+      "mass_residual": 1.192379528447418e-13,
+      "minimum_resolvent_entry": 3.0193206185850603e-05,
+      "reduced_system_condition_number": 1003.5881353787529
+    }
+  ],
+  "runtime_seconds": 0.7654346090000672,
+  "status": "N3_FULL_VS_REDUCED_AND_FINITE_EPSILON_MASS_CHECKS"
+}

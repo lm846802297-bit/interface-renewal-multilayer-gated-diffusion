@@ -1,0 +1,53 @@
+{
+  "acceptance": "At every fixed-Talbot quadrature node, the block interface source system is solved and checked for relative residual <1e-10 and contracted gate-age mass-identity residual <1e-10. Degree-12/16 comparison is a quadrature-order stability check, not a pole-location proof.",
+  "checks": [
+    {
+      "N": 2,
+      "age_bins_per_gate_state": 6,
+      "time": 0.1,
+      "degree": 16,
+      "node_count": 16,
+      "node_real_min": -947.6311689338627,
+      "node_real_max": 64,
+      "node_imag_abs_max": 188.49555921538757,
+      "max_source_residual": 5.6716266842948515e-15,
+      "max_mass_identity_residual": 3.029564307160424e-17
+    },
+    {
+      "N": 2,
+      "age_bins_per_gate_state": 6,
+      "time": 12,
+      "degree": 16,
+      "node_count": 16,
+      "node_real_min": -7.896926407782189,
+      "node_real_max": 0.5333333333333333,
+      "node_imag_abs_max": 1.5707963267948966,
+      "max_source_residual": 2.1568087851018245e-13,
+      "max_mass_identity_residual": 7.16388182381726e-13
+    },
+    {
+      "N": 3,
+      "age_bins_per_gate_state": 3,
+      "time": 0.1,
+      "degree": 16,
+      "node_count": 16,
+      "node_real_min": -947.6311689338627,
+      "node_real_max": 64,
+      "node_imag_abs_max": 188.49555921538757,
+      "max_source_residual": 7.844846560274664e-15,
+      "max_mass_identity_residual": 1.160666873978433e-16
+    },
+    {
+      "N": 3,
+      "age_bins_per_gate_state": 3,
+      "time": 12,
+      "degree": 16,
+      "node_count": 16,
+      "node_real_min": -7.896926407782189,
+      "node_real_max": 0.5333333333333333,
+      "node_imag_abs_max": 1.5707963267948966,
+      "max_source_residual": 3.6928766684137565e-13,
+      "max_mass_identity_residual": 2.62129730764552e-12
+    }
+  ]
+}

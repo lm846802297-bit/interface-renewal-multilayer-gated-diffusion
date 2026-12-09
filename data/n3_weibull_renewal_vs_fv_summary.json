@@ -1,0 +1,73 @@
+{
+  "task": "Corrected N=3 Weibull age-grid direct space-age FV versus Renewal source-point solver",
+  "age_bins_per_gate_state": [
+    2,
+    3
+  ],
+  "joint_age_dimensions": [
+    64,
+    216
+  ],
+  "direct_unknowns": [
+    2048,
+    6912
+  ],
+  "renewal_source_unknowns": [
+    384,
+    1296
+  ],
+  "direct_median_seconds": [
+    0.12044000100013363,
+    1.5207704559998092
+  ],
+  "renewal_median_seconds": [
+    0.19621758999983285,
+    0.7336689069998101
+  ],
+  "fv_over_renewal_speed_ratio": [
+    0.6138083797698067,
+    2.0728293668852493
+  ],
+  "relative_resolvent_error": [
+    0.006708945406925666,
+    0.006699350134099055
+  ],
+  "min_renewal_entry": [
+    0.0000022867794539659045,
+    1.6441830570048286e-9
+  ],
+  "max_linear_residual": 1.869058128563183e-13,
+  "epsilon_fractions": [
+    0.04,
+    0.02,
+    0.01,
+    0.005
+  ],
+  "epsilon_errors_age2": [
+    0.028161299285316084,
+    0.013749548112757637,
+    0.006708945406925666,
+    0.0032399372713498944
+  ],
+  "epsilon_errors_age3": [
+    0.02810479617539431,
+    0.013724264104771178,
+    0.006699350134099055,
+    0.003238074157463032
+  ],
+  "epsilon_slopes_age2": [
+    1.03433,
+    1.03523,
+    1.05012
+  ],
+  "epsilon_slopes_age3": [
+    1.03409,
+    1.03464,
+    1.04889
+  ],
+  "source_sha256": "c18f8c7a698177272c755b57d368fe66f03f0b2449b468abeed2648e4008ed80",
+  "input_sha256": "a6e8c279a1a08477d26e9db2f21849e0398bcec7fee63c3c6f54e3d9bfed6212",
+  "result_sha256": "1087676e668586db371ffe899e6f918cb705941483992987407a6cd623b49c42",
+  "epsilon_scan_sha256": "41663bd9a5f4689509e06d4e2fdde350998261c1ca84529ae4aca9a3ef6e126a",
+  "archive_sha256": "d46dcd5b663af8cc45f565f5736b6e28a23043091bdbc710b670252c74c35189"
+}

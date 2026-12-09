@@ -1,0 +1,71 @@
+{
+  "schema": "weibull-finite-offset-weighted-energy-validation-v1",
+  "input_sha256": "ffbc3e95fe652dbdfacf4db4bc58aed4d87be82ecdc1a104d75a79f89c88e9dd",
+  "source_sha256": "21b29b6ccab97fe8e30074ceb8ff857a14bc9ce16913c2e91ae13227f8f2240a",
+  "seed": 20261208,
+  "runtime_environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "kernel": "6.18.64",
+    "machine": "x86_64",
+    "cpu_model": "Intel Xeon Platinum 8573C",
+    "visible_cpu_count": 5,
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "hardware": "CPU"
+  },
+  "fixed_inputs": {
+    "seed": 20261208,
+    "geometry": {
+      "layer_lengths": [0.83, 1.07, 0.94, 1.21],
+      "diffusion_coefficients": [1.0, 2.0, 0.7, 1.5]
+    },
+    "epsilon_values": [0.04, 0.02, 0.01, 0.005],
+    "boundary_identity_trials": 10000,
+    "norm_bridge_trials_per_epsilon_per_layer": 2500,
+    "boundary_corrector_trials_per_epsilon": 2500,
+    "quadrature_order": 180,
+    "weibull_eta": 0.4,
+    "weibull_cases": [
+      {"k": 1.0, "tau": 0.8},
+      {"k": 1.4, "tau": 0.8},
+      {"k": 2.0, "tau": 1.1},
+      {"k": 3.0, "tau": 0.9}
+    ]
+  },
+  "boundary_identities": {
+    "trials": 10000,
+    "max_closed_boundary_residual": 0.0,
+    "max_open_energy_identity_residual": 4.547473508864641e-13,
+    "max_invariant_measure_boundary_residual": 3.66205343881779e-15
+  },
+  "weighted_to_unweighted_norm_bridge": {
+    "trials_per_epsilon_per_layer": 2500,
+    "epsilon_values": [0.04, 0.02, 0.01, 0.005],
+    "inequality": "integral |v|^2 <= 5 integral q_epsilon |v|^2 + 4 epsilon^2 integral q_epsilon |v_prime|^2",
+    "maximum_observed_lhs_over_rhs": 0.2615009609404722,
+    "worst_case": {"epsilon": 0.04, "layer": 3, "trial": 1732, "ratio": 0.2615009609404722}
+  },
+  "boundary_corrector_scaling": {
+    "trials_per_epsilon": 2500,
+    "epsilon_values": [0.04, 0.02, 0.01, 0.005],
+    "max_closed_residual_over_epsilon_squared": 1.953451033118725,
+    "max_open_residual_over_epsilon_squared": 1.627664385600025,
+    "max_closed_corrector_profile_coefficient": 1.955797050922418,
+    "max_open_corrector_profile_coefficient": 4.977959594277498,
+    "max_closed_corrected_boundary_residual": 2.168404344971009e-19,
+    "max_open_corrected_boundary_residual": 2.168404344971009e-19,
+    "corrector_profile": "chi(s)=s*(1-(s/delta)^2)^3 for |s|<delta"
+  },
+  "weibull_exponentially_tilted_hazard_moments": {
+    "eta": 0.4,
+    "cases": [
+      {"k": 1.0, "tau": 0.8, "numeric": 1.9531250000000002, "analytic": 1.9531249999999996, "abs_error": 6.661338147750939e-16, "quad_error_estimate": 4.3157180221638014e-13},
+      {"k": 1.4, "tau": 0.8, "numeric": 5.095312178678481, "analytic": 5.095312178678478, "abs_error": 2.6645352591003757e-15, "quad_error_estimate": 1.9273471707492718e-13},
+      {"k": 2.0, "tau": 1.1, "numeric": 10.672085240079225, "analytic": 10.672085240079225, "abs_error": 0.0, "quad_error_estimate": 3.704668631203874e-13},
+      {"k": 3.0, "tau": 0.9, "numeric": 1240.3628765940146, "analytic": 1240.3628765940148, "abs_error": 2.2737367544323206e-13, "quad_error_estimate": 3.072535681790108e-11}
+    ],
+    "max_abs_error": 2.2737367544323206e-13
+  },
+  "runtime_seconds": 22.285026864999963
+}

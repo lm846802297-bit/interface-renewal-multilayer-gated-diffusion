@@ -1,0 +1,51 @@
+{
+  "task": "Layer-integrated Laplace occupation from the existing finite-offset Renewal source system",
+  "definition": "Laplace transforms of layer occupation probabilities for fixed initial particle position and specified initial gate-age law.",
+  "source_sha256": "446735f7c8bd323d00df5fdbf4ea0a467e7578092efadf74641af135e0cfcb6c",
+  "input_sha256": "0823f81cab44461bcf7d61255f0a3919355fbcde0f78be9ccfd59876593386e7",
+  "native_result_sha256": "5de09c9b27aa49ffd189ed687aad09ca5a68c1216ac35a9e7c942373d238a22b",
+  "environment": {"platform": "Linux-6.18.64-x86_64-with-glibc2.41", "python": "3.13.5", "numpy": "2.3.5", "scipy": "1.17.0", "cpu": "Intel Xeon Platinum 8573C", "visible_cpus": 5},
+  "integrated_Green_analytic_vs_quadrature_max_relative_error": {"N2": 5.553175542768251e-11, "N3": 5.3156893447324e-11},
+  "age_grid_refinement": {
+    "N2": {"renewal_relative_change_4_to_6_bins": 0.005735210991910783, "direct_FV_relative_change_4_to_6_bins": 0.005719964456237288},
+    "N3": {"renewal_relative_change_2_to_3_bins": 0.0034149870149280336, "direct_FV_relative_change_2_to_3_bins": 0.003430208990066382}
+  },
+  "gate_diffusion_timescale_ratios": {
+    "N2": {"layer_width": 0.3333333333333333, "mean_closed_residence": 0.7221962343607469, "mean_open_residence": 0.9782154056974341, "Theta_closed_by_layer": [4.549836276472705, 7.799719331096067, 3.249883054623361], "Theta_open_by_layer": [6.162757055893835, 10.564726381532289, 4.401969325638454]},
+    "N3": {"layer_width": 0.25, "mean_closed_residence": 0.7291386717105395, "mean_open_residence": 0.9337510690748235, "Theta_closed_by_layer": [8.166353123158041, 13.999462496842357, 5.833109373684316, 11.666218747368632], "Theta_open_by_layer": [10.458011973638023, 17.92802052623661, 7.470008552598588, 14.940017105197176]}
+  },
+  "cases": [
+    {
+      "N": 2, "age_bins_per_gate_state": 6, "initial_mode": "stationary_gate_age", "s": 0.7, "epsilon_over_layer_width": 0.01,
+      "renewal_Phat": [0.6764926849667628, 0.4296137594553867, 0.32246498414953884],
+      "direct_FV_Phat": [0.6759434776222368, 0.43090793909948477, 0.3217200118496387],
+      "renewal_discounted_shares": [0.47354487947673396, 0.3007296316187707, 0.22572548890467717],
+      "direct_FV_discounted_shares": [0.47316043433556576, 0.3016355573696393, 0.2252040082947471],
+      "relative_layer_discrepancies": [0.0008125048361409728, 0.003003378510042417, 0.0023155920442036117],
+      "renewal_sum": 1.4285714285716884, "direct_FV_sum": 1.4285714285713604, "expected_sum_1_over_s": 1.4285714285714286,
+      "renewal_source_residual": 1.4250529375815384e-13, "renewal_mass_row_error": 4.476419235288631e-13, "direct_FV_mass_row_error": 9.747758156208874e-14,
+      "renewal_source_factor_dimension": 576, "direct_FV_unknowns": 3456
+    },
+    {
+      "N": 2, "age_bins_per_gate_state": 6, "initial_mode": "original_N2_gate_state_OC_age_bins_00", "s": 0.7, "epsilon_over_layer_width": 0.01,
+      "renewal_Phat": [0.6178637081050055, 0.49658491251022274, 0.3141228079565222],
+      "direct_FV_Phat": [0.6171052607084728, 0.49800116929504196, 0.3134649985678332],
+      "renewal_discounted_shares": [0.4325045956735038, 0.3476094387571559, 0.21988596556956552],
+      "direct_FV_discounted_shares": [0.43197368249593093, 0.34860081850652935, 0.21942549899748323],
+      "relative_layer_discrepancies": [0.001229040562159353, 0.0028438824487581667, 0.002098509854989856],
+      "renewal_sum": 1.4285714285717503, "direct_FV_sum": 1.428571428571348, "expected_sum_1_over_s": 1.4285714285714286,
+      "renewal_source_residual": 1.4250529375815384e-13, "renewal_mass_row_error": 4.476419235288631e-13, "direct_FV_mass_row_error": 9.747758156208874e-14
+    },
+    {
+      "N": 3, "age_bins_per_gate_state": 3, "initial_mode": "stationary_gate_age", "s": 0.8, "epsilon_over_layer_width": 0.01,
+      "renewal_Phat": [0.5631812202119915, 0.3256634144216412, 0.2091743796137903, 0.15198098575302707],
+      "direct_FV_Phat": [0.5625780052916947, 0.32650680703380236, 0.20950139955906963, 0.15141378811532924],
+      "renewal_discounted_shares": [0.4505449761695932, 0.260530731537313, 0.16733950369103223, 0.12158478860242167],
+      "direct_FV_discounted_shares": [0.45006240423335575, 0.2612054456270419, 0.16760111964725571, 0.1211310304922634],
+      "relative_layer_discrepancies": [0.001072233387410937, 0.0025830781900784056, 0.0015609439648976396, 0.0037460104839712877],
+      "renewal_sum": 1.25000000000045, "direct_FV_sum": 1.2499999999998959, "expected_sum_1_over_s": 1.25,
+      "renewal_source_residual": 2.0014306205289852e-13, "renewal_mass_row_error": 1.6611156894441592e-12, "direct_FV_mass_row_error": 1.5831780331154732e-13,
+      "renewal_source_factor_dimension": 1296, "direct_FV_unknowns": 6912
+    }
+  ]
+}

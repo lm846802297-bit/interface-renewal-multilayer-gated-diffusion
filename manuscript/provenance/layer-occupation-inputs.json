@@ -1,0 +1,55 @@
+{
+  "task": "Layer-integrated Laplace occupation post-processing for corrected N2 and N3 Weibull Renewal benchmarks",
+  "geometry": {
+    "total_length": 1.0,
+    "layers_equal_width": true,
+    "layer_width": "1/(N+1)",
+    "outer_boundaries": "reflecting"
+  },
+  "common": {
+    "epsilon_fraction_of_layer_width": 0.01,
+    "cells_per_layer_direct_FV": 8,
+    "initial_position_fraction_of_first_layer": 0.31,
+    "initial_gate_age_distribution": "product of stationary distributions of the discrete upwind Weibull age generator",
+    "final_gate_age_observable": "constant-one vector",
+    "occupation_definition": "P_hat_j(s) = integral_0^infinity exp(-s t) P_j(t) dt"
+  },
+  "N2": {
+    "N": 2,
+    "diffusion": [0.7, 1.2, 0.5],
+    "k_C": 1.5,
+    "tau_C": 0.8,
+    "k_O": 1.8,
+    "tau_O": 1.1,
+    "s": 0.7,
+    "age_bins_per_gate_state": [4, 6],
+    "age_cutoff_multiple_of_max_tau": 10.0,
+    "additional_initial_condition_check": {
+      "gate_states": ["O", "C"],
+      "age_bins": [0, 0]
+    }
+  },
+  "N3": {
+    "N": 3,
+    "diffusion": [0.7, 1.2, 0.5, 1.0],
+    "k_C": 1.4,
+    "tau_C": 0.8,
+    "k_O": 1.8,
+    "tau_O": 1.05,
+    "s": 0.8,
+    "age_bins_per_gate_state": [2, 3],
+    "age_cutoff_multiple_of_max_tau": 8.0
+  },
+  "method": {
+    "renewal": "Integrate the killed Green kernel over each observation layer, solve the same 2N source system with one integrated RHS per layer, reconstruct the full layer-integrated resolvent, and contract with the initial gate-age distribution.",
+    "direct_FV": "Solve the full space-age finite-volume resolvent and integrate the solution over spatial cells in each layer.",
+    "independent_checks": [
+      "Renewal and direct-FV layer sums equal 1/s",
+      "row-wise total-mass identity equals 1/s for all initial gate-age columns",
+      "positivity of layer-integrated resolvent matrices",
+      "source-system residual",
+      "analytic integrated Green formula against adaptive quadrature",
+      "age-grid comparison between the two archived age resolutions"
+    ]
+  }
+}

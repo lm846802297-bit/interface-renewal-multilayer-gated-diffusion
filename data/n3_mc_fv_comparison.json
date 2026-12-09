@@ -1,0 +1,88 @@
+{
+  "benchmark": {
+    "N": 3,
+    "h": 0.0625,
+    "TMAX": 12.0,
+    "ntraj_per_initial_gate": 5000,
+    "seed": 20261207,
+    "x0": 0.1325,
+    "s": 0.7,
+    "bounds": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "D": [
+      0.7,
+      1.2,
+      0.5,
+      1.0
+    ],
+    "alpha": [
+      1.3,
+      0.6,
+      0.9
+    ],
+    "beta": [
+      0.8,
+      1.1,
+      0.4
+    ],
+    "gate_order": [
+      "CCC",
+      "CCO",
+      "COC",
+      "COO",
+      "OCC",
+      "OCO",
+      "OOC",
+      "OOO"
+    ]
+  },
+  "provenance": {
+    "python_source_sha256": "54541474ed486f345f6ba8bbc489c66c9ba97eca82a0aa670d0309790d2ba6cc",
+    "cpp_source_sha256": "5ba18eb768f435d36b9f3e22fe0cffdc75a78022d688ee0b4e736f5b43ff7d0e",
+    "raw_mc_csv_sha256": "d87a712a3bc0cbd107058d03db6b23e86db973788da189589258e148bb50c696",
+    "input_sha256": "8ca3201d284a4b85c2bf013ca0b2ff399482e69334d5192f7f63e01a807ac2b0",
+    "run_date": "2026-12-07",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "compiler": "g++ -O3 -std=c++17 -march=native"
+  },
+  "finite_volume": {
+    "fv_mass_residual": 5.084821452783217e-14,
+    "fv_minimum": 0.012135647132508642,
+    "fv_generator_colsum_residual": 8.526512829121202e-14
+  },
+  "monte_carlo": {
+    "relative_frobenius_error_vs_fv": 0.017354744244398375,
+    "maximum_absolute_entry_error": 0.030283645013049032,
+    "mean_absolute_z_score": 0.7728894098756673,
+    "median_absolute_z_score": 0.6535924909306183,
+    "fraction_entries_within_2_standard_errors": 0.955078125,
+    "minimum_mc_entry": 0.01224950314035502,
+    "minimum_standard_error": 0.000829769632891628,
+    "integrated_mass_by_initial_gate_state": [
+      1.4282501895368873,
+      1.4282501895368878,
+      1.4282501895368884,
+      1.4282501895368875,
+      1.4282501895368875,
+      1.4282501895368878,
+      1.428250189536888,
+      1.4282501895368866
+    ],
+    "finite_time_mass_target": 1.4282501895368875,
+    "analytic_tail_mass_after_TMAX": 0.0003212390345412123,
+    "max_mass_residual_vs_finite_time_target": 8.881784197001252e-16
+  },
+  "runtime_seconds": 0.012818524000067555,
+  "status": "INDEPENDENT_GILLESPIE_CTMC_CHECK_OF_FINITE_VOLUME_SWITCHING_DIFFUSION"
+}

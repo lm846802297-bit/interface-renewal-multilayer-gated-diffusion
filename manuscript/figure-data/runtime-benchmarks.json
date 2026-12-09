@@ -1,0 +1,17 @@
+{
+  "N2_corrected_three_run": {
+    "age_dimension":144,
+    "FV_median_seconds":0.334978029,
+    "Renewal_median_seconds":0.349475392,
+    "FV_over_Renewal":0.9585168
+  },
+  "N3_corrected_renewal_FV_three_run": [
+    {"age_dimension":64,"FV_median_seconds":0.120440001,"Renewal_median_seconds":0.196217590,"FV_over_Renewal":0.61380838},
+    {"age_dimension":216,"FV_median_seconds":1.520770456,"Renewal_median_seconds":0.733668907,"FV_over_Renewal":2.07282937}
+  ],
+  "N3_separate_block_thomas_three_run": [
+    {"age_dimension":64,"FV_median_seconds":0.076508065,"Renewal_block_thomas_median_seconds":0.042309695,"FV_over_Renewal":1.80828685},
+    {"age_dimension":216,"FV_median_seconds":0.860098208,"Renewal_block_thomas_median_seconds":0.375311253,"FV_over_Renewal":2.29169310}
+  ],
+  "note": "Separate timing protocols; do not combine N3 timing records into a single matched comparison."
+}

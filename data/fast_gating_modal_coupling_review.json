@@ -1,0 +1,108 @@
+{
+  "benchmark": {
+    "N": 2,
+    "bounds": [
+      0.0,
+      0.3333333333333333,
+      0.6666666666666666,
+      1.0
+    ],
+    "D": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "alpha_bar": [
+      1.3,
+      0.6
+    ],
+    "beta_bar": [
+      0.8,
+      1.1
+    ],
+    "laplace_s": 0.7,
+    "initial_position": 0.1,
+    "gammas": [
+      1.0,
+      4.0,
+      16.0,
+      64.0,
+      256.0
+    ],
+    "outer_boundary": {
+      "left": "reflecting",
+      "right": "absorbing"
+    },
+    "comparison": "full 24x24 backward BVP vs decoupled local-resistance surrogate"
+  },
+  "source_sha256": "ee6bf9d551f96912332ac829876ee2ac8e35fa3bbadbdf735e704575ff1e9619",
+  "input_sha256": "779f086f2895bcfb8dc96119586edc00ef825b3d5c81d616fa4a49565c1472d3",
+  "runtime_environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "runtime_seconds": 0.05522113000006357,
+  "results": [
+    {
+      "gamma": 1.0,
+      "full_backward_bvp_stationary_average": 0.3805532326538943,
+      "local_resistance_surrogate": 0.32491529291577864,
+      "absolute_difference": 0.05563793973811565,
+      "full_bvp_linear_residual_inf": 2.220446049250313e-16,
+      "local_resistances": [
+        3.8359794799523637,
+        0.9085859994368847
+      ]
+    },
+    {
+      "gamma": 4.0,
+      "full_backward_bvp_stationary_average": 0.5173631760476071,
+      "local_resistance_surrogate": 0.5002489252183084,
+      "absolute_difference": 0.017114250829298627,
+      "full_bvp_linear_residual_inf": 3.3306690738754696e-16,
+      "local_resistances": [
+        1.4103270746320784,
+        0.41957067729960384
+      ]
+    },
+    {
+      "gamma": 16.0,
+      "full_backward_bvp_stationary_average": 0.6127521504939006,
+      "local_resistance_surrogate": 0.6112150071342687,
+      "absolute_difference": 0.001537143359631954,
+      "full_bvp_linear_residual_inf": 5.329070518200751e-15,
+      "local_resistances": [
+        0.5777542464077629,
+        0.20689280185431524
+      ]
+    },
+    {
+      "gamma": 64.0,
+      "full_backward_bvp_stationary_average": 0.6679016452711746,
+      "local_resistance_surrogate": 0.6678799813541166,
+      "absolute_difference": 2.166391705793469e-05,
+      "full_bvp_linear_residual_inf": 5.684341886080802e-14,
+      "local_resistances": [
+        0.27985318941831777,
+        0.10425148713402224
+      ]
+    },
+    {
+      "gamma": 256.0,
+      "full_backward_bvp_stationary_average": 0.6986266776102397,
+      "local_resistance_surrogate": 0.6986266693470823,
+      "absolute_difference": 8.263157380561381e-09,
+      "full_bvp_linear_residual_inf": 2.9103830456733704e-11,
+      "local_resistances": [
+        0.1400784532295129,
+        0.052251062541007774
+      ]
+    }
+  ],
+  "interpretation": "The local-resistance transfer model is not an exact finite-gamma reduction for N=2. Its discrepancy from the full backward BVP decreases rapidly with gamma, consistent with a local large-gamma approximation. This check does not prove a general asymptotic remainder theorem."
+}

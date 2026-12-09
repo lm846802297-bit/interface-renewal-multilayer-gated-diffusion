@@ -1,6 +1,6 @@
 # Interface Renewal for Multilayer Diffusion with Stochastic Gates
 
-This repository contains the research programme and manuscript for exact single-particle transport through heterogeneous multilayer media with independently switching Markov and semi-Markov interfaces.
+This public repository contains the integrated research programme and manuscript for exact single-particle transport through heterogeneous multilayer media with independently switching Markov and semi-Markov interfaces.
 
 ## Scientific question
 
@@ -22,13 +22,10 @@ The research develops:
 
 ## Manuscript
 
-The authoritative manuscript source is:
-
 - [Main manuscript](manuscript/interface-renewal-multilayer-gated-diffusion-draft.md)
 - [Mathematical and numerical audit record](manuscript/manuscript-audit-renewal-algebra-and-benchmarks.md)
+- [Earlier Weibull application chapter](manuscript/weibull-application-chapter-draft.md)
 - [Reproduction guide](manuscript/REPRODUCE.md)
-
-The manuscript is maintained as source, together with the numerical evidence and proof records. The latest integrated source was migrated from the merged PR #19 revision of the original research repository.
 
 ## Repository structure
 
@@ -37,8 +34,8 @@ The manuscript is maintained as source, together with the numerical evidence and
 - data/: native numerical results and fixed validation inputs.
 - provenance/: source/data fingerprints, run environments and numerical acceptance records.
 - topics/: detailed derivations and research notes supporting the manuscript's main theorems.
-- artifacts/: archived solver packages from the N-interface and Weibull benchmark studies.
-- history/: source-branch snapshots and earlier topic revisions used during consolidation.
+- artifacts/: archived solver-package index; binary archives are listed in the migration manifest.
+- history/: selected earlier versions of key research notes.
 
 ## Reproduction
 
@@ -50,22 +47,14 @@ bash manuscript/plotting/generate_all_figures.sh
 python manuscript/verification/n2_boundary_matrix/verify_n2_boundary_matrix.py
 ~~~
 
-The figure-only build uses archived data and does not rerun the physical transport simulations. Numerical solvers should be rerun only when changing an input, method or scientific claim.
+The figure-only build uses archived data and does not rerun the physical transport simulations. The PDF/PNG outputs are indexed by SHA-256 in manuscript/provenance/figure-build-manifest-20261210.json. Their original archive fingerprint and individual output hashes are recorded in manuscript/figures/README.md.
 
-## Provenance and migration
+## Provenance
 
 The original research source was lm846802297-bit/physics-research-incubator. The integrated manuscript revision was merged through PR #19 at commit:
 
 7adf35a5d94ae7a50208b0191817c24d8d7240ef
 
-The source branch snapshots and their exact commit identifiers are recorded in provenance/source-branch-snapshots.json. File-level source blob identifiers and migration checks are recorded in provenance/migration-manifest.json.
+The source branch snapshots are recorded in provenance/source-branch-snapshots.json. The file-level migration record is provenance/migration-manifest.json. The exact source-branch selection is documented in provenance/migration-plan.json.
 
-The original 2026-12-10 figure archive has SHA-256:
-
-e5f5c588a850c3150f625f94281a4f2fc82092412812e482e028459fa5608eaa
-
-The PDF/PNG assets are tracked as a distinct binary-migration item; their individual output hashes are preserved in manuscript/provenance/figure-build-manifest-20261210.json.
-
-## Research and review status
-
-The integrated manuscript and its supporting research records are archived here for independent scholarly review. Please use GitHub Issues or Pull Requests for corrections so that mathematical, numerical and manuscript changes remain traceable.
+No physical transport simulations were rerun during migration.

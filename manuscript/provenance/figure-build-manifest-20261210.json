@@ -1,0 +1,235 @@
+{
+  "task": "plot-only reproduction of the eleven numbered manuscript figures",
+  "github_snapshot_commit": "c6432790526cbf1e9f18f1319aeeb2731bd759f0",
+  "physical_transport_simulations_rerun": false,
+  "figure_count": 11,
+  "pdf_count": 11,
+  "png_count": 11,
+  "additional_diagnostic_count": 1,
+  "execution": {
+    "timestamp_utc": "2026-12-09T17:27:25Z",
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cpu": "Architecture:                            x86_64\nCPU(s):                                  5\nModel name:                              AMD EPYC 9V74 80-Core Processor\nThread(s) per core:                      1\nCore(s) per socket:                      5\nSocket(s):                               1",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "command": "bash manuscript/plotting/generate_all_figures.sh"
+  },
+  "plotting_sources": [
+    {
+      "path": "manuscript/plotting/generate_all_figures.sh",
+      "bytes": 2485,
+      "sha256": "40b97eb614150a38b5030c15e3c3f9df07d6c9e9541cef80f65a97370fbca366",
+      "git_blob_sha1": "9c5d77e21abfcaff7749e31b9c8e3fb45a665ff1"
+    },
+    {
+      "path": "manuscript/plotting/plot_paper_figures_1_to_6.py",
+      "bytes": 6941,
+      "sha256": "7b25d6e816ec809f32837ff5d324462faeee76103872e4396f4cb2b81b3f9fcf",
+      "git_blob_sha1": "0068b96714ae56636c1a20009a41aaa5065a19bf"
+    },
+    {
+      "path": "manuscript/plotting/plot_layer_occupation.py",
+      "bytes": 2055,
+      "sha256": "14891f9889e987747c6d51e2de201dd8c0b95ec3a346d25dadbaf5a6f4ddec83",
+      "git_blob_sha1": "f569520714873657cf1dd8b6f4abc3b8d4bbeaab"
+    },
+    {
+      "path": "manuscript/plotting/plot_layer_time_domain.py",
+      "bytes": 2352,
+      "sha256": "c04971505c4993ef6a7e27333f006fefd1b580899dcc78af0559d0639611781e",
+      "git_blob_sha1": "fc462a774974169a63e9f697590f2e6407c582d0"
+    },
+    {
+      "path": "manuscript/plotting/plot_n3_age4_refinement.py",
+      "bytes": 2015,
+      "sha256": "1d3d8c5694eefc0c8a5919190637fd7830e7dabb4011d16c8f0ed48dd1d1970e",
+      "git_blob_sha1": "258919f1e9631a81fd6911205b72683f90d17e61"
+    },
+    {
+      "path": "manuscript/reproducibility_minimal/plot_memory_control.py",
+      "bytes": 2550,
+      "sha256": "98b4bfd564f2d9b527d2f57b7c07d2a6a1df68314bb389efb14ebbc148922a33",
+      "git_blob_sha1": "b4397dd9372920d53207a8bf0998e16e5f1db7de"
+    }
+  ],
+  "archived_inputs": [
+    {
+      "path": "manuscript/figure-data/spatial-age-unknown-counts.json",
+      "bytes": 477,
+      "sha256": "2f72f70a201e4dab05526b1f017b15506e4b57da4002fde1bb6169a7a7d8bd9e",
+      "git_blob_sha1": "b7f0b24ba73ff7a03161490ebeb460446d00212e"
+    },
+    {
+      "path": "manuscript/figure-data/finite-offset-discrepancy.json",
+      "bytes": 1364,
+      "sha256": "c48a9b4a01af440f2b7785803b978ab2dc5e599692f5bc9f530d1fa94e8d3456",
+      "git_blob_sha1": "16df42930d15fa3bab17d6dbfce98193e15b9bcb"
+    },
+    {
+      "path": "manuscript/figure-data/runtime-benchmarks.json",
+      "bytes": 895,
+      "sha256": "d6a5960bcc03dc987827362825812dd68375b6492e9a856f76d23509c5b79d26",
+      "git_blob_sha1": "607c42899217a70b9ff207b5360b7a53b4137242"
+    },
+    {
+      "path": "manuscript/figure-data/stationary-gate-physics.json",
+      "bytes": 5330,
+      "sha256": "60e1bdff9da6263ee724f2785ff0598b92ff992fd41fe1bc34524c767c2d3757",
+      "git_blob_sha1": "6878a4adc808e741a1a1f6557729bb307609b821"
+    },
+    {
+      "path": "manuscript/figure-data/layer-occupation-laplace.json",
+      "bytes": 1684,
+      "sha256": "74e1a12c32de1f473e6e8bce24dd3828515b9ce675f906052ff7287d143243ad",
+      "git_blob_sha1": "0c4a0b38834cc76e58f42c474bdb759d603043b9"
+    },
+    {
+      "path": "manuscript/figure-data/layer-time-domain-curve-data.json",
+      "bytes": 7272,
+      "sha256": "c387d50e8971eea5468ed0bb49b4ae8d3e7238e060e9e4b5b628cade64f8317a",
+      "git_blob_sha1": "6881a0fb905007380ac20dbfb094d39bcc707d53"
+    },
+    {
+      "path": "manuscript/figure-data/n3-age4-refinement.csv",
+      "bytes": 3204,
+      "sha256": "1e17d1374c70326c6b07ca5917cce4679600b544981cdec2a52fee208395b5ac",
+      "git_blob_sha1": "01f883dfd605dee45c5fd9ec2d839f6d0e1d8422"
+    },
+    {
+      "path": "manuscript/reproducibility_minimal/results/memory_control_weibull_age4_fv8_full.json",
+      "bytes": 1286,
+      "sha256": "8e5d44e66e5bdf46bca15df570d70c46754830108b3b55df675dafecc0aa98e5",
+      "git_blob_sha1": "afe098d40d8dc36066b8518976d976a6010fbd88"
+    },
+    {
+      "path": "manuscript/reproducibility_minimal/results/memory_control_exp_age4_fv8_full.json",
+      "bytes": 1308,
+      "sha256": "1eb23a5284116a3c60c1495d4dc72c6fc67e86ade2c5ceb43915bdbef707a72d",
+      "git_blob_sha1": "c4157782efce745c9ed53224bbdedd6ae0eb644b"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "manuscript/figures/figure01_renewal_architecture.pdf",
+      "bytes": 16498,
+      "sha256": "cc89ffbd912f31fb8b83e9872d2cd986257215052ed47461601b836100cde34f"
+    },
+    {
+      "path": "manuscript/figures/figure01_renewal_architecture.png",
+      "bytes": 83651,
+      "sha256": "9ded0ea025f6413c31399f7207d45e05733fcbd28718c227b78ee3d0402fe05f"
+    },
+    {
+      "path": "manuscript/figures/figure02_spatial_age_unknown_counts.pdf",
+      "bytes": 14718,
+      "sha256": "ef4f337d597faf0b7750753e9132899a642ec691ca7c289c1998e14d6ec922b1"
+    },
+    {
+      "path": "manuscript/figures/figure02_spatial_age_unknown_counts.png",
+      "bytes": 108753,
+      "sha256": "8b78cfa53d84dbe4000b143c885603669c415ae23a357bdeab60dc2156b0dc17"
+    },
+    {
+      "path": "manuscript/figures/figure03_finite_offset_discrepancy.pdf",
+      "bytes": 20244,
+      "sha256": "85eabfb39d1d4df8b6cb3f11869fba7b9ce3cee1c16761a49907cfb944a84f49"
+    },
+    {
+      "path": "manuscript/figures/figure03_finite_offset_discrepancy.png",
+      "bytes": 169096,
+      "sha256": "e19d0fd5d16060d8be6a4aaea0c0997e20f76c6319c92d4cedb74c867d480979"
+    },
+    {
+      "path": "manuscript/figures/figure04_runtime_benchmarks.pdf",
+      "bytes": 17551,
+      "sha256": "d8b7af6f147fcc0303e236bd786d38822c9cb532d65b160decf168859fb036eb"
+    },
+    {
+      "path": "manuscript/figures/figure04_runtime_benchmarks.png",
+      "bytes": 175422,
+      "sha256": "e1c292c245a170ebaecd4ca41f936c1fb3e13bfbb1e333e8e77b7a3b7efc200f"
+    },
+    {
+      "path": "manuscript/figures/figure05_stationary_gate_configurations.pdf",
+      "bytes": 12985,
+      "sha256": "aec152cf2ef26681323a3c7e976657d0a7041efd98f1714e0de636c726ebd7b2"
+    },
+    {
+      "path": "manuscript/figures/figure05_stationary_gate_configurations.png",
+      "bytes": 94311,
+      "sha256": "3a89d0727ca7ddeeafca33befe9eb7c94fb66687bc8ff3d1336e94e0bdae72ca"
+    },
+    {
+      "path": "manuscript/figures/figure06_interface_restart_statistics.pdf",
+      "bytes": 16140,
+      "sha256": "c9ddf87d4e228f49f78c5fbd473d34471d1a1112eaae9f920c09321e71933357"
+    },
+    {
+      "path": "manuscript/figures/figure06_interface_restart_statistics.png",
+      "bytes": 107052,
+      "sha256": "9f830110d8e9d4c81f36a18a2b71227551969ca3a8fb8fca0544ba3adc12337b"
+    },
+    {
+      "path": "manuscript/figures/layer_occupation_shares.pdf",
+      "bytes": 21219,
+      "sha256": "c54c4f1cea6f61774a2a0384f8ccc94678fb34731bda83dafd35a54317222738"
+    },
+    {
+      "path": "manuscript/figures/layer_occupation_shares.png",
+      "bytes": 111423,
+      "sha256": "bff5a249b4020a93f9b5eea0daaf510b8323de54ee8eb1d04ae6c1d3fb7ff7aa"
+    },
+    {
+      "path": "manuscript/figures/transient_layer_occupation.pdf",
+      "bytes": 23292,
+      "sha256": "2af598ec3422b982de6faa7aadd161a93bdc79602cb48954c203ba20facb3069"
+    },
+    {
+      "path": "manuscript/figures/transient_layer_occupation.png",
+      "bytes": 168947,
+      "sha256": "8ee981ad032bec24bf57ec8068aa9b2beddbbd3f454504db215765fce4535c0a"
+    },
+    {
+      "path": "manuscript/figures/n3_initial_gate_configuration.pdf",
+      "bytes": 18915,
+      "sha256": "c4887bfc897d98ff34118ff33ff4b16f01e46d5e37f730af9ca901d132333e38"
+    },
+    {
+      "path": "manuscript/figures/n3_initial_gate_configuration.png",
+      "bytes": 82966,
+      "sha256": "7ce5bf45ed3c76347b6871e50b411087cbc6be0ca90421dd249cb7c2bf331196"
+    },
+    {
+      "path": "manuscript/figures/n3_age4_convergence.pdf",
+      "bytes": 24100,
+      "sha256": "ac479b25c977da3a003526cff6955a68e2f006883fbec9f410094fd9da4ca985"
+    },
+    {
+      "path": "manuscript/figures/n3_age4_convergence.png",
+      "bytes": 335723,
+      "sha256": "b2f7b16926781f913d8abe706d85462652d85251f9adae97fec7507c58c468a4"
+    },
+    {
+      "path": "manuscript/figures/figure11_weibull_vs_exponential_memory.pdf",
+      "bytes": 21963,
+      "sha256": "6f2f20b9f7efe963b3c81e9f622d83a4e852e9b6fcfd8f134b5619cc2b7449cf"
+    },
+    {
+      "path": "manuscript/figures/figure11_weibull_vs_exponential_memory.png",
+      "bytes": 161924,
+      "sha256": "ac968987f31833cdf94143d19b5ad6efd1d783838f2b7019d9bac5caa5101808"
+    },
+    {
+      "path": "manuscript/figures/gate_diffusion_timescales.pdf",
+      "bytes": 18643,
+      "sha256": "8d91c19672c28126d78e557c7d9697d41f80d0c4334ac1811da041096502a8f2"
+    },
+    {
+      "path": "manuscript/figures/gate_diffusion_timescales.png",
+      "bytes": 102856,
+      "sha256": "c9e088e8123369daf2015a9ce12d3e3bae7b80b039c58cb7084e676d3cae16a1"
+    }
+  ]
+}

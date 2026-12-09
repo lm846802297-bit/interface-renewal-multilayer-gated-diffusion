@@ -1,0 +1,14 @@
+{
+  "task": "Full-resolvent matrix-free GMRES with forward block Gauss-Seidel preconditioning",
+  "rows": [
+    {"age_bins_per_state":2,"age_dimension":64,"rhs_solved":256,"rhs_expected":256,"iterations_min":15,"iterations_median":21,"iterations_max":26,"max_relative_residual":9.9060728256077e-11,"nonzero_flags":0,"gmres_solve_seconds":1.6034891639828857,"full_resolvent_vs_block_thomas_relative_error":4.1636544256858935e-11,"full_resolvent_vs_direct_fv_relative_error":0.0067089454003493604,"minimum_gmres_resolvent_entry":2.286778581772921e-6,"total_seconds":1.7878642960004072,"peak_rss_kib":123664},
+    {"age_bins_per_state":3,"age_dimension":216,"rhs_solved":864,"rhs_expected":864,"iterations_min":11,"iterations_median":22,"iterations_max":31,"max_relative_residual":9.991147901975506e-11,"nonzero_flags":0,"gmres_solve_seconds":24.12192038701869,"full_resolvent_vs_block_thomas_relative_error":4.9073254751730156e-11,"full_resolvent_vs_direct_fv_relative_error":0.0066993501286559815,"minimum_gmres_resolvent_entry":1.644050600620676e-9,"total_seconds":26.321738554001058,"peak_rss_kib":222264}
+  ],
+  "all_rhs_driver_sha256":"6fae6f08ba1d98dace977882d5d13387c352d9e576a8d0b6ec0cc5a9bcd5c971",
+  "full_resolvent_driver_sha256":"0f02e8f172b2fb189c7eb8cd75f22add2cd9aec1bb9ce326f21656814a4ddec6",
+  "matrixfree_operator_sha256":"0a07080c1c1ae920474e5912261d4247d8c1bfbf51f17e85c5c163de4a681226",
+  "input_sha256":"a6e8c279a1a08477d26e9db2f21849e0398bcec7fee63c3c6f54e3d9bfed6212",
+  "all_rhs_result_sha256":"dc52f6c47d7508ab093ece0a061d97495a8254990de14412378427f8d305b224",
+  "full_resolvent_result_sha256":"e77a9d17ba7b4a917836a247782117af7995f2902fd625aaaef4eb500684fdd6",
+  "environment":{"platform":"Linux 6.18.64 x86_64 glibc 2.41","cpu":"Intel Xeon Platinum 8573C","visible_cpus":5,"python":"3.13.5","numpy":"2.3.5","scipy":"1.17.0","blas_threads":1}
+}

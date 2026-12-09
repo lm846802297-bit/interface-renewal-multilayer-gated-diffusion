@@ -1,0 +1,117 @@
+{
+  "environment": {
+    "cpu_model": "Intel Xeon Platinum 8573C",
+    "hardware": "CPU",
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "scipy": "1.17.0",
+    "visible_cpu_count": 5
+  },
+  "input_sha256": "2ee71a91bdc9a403e13083f7221a8d3b9c62eca431769c0873973aea89a75f3d",
+  "max_age_generator_norm_over_epsilon": 0.007573815608233071,
+  "max_closed_residual_over_epsilon2": 0.40800000000000003,
+  "max_corrected_boundary_residual": 1.3552527156068805e-20,
+  "max_open_residual_over_epsilon2": 0.01600000000046009,
+  "max_space_diffusion_norm_over_epsilon": 1.923373784914489,
+  "max_transport_norm_over_epsilon": 0.0024920557711996644,
+  "parameters": {
+    "age_scales": {
+      "C": 1.4,
+      "O": 1.7
+    },
+    "closed_cubic_minus": 0.3,
+    "closed_cubic_plus": 0.2,
+    "closed_curvature_minus": 0.6,
+    "closed_curvature_plus": 0.4,
+    "delta": 0.25,
+    "diffusion": [
+      1.0,
+      2.0
+    ],
+    "epsilon_values": [
+      0.04,
+      0.02,
+      0.01,
+      0.005
+    ],
+    "open_cubic_minus": 0.1,
+    "open_cubic_plus": -0.15,
+    "open_curvature_minus": 0.5,
+    "open_curvature_plus": -0.2,
+    "open_slope": 0.7,
+    "seed": 20261208,
+    "weibull_scales": {
+      "C": 0.8,
+      "O": 1.1
+    },
+    "weibull_shapes": {
+      "C": 1.4,
+      "O": 2.0
+    }
+  },
+  "rows": [
+    {
+      "age_generator_norm": 0.00030295262432932283,
+      "age_generator_norm_over_epsilon": 0.007573815608233071,
+      "closed_minus_residual_over_eps2": 0.28800000000000003,
+      "closed_plus_residual_over_eps2": 0.40800000000000003,
+      "corrector_coefficient_max": 0.4188612637823246,
+      "epsilon": 0.04,
+      "max_corrected_boundary_residual": 0.0,
+      "open_residual_over_eps2": 0.011333333333266027,
+      "space_diffusion_norm": 0.07693495139657956,
+      "space_diffusion_norm_over_epsilon": 1.923373784914489,
+      "transport_norm": 9.968223084798659e-05,
+      "transport_norm_over_epsilon": 0.0024920557711996644
+    },
+    {
+      "age_generator_norm": 0.00014744447838822367,
+      "age_generator_norm_over_epsilon": 0.007372223919411183,
+      "closed_minus_residual_over_eps2": 0.294,
+      "closed_plus_residual_over_eps2": 0.404,
+      "corrector_coefficient_max": 0.40661065330328994,
+      "epsilon": 0.02,
+      "max_corrected_boundary_residual": 1.3552527156068805e-20,
+      "open_residual_over_eps2": 0.013999999999292356,
+      "space_diffusion_norm": 0.03749386224446207,
+      "space_diffusion_norm_over_epsilon": 1.8746931122231036,
+      "transport_norm": 4.894400544882865e-05,
+      "transport_norm_over_epsilon": 0.0024472002724414323
+    },
+    {
+      "age_generator_norm": 7.310575900215336e-05,
+      "age_generator_norm_over_epsilon": 0.007310575900215336,
+      "closed_minus_residual_over_eps2": 0.297,
+      "closed_plus_residual_over_eps2": 0.40199999999999997,
+      "corrector_coefficient_max": 0.4026447472556471,
+      "epsilon": 0.01,
+      "max_corrected_boundary_residual": 0.0,
+      "open_residual_over_eps2": 0.015333333333034105,
+      "space_diffusion_norm": 0.01860368073427662,
+      "space_diffusion_norm_over_epsilon": 1.860368073427662,
+      "transport_norm": 2.43782998360354e-05,
+      "transport_norm_over_epsilon": 0.00243782998360354
+    },
+    {
+      "age_generator_norm": 3.6444187605070996e-05,
+      "age_generator_norm_over_epsilon": 0.007288837521014673,
+      "closed_minus_residual_over_eps2": 0.2985,
+      "closed_plus_residual_over_eps2": 0.401,
+      "corrector_coefficient_max": 0.40116049629563655,
+      "epsilon": 0.005,
+      "max_corrected_boundary_residual": 8.470329472543003e-22,
+      "open_residual_over_eps2": 0.01600000000046009,
+      "space_diffusion_norm": 0.00927768314844928,
+      "space_diffusion_norm_over_epsilon": 1.855536629689856,
+      "transport_norm": 1.2181114528554555e-05,
+      "transport_norm_over_epsilon": 0.002436222905710911
+    }
+  ],
+  "runtime_seconds": 0.009449231999951735,
+  "seed": 20261208,
+  "source_sha256": "77b08fdfa17b8a5ad6ff0a5d10f6a162af161404593370fdeb82022a7939c88f",
+  "stationary_normalizer": 1.7039882897085734,
+  "task": "age-dependent Weibull finite-offset corrector validation"
+}

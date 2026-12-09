@@ -1,0 +1,196 @@
+{
+  "benchmark": {
+    "model": "two independent alternating semi-Markov gates; shared Brownian first-arrival time",
+    "final_time": 3.0,
+    "initial_states": [0, 1],
+    "initial_ages": [0.25, 0.4],
+    "weibull_scales": [[0.8, 1.1], [0.9, 0.7]],
+    "weibull_shapes": [[1.6, 2.1], [1.4, 1.8]],
+    "grid_steps": [0.0005, 0.000125],
+    "monte_carlo_trajectories": 300000,
+    "monte_carlo_seed": 20261208,
+    "exponential_rates_gate1": [1.3, 0.7],
+    "exponential_rates_gate2": [0.8, 1.1],
+    "exponential_test_time": 2.5,
+    "shared_first_hit_kernel": {"s": 0.9, "L": 0.4, "D": 0.7, "d": 0.15}
+  },
+  "source_sha256": "96e93c11af413b10e82993fdc6063c1b06489a173a5c69a69f04356feb5b7ccc",
+  "input_sha256": "4234609e5ee5575e1a3b838b779d0109ec4b3ac20651b5c4dec4c175041e3df8",
+  "runtime_environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "nonmarkov_joint_kernel": {
+    "state_order": ["CC", "CO", "OC", "OO"],
+    "gate1_marginal_coarse": {
+      "state_masses": [0.42050183064255386, 0.579495102698028],
+      "total_mass": 0.9999969333405818,
+      "mass_defect": 3.066659418182738e-06,
+      "no_switch_mass": 9.469109738354943e-05,
+      "grid_steps": 6000,
+      "dt": 0.0005,
+      "max_switches": 40
+    },
+    "gate2_marginal_coarse": {
+      "state_masses": [0.5689011519545945, 0.43107468974851],
+      "total_mass": 0.9999758417031044,
+      "mass_defect": 2.415829689561555e-05,
+      "no_switch_mass": 4.891891603693007e-08,
+      "grid_steps": 6000,
+      "dt": 0.0005,
+      "max_switches": 40
+    },
+    "gate1_marginal_fine": {
+      "state_masses": [0.4205027744799755, 0.5794968946483463],
+      "total_mass": 0.9999996691283218,
+      "mass_defect": 3.3087167816692187e-07,
+      "no_switch_mass": 9.469109738354943e-05,
+      "grid_steps": 24000,
+      "dt": 0.000125,
+      "max_switches": 40
+    },
+    "gate2_marginal_fine": {
+      "state_masses": [0.5689118205641011, 0.43108476562040504],
+      "total_mass": 0.9999965861845062,
+      "mass_defect": 3.4138154938467835e-06,
+      "no_switch_mass": 4.891891603693007e-08,
+      "grid_steps": 24000,
+      "dt": 0.000125,
+      "max_switches": 40
+    },
+    "joint_probabilities_coarse": [
+      0.23922397585156469,
+      0.1812676961829194,
+      0.3296754314769541,
+      0.24980567160633332
+    ],
+    "joint_probabilities_fine": [
+      0.2392289989816585,
+      0.1812723399794303,
+      0.32968263334563375,
+      0.24981228300723493
+    ],
+    "joint_total_mass_fine": 0.9999962553139574,
+    "monte_carlo": {
+      "trajectories": 300000,
+      "seed": 20261208,
+      "state_order": ["CC", "CO", "OC", "OO"],
+      "joint_probabilities": [
+        0.23898,
+        0.18115,
+        0.32900666666666667,
+        0.2508633333333333
+      ],
+      "standard_errors": [
+        0.0007786067890790576,
+        0.0007031706229642988,
+        0.000857829198142139,
+        0.0007914773555872634
+      ]
+    },
+    "fine_vs_mc_absolute_errors": [
+      0.00024899898165850476,
+      0.00012233997943028596,
+      0.0006759666789670771,
+      0.001051050326098396
+    ],
+    "fine_vs_mc_z_scores": [
+      0.31980068135935824,
+      0.17398334832952397,
+      0.7879968185170959,
+      1.3279600719827718
+    ]
+  },
+  "exponential_joint_markov_limit": {
+    "coarse": {
+      "rates_gate1_C_to_O_O_to_C": [1.3, 0.7],
+      "rates_gate2_C_to_O_O_to_C": [0.8, 1.1],
+      "initial_states": [0, 1],
+      "state_order": ["CC", "CO", "OC", "OO"],
+      "renewal_joint_probabilities": [
+        0.2033921557105661,
+        0.1509875540635582,
+        0.37054640022107627,
+        0.27507400391612136
+      ],
+      "ctmc_expm_joint_probabilities": [
+        0.20339213092977732,
+        0.15098753461962808,
+        0.37054636132104724,
+        0.2750739731295469
+      ],
+      "absolute_errors": [
+        2.478078878209722e-08,
+        1.9443930132645448e-08,
+        3.8900029031285754e-08,
+        3.078657445643174e-08
+      ],
+      "max_absolute_error": 3.8900029031285754e-08,
+      "dt": 0.0005,
+      "Q_joint": [
+        [-2.1, 1.1, 0.7, 0.0],
+        [0.8, -2.4000000000000004, 0.0, 0.7],
+        [1.3, 0.0, -1.5, 1.1],
+        [0.0, 1.3, 0.8, -1.8]
+      ]
+    },
+    "fine": {
+      "rates_gate1_C_to_O_O_to_C": [1.3, 0.7],
+      "rates_gate2_C_to_O_O_to_C": [0.8, 1.1],
+      "initial_states": [0, 1],
+      "state_order": ["CC", "CO", "OC", "OO"],
+      "renewal_joint_probabilities": [
+        0.20339213247857654,
+        0.1509875358348736,
+        0.370546363752299,
+        0.27507397505370756
+      ],
+      "ctmc_expm_joint_probabilities": [
+        0.20339213092977732,
+        0.15098753461962808,
+        0.37054636132104724,
+        0.2750739731295469
+      ],
+      "absolute_errors": [
+        1.5487992277574136e-09,
+        1.2152455153291442e-09,
+        2.4312517554747615e-09,
+        1.924160664135144e-09
+      ],
+      "max_absolute_error": 2.4312517554747615e-09,
+      "dt": 0.000125,
+      "Q_joint": [
+        [-2.1, 1.1, 0.7, 0.0],
+        [0.8, -2.4000000000000004, 0.0, 0.7],
+        [1.3, 0.0, -1.5, 1.1],
+        [0.0, 1.3, 0.8, -1.8]
+      ]
+    }
+  },
+  "shared_brownian_first_hit_kernel": {
+    "laplace_s": 0.9,
+    "brownian_layer_length": 0.4,
+    "diffusivity": 0.7,
+    "start_distance_from_interface": 0.15,
+    "joint_kernel": [
+      [0.8396569652981208, 0.048290755216482524, 0.03265837641056861, 0.004787805384495846],
+      [0.03512054924835084, 0.8264867593299894, 0.0034820402796333656, 0.03135261130570607],
+      [0.06065127047677042, 0.00889163857120667, 0.8676498593643227, 0.052394588403193186],
+      [0.0064666462336048225, 0.05822627813916859, 0.03810515520232236, 0.8533604261634516]
+    ],
+    "kronecker_product_of_separate_laplace_kernels": [
+      [0.7875694008168781, 0.05002187231341215, 0.03253751479052521, 0.0020665955388302986],
+      [0.03637954350066342, 0.7739270720041294, 0.001502978573694764, 0.031973897825389674],
+      [0.060426813182403984, 0.0038379631435419836, 0.8154586992087569, 0.05179323991812384],
+      [0.0027912459225759912, 0.059380095961437986, 0.037667810849544646, 0.8013332701401777]
+    ],
+    "frobenius_difference": 0.1047075171265039,
+    "interpretation": "The two gates evolve independently at each common time t, but the Brownian first-hit time is shared. Therefore the joint first-hit kernel is one common-time integral of P1_t tensor P2_t, not the Kronecker product of two separately Laplace-transformed kernels."
+  },
+  "runtime_seconds": 0.5488852799971937
+}

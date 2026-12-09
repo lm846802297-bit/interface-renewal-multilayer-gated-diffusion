@@ -1,0 +1,64 @@
+{
+  "environment": {
+    "cpu_count": 5,
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "Intel Xeon Platinum 8573C",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "scipy": "1.17.0"
+  },
+  "hazard_moment_cases": 8,
+  "input_sha256": "dc45006c83782ffdae3cf297914652fd0e09e83c0504d9a7e9570ced5d807862",
+  "max_abs_moment_error": 8.881784197001252e-16,
+  "max_rel_moment_error": 6.695363809227077e-16,
+  "max_survival_factor": 0.9992002235165164,
+  "max_survival_identity_residual": 8.994709801092951e-16,
+  "parameters": [
+    {
+      "C": [
+        1.0,
+        0.8
+      ],
+      "O": [
+        1.4,
+        0.9
+      ]
+    },
+    {
+      "C": [
+        2.0,
+        1.1
+      ],
+      "O": [
+        3.0,
+        0.7
+      ]
+    },
+    {
+      "C": [
+        1.2,
+        1.3
+      ],
+      "O": [
+        2.5,
+        0.95
+      ]
+    },
+    {
+      "C": [
+        3.5,
+        1.0
+      ],
+      "O": [
+        1.0,
+        1.2
+      ]
+    }
+  ],
+  "random_identity_points": 20000,
+  "runtime_seconds": 0.7967520270003661,
+  "seed": 20261208,
+  "source_sha256": "dd43a486a2caed4b6f9380e907c5234c84074fa32e9f3f16c300211273bc5855",
+  "task": "Weibull stationary-age trace identity validation"
+}

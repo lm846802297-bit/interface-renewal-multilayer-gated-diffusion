@@ -1,0 +1,107 @@
+{
+  "task": "End-to-end batched Renewal resolvent: interface-paired Block Thomas vs dense LU",
+  "N": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "rows": [
+    {
+      "N": 2,
+      "unknowns": 16,
+      "block_s": 0.001190942,
+      "dense_s": 0.000887087,
+      "speedup": 0.74486163,
+      "residual": 1.9807147086727102e-14,
+      "block_dense_error": 1.3858534571597076e-14,
+      "legacy_error": 4.0131180527655236e-14,
+      "min_entry": 0.0527356835151369
+    },
+    {
+      "N": 3,
+      "unknowns": 48,
+      "block_s": 0.001828256,
+      "dense_s": 0.001854674,
+      "speedup": 1.01444984,
+      "residual": 5.2522865285606303e-14,
+      "block_dense_error": 1.0633328513578535e-14,
+      "legacy_error": 3.74046112997334e-13,
+      "min_entry": 0.01225166464606369
+    },
+    {
+      "N": 4,
+      "unknowns": 128,
+      "block_s": 0.004788928,
+      "dense_s": 0.004567919,
+      "speedup": 0.95385001,
+      "residual": 6.58485845999539e-14,
+      "block_dense_error": 4.5824040983181383e-14,
+      "legacy_error": 5.136865525045071e-13,
+      "min_entry": 0.003409976477076746
+    },
+    {
+      "N": 5,
+      "unknowns": 320,
+      "block_s": 0.013539406,
+      "dense_s": 0.016985013,
+      "speedup": 1.25448731,
+      "residual": 1.1314193826983991e-13,
+      "block_dense_error": 1.0079130608751431e-13,
+      "legacy_error": 8.757215942229588e-13,
+      "min_entry": 0.0006439087207750959
+    },
+    {
+      "N": 6,
+      "unknowns": 768,
+      "block_s": 0.057542256,
+      "dense_s": 0.078738188,
+      "speedup": 1.36835421,
+      "residual": 1.4528949333054462e-13,
+      "block_dense_error": 1.7881997017072185e-13,
+      "legacy_error": 1.7626711335507894e-12,
+      "min_entry": 0.0001415872462660208
+    },
+    {
+      "N": 7,
+      "unknowns": 1792,
+      "block_s": 0.363636277,
+      "dense_s": 0.509880489,
+      "speedup": 1.40217168,
+      "residual": 2.2201235290150372e-13,
+      "block_dense_error": 3.242602258347108e-13,
+      "legacy_error": null,
+      "min_entry": 0.00004025688671828325
+    },
+    {
+      "N": 8,
+      "unknowns": 4096,
+      "block_s": 2.695291924,
+      "dense_s": null,
+      "speedup": null,
+      "residual": 3.6171159044241683e-13,
+      "block_dense_error": null,
+      "legacy_error": null,
+      "min_entry": 0.000007729811495996726
+    }
+  ],
+  "source_sha256": "a1fcefc98206e4a5fcd7e5b5c924e1abc50d0c8eb27e840ad12fea8f4924805f",
+  "dependency_sha256": "42ce335e62ed4ef5e36034b7b1d1dfb379b2bf568a92fef744e5b0046e985336",
+  "input_sha256": "44f3cd1ded20940c8d3caadc21c65adec6b3ba10894f626fa1b7f933d417694b",
+  "result_sha256": "05fbdc22043293acae7dd0a3af1f6faf25694a04aa7a8fa1033cd2f2fb8c22b5",
+  "source_archive_sha256": "262ffb019a0e48ed81f8cb3cf13c75e57083652a59deedf7e4c7d7e1e03ef421",
+  "result_archive_sha256": "94f1312a901eb77c8b89921d857d7d31c4807062379e8b53d1ca6dd5888efffe",
+  "environment": {
+    "platform": "Linux 6.18.64 x86_64 glibc 2.41",
+    "cpu": "Intel Xeon Platinum 8573C",
+    "visible_cpus": 5,
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "blas_threads": 1
+  },
+  "repeats": 5
+}

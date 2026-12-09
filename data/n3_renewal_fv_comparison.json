@@ -1,0 +1,201 @@
+{
+  "benchmark": {
+    "N": 3,
+    "bounds": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "diffusivities": [
+      0.7,
+      1.2,
+      0.5,
+      1.0
+    ],
+    "alpha": [
+      1.3,
+      0.6,
+      0.9
+    ],
+    "beta": [
+      0.8,
+      1.1,
+      0.4
+    ],
+    "laplace_s": 0.7,
+    "x0": 0.1325,
+    "probe_points": [
+      0.1,
+      0.32,
+      0.47,
+      0.61,
+      0.82,
+      0.91
+    ],
+    "finite_volume_meshes": [
+      0.01,
+      0.005,
+      0.0025,
+      0.00125
+    ],
+    "renewal_epsilons": [
+      0.01,
+      0.005,
+      0.0025,
+      0.00125
+    ],
+    "gate_state_order": [
+      "CCC",
+      "CCO",
+      "COC",
+      "COO",
+      "OCC",
+      "OCO",
+      "OOC",
+      "OOO"
+    ],
+    "finite_volume_interface_rule": "harmonic Fick conductance if gate open; zero conductance if gate closed"
+  },
+  "provenance": {
+    "source_sha256": "6edae23cea331ec1e75c0afb38f365282897ba8aa7430f0b7dc996f05d84faa0",
+    "renewal_dependency_sha256": "5f83fad5c21c2ea6e8810a64eca18c806993f9d91aabbc2e5ff0fba9d181faa3",
+    "input_sha256": "f482d36c063ea09360654d8076d69fae0289550c4b7524d1fcf2db772e64f603",
+    "run_date": "2026-12-07",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "finite_volume_refinement": [
+    {
+      "h": 0.01,
+      "max_probe_relative_difference_from_finest": 4.068890034290167e-05,
+      "mass_by_initial_gate_state": [
+        1.4285714285714468,
+        1.4285714285715043,
+        1.428571428571336,
+        1.4285714285714315,
+        1.428571428571519,
+        1.4285714285715008,
+        1.428571428571337,
+        1.4285714285715576
+      ],
+      "mass_residual": 1.290079154614432e-13,
+      "minimum_resolvent_entry": 0.01215618789233971,
+      "generator_column_sum_residual": 1.8189894035458565e-12
+    },
+    {
+      "h": 0.005,
+      "max_probe_relative_difference_from_finest": 6.728554634745052e-06,
+      "mass_by_initial_gate_state": [
+        1.4285714285713411,
+        1.4285714285716542,
+        1.4285714285712616,
+        1.4285714285715787,
+        1.4285714285717035,
+        1.4285714285716258,
+        1.4285714285715607,
+        1.428571428571613
+      ],
+      "mass_residual": 2.7489122089718876e-13,
+      "minimum_resolvent_entry": 0.012156593554417902,
+      "generator_column_sum_residual": 1.0913936421275139e-11
+    },
+    {
+      "h": 0.0025,
+      "max_probe_relative_difference_from_finest": 2.3506491371952147e-06,
+      "mass_by_initial_gate_state": [
+        1.4285714285707019,
+        1.4285714285716284,
+        1.428571428570517,
+        1.4285714285707092,
+        1.4285714285704194,
+        1.4285714285708155,
+        1.4285714285704467,
+        1.4285714285705025
+      ],
+      "mass_residual": 1.0091927293842673e-12,
+      "minimum_resolvent_entry": 0.012156695021320926,
+      "generator_column_sum_residual": 2.9103830456733704e-11
+    },
+    {
+      "h": 0.00125,
+      "max_probe_relative_difference_from_finest": 0.0,
+      "mass_by_initial_gate_state": [
+        1.4285714285700255,
+        1.4285714285697986,
+        1.4285714285709157,
+        1.4285714285705433,
+        1.428571428572053,
+        1.4285714285669815,
+        1.4285714285714701,
+        1.4285714285708495
+      ],
+      "mass_residual": 4.447109347438527e-12,
+      "minimum_resolvent_entry": 0.012156720377983241,
+      "generator_column_sum_residual": 1.7462298274040222e-10
+    }
+  ],
+  "renewal_to_finite_volume": [
+    {
+      "epsilon": 0.01,
+      "relative_frobenius_errors_at_probes": [
+        0.0226353190714121,
+        0.03179053268286844,
+        0.03330613155414631,
+        0.035135584696635754,
+        0.03628318327042165,
+        0.03623815840503181
+      ],
+      "max_relative_error": 0.03628318327042165,
+      "reduced_system_condition_number": 1003.5881353787529
+    },
+    {
+      "epsilon": 0.005,
+      "relative_frobenius_errors_at_probes": [
+        0.011172891204602898,
+        0.015639830960724677,
+        0.016384626427819907,
+        0.01727160757937717,
+        0.017854745204071317,
+        0.017832830340775714
+      ],
+      "max_relative_error": 0.017854745204071317,
+      "reduced_system_condition_number": 1975.283955250867
+    },
+    {
+      "epsilon": 0.0025,
+      "relative_frobenius_errors_at_probes": [
+        0.0055507302733493686,
+        0.007757432931135899,
+        0.00812665374719707,
+        0.008563477246450258,
+        0.008857219240952315,
+        0.008846408906666709
+      ],
+      "max_relative_error": 0.008857219240952315,
+      "reduced_system_condition_number": 3921.405859315403
+    },
+    {
+      "epsilon": 0.00125,
+      "relative_frobenius_errors_at_probes": [
+        0.0027662818081512367,
+        0.003863132472245059,
+        0.0040469533797812055,
+        0.00426378528964317,
+        0.004411210728166938,
+        0.004405843759842635
+      ],
+      "max_relative_error": 0.004411210728166938,
+      "reduced_system_condition_number": 7815.165401242892
+    }
+  ],
+  "empirical_epsilon_slope": 1.013154515688372,
+  "runtime_seconds": 0.35698440099997697,
+  "status": "N3_INDEPENDENT_FV_CROSSCHECK_AT_FIXED_LAPLACE_S; RESOLVENT_LIMIT_SUPPORTED_NUMERICALLY"
+}

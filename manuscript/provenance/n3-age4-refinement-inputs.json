@@ -1,0 +1,16 @@
+{
+  "N": 3,
+  "age_bins_per_state": 4,
+  "diffusion": [0.7, 1.2, 0.5, 1.0],
+  "k_C": 1.4,
+  "tau_C": 0.8,
+  "k_O": 1.8,
+  "tau_O": 1.05,
+  "age_cutoff": 8.4,
+  "epsilon_over_layer_width": 0.01,
+  "initial_position_over_layer_width": 0.31,
+  "times": [0.1, 0.5, 1.0, 4.0, 12.0],
+  "Talbot_degrees": [12, 16],
+  "FV_cells_per_layer": [4],
+  "initial_conditions": "stationary product age law plus all eight deterministic gate configurations at first age bin"
+}

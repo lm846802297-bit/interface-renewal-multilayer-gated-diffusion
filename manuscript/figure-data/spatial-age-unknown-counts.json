@@ -1,0 +1,10 @@
+{
+  "title": "Spatial-age unknown count: direct FV vs Renewal",
+  "models": [
+    {"N":2,"age_dimension":64,"direct_FV":1536,"Renewal":256,"reduction":6.0},
+    {"N":2,"age_dimension":144,"direct_FV":3456,"Renewal":576,"reduction":6.0},
+    {"N":3,"age_dimension":64,"direct_FV":2048,"Renewal":384,"reduction":5.3333333333},
+    {"N":3,"age_dimension":216,"direct_FV":6912,"Renewal":1296,"reduction":5.3333333333}
+  ],
+  "definition": "direct FV=(N+1)*8*M_a; Renewal=2*N*M_a"
+}

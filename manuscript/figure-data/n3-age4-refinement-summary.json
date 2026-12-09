@@ -1,0 +1,26 @@
+{
+  "task": "N=3 age-grid refinement from 3 to 4 age bins per gate state",
+  "times": [0.1, 0.5, 1.0, 4.0, 12.0],
+  "stationary_initial_age3_to_age4_relative_change": [0.014485515744421371, 0.006264775291139293, 0.005036780295338493, 0.0008704862385603078, 0.0000005606793900685275],
+  "maximum_over_all_deterministic_initial_gates_relative_change": [0.015985852005251152, 0.03374281855193849, 0.029807581968044852, 0.0023159423372104675, 0.0000009998305640191788],
+  "direct_FV_age3_to_age4_relative_change_cells4": [0.01452032132532793, 0.006319780914067754, 0.005004392112980068, 0.0008536001451422249, 0.0000005632862529004508],
+  "Talbot_degree12_vs16_max_relative_difference": [1.8154476110642482e-8, 2.1461109539536414e-8],
+  "Talbot_check_times": [0.5, 4.0],
+  "degree16_mass_error_max": 2.308619961866043e-11,
+  "degree16_minimum_occupation": 6.434085811483808e-5,
+  "direct_FV_cells4_mass_error": 8.060219158778636e-14,
+  "direct_FV_cells4_minimum_occupation": 0.008112966040085644,
+  "Renewal_vs_direct_FV4_relative_difference_stationary": [0.0008577245288387837, 0.001549432858031927, 0.002187521029892899, 0.002525458510638379, 0.0025188939092498984],
+  "source_sha256": "71f30542a78f509a8d163916a93372a2eee54a7e19a7aa09dc6caacf8f622eb1",
+  "point_runner_sha256": "75ec1923cd3de4248344d56344d8f3bc3cf3a96f812de6f97dd487ae244fcb34",
+  "FV_runner_sha256": "3818e8070a0ee554bb40f0c2779085c33e02dc1c5510a1b6eac89c84e54971e6",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "CPU": "AMD EPYC 9V74 80-Core Processor",
+    "visible_CPUs": 5,
+    "Python": "3.13.5",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0"
+  },
+  "interpretation": "The four-bin grid confirms the transient trends and equilibrium approach. The remaining early-time age-grid sensitivity is 1.45% for the stationary age initial law and up to 3.37% for deterministic gate-age initializations."
+}

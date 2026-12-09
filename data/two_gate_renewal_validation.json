@@ -1,0 +1,147 @@
+{
+  "benchmark": {
+    "interfaces": [
+      0.4,
+      0.7
+    ],
+    "layer_bounds": [
+      [
+        0.0,
+        0.4
+      ],
+      [
+        0.4,
+        0.7
+      ],
+      [
+        0.7,
+        1.0
+      ]
+    ],
+    "diffusivities": [
+      0.7,
+      1.2,
+      0.5
+    ],
+    "alpha": [
+      1.3,
+      0.6
+    ],
+    "beta": [
+      0.8,
+      1.1
+    ],
+    "laplace_s": 0.7,
+    "epsilon_values": [
+      0.04,
+      0.02,
+      0.01
+    ],
+    "initial_position_for_mass_check": 0.17,
+    "gate_state_order": [
+      "CC",
+      "CO",
+      "OC",
+      "OO"
+    ],
+    "quadrature_order_per_smooth_segment": 36
+  },
+  "provenance": {
+    "source_sha256": "9fb4e7f8022473857aa943c108c330bd8794a4a6378c72d42276fb89c6bab98c",
+    "input_sha256": "e3f36d5fe45f09d7b068c3f2a0b3b96aa5d774511c4684a81d5b28d6f968c145",
+    "run_started_local_date": "2026-12-07",
+    "execution_environment": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu_model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "generator": {
+    "Q": [
+      [
+        -1.9000000000000001,
+        0.6,
+        1.3,
+        0.0
+      ],
+      [
+        1.1,
+        -1.4,
+        0.0,
+        1.3
+      ],
+      [
+        0.8,
+        0.0,
+        -2.4000000000000004,
+        0.6
+      ],
+      [
+        0.0,
+        0.8,
+        1.1,
+        -1.9
+      ]
+    ],
+    "column_sums": [
+      0.0,
+      1.1102230246251565e-16,
+      -2.220446049250313e-16,
+      0.0
+    ],
+    "eigenvalues": [
+      -3.799999999999999,
+      -2.099999999999999,
+      -1.699999999999999,
+      -4.440892098500626e-16
+    ],
+    "spectral_projector_sum_error": 0.0,
+    "spectral_reconstruction_error": 4.440892098500626e-16
+  },
+  "checks": [
+    {
+      "epsilon": 0.04,
+      "integrated_gate_mass_by_initial_state": [
+        1.4285714285714235,
+        1.4285714285714222,
+        1.428571428571424,
+        1.4285714285714295
+      ],
+      "target_1_over_s": 1.4285714285714286,
+      "max_mass_conservation_residual": 6.439293542825908e-15,
+      "minimum_resolvent_entry": 6.189076185490847e-05,
+      "maximum_linear_system_condition_number": 197.5015834752339
+    },
+    {
+      "epsilon": 0.02,
+      "integrated_gate_mass_by_initial_state": [
+        1.4285714285713844,
+        1.428571428571385,
+        1.4285714285713844,
+        1.42857142857138
+      ],
+      "target_1_over_s": 1.4285714285714286,
+      "max_mass_conservation_residual": 4.8627768478581856e-14,
+      "minimum_resolvent_entry": 5.938420945881148e-05,
+      "maximum_linear_system_condition_number": 372.41435206890264
+    },
+    {
+      "epsilon": 0.01,
+      "integrated_gate_mass_by_initial_state": [
+        1.4285714285713984,
+        1.4285714285714042,
+        1.4285714285713749,
+        1.428571428571394
+      ],
+      "target_1_over_s": 1.4285714285714286,
+      "max_mass_conservation_residual": 5.3734794391857577e-14,
+      "minimum_resolvent_entry": 5.8210686271621826e-05,
+      "maximum_linear_system_condition_number": 724.8367796156459
+    }
+  ],
+  "middle_layer_zero_s_exit_partition_error": 0.0,
+  "runtime_seconds": 0.13224894099994344,
+  "status": "FINITE_EPSILON_RENEWAL_ALGEBRA_CHECK_ONLY; epsilon_to_zero_convergence_not_claimed"
+}

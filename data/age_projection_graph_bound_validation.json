@@ -1,0 +1,195 @@
+{
+  "benchmark": {
+    "erlang2_rates_C_phase": 1.3,
+    "erlang2_rates_O_phase": 0.8,
+    "gate_projection": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "weibull_eta": 0.7,
+    "weibull_cases": [
+      [
+        1,
+        0.8
+      ],
+      [
+        1.4,
+        0.8
+      ],
+      [
+        2,
+        1.1
+      ],
+      [
+        3,
+        0.9
+      ]
+    ],
+    "singular_weibull_case": {
+      "shape": 0.7,
+      "scale": 0.8,
+      "minimum_ages": [
+        0.01,
+        0.0001,
+        0.000001,
+        1e-8
+      ]
+    },
+    "random_vectors": 10000,
+    "random_seed": 20261208,
+    "grid_points": 1000001
+  },
+  "source_sha256": "2d5dce28cb5e956f31a88861a728278134f1db7a7d105bef5cc581a0a1083eb6",
+  "input_sha256": "abf215c781bf7fcf8ffda08425f36aa427bca98f9517aac4d9145e13534daada",
+  "runtime_environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "erlang2_projection_commutator": {
+    "Q": [
+      [
+        -1.3,
+        0,
+        0,
+        0.8
+      ],
+      [
+        1.3,
+        -1.3,
+        0,
+        0
+      ],
+      [
+        0,
+        1.3,
+        -0.8,
+        0
+      ],
+      [
+        0,
+        0,
+        0.8,
+        -0.8
+      ]
+    ],
+    "P_closed": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "commutator_QP_minus_PQ": [
+      [
+        0,
+        0,
+        0,
+        -0.8
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1.3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "spectral_norm": 1.3,
+    "expected_norm_max_rate": 1.3,
+    "random_graph_norm_ratio_max": 1.1981760634607486,
+    "graph_norm_bound_1_plus_commutator_norm": 2.3
+  },
+  "two_gate_kronecker_commutator_identity": {
+    "frobenius_difference": 0
+  },
+  "weibull_weighted_hazard_bounds": [
+    {
+      "shape": 1,
+      "scale": 0.8,
+      "eta": 0.7,
+      "analytic_weighted_hazard_supremum": 1.25,
+      "grid_supremum": 1.25,
+      "absolute_difference": 0
+    },
+    {
+      "shape": 1.4,
+      "scale": 0.8,
+      "eta": 0.7,
+      "analytic_weighted_hazard_supremum": 1.0253426949889486,
+      "grid_supremum": 1.0253426944762603,
+      "absolute_difference": 5.126883362294166e-10
+    },
+    {
+      "shape": 2,
+      "scale": 1.1,
+      "eta": 0.7,
+      "analytic_weighted_hazard_supremum": 0.8686645600270184,
+      "grid_supremum": 0.8686645598532879,
+      "absolute_difference": 1.7373047445090606e-10
+    },
+    {
+      "shape": 3,
+      "scale": 0.9,
+      "eta": 0.7,
+      "analytic_weighted_hazard_supremum": 4.546410791521381,
+      "grid_supremum": 4.546410790498428,
+      "absolute_difference": 1.0229523894622616e-9
+    }
+  ],
+  "singular_weibull_k_below_one": [
+    {
+      "minimum_age": 0.01,
+      "weighted_hazard_at_minimum_age": 3.235154215558842
+    },
+    {
+      "minimum_age": 0.0001,
+      "weighted_hazard_at_minimum_age": 12.96894500144683
+    },
+    {
+      "minimum_age": 0.000001,
+      "weighted_hazard_at_minimum_age": 51.63387809966878
+    },
+    {
+      "minimum_age": 1e-8,
+      "weighted_hazard_at_minimum_age": 205.55831360149526
+    }
+  ],
+  "runtime_seconds": 0.17433044000063092
+}

@@ -1,0 +1,60 @@
+{
+  "task": "N=3 Weibull age-grid Renewal with interface-paired Block Thomas",
+  "age_bins_per_state": [
+    2,
+    3
+  ],
+  "joint_age_dimensions": [
+    64,
+    216
+  ],
+  "source_unknowns": [
+    384,
+    1296
+  ],
+  "block_sizes": [
+    128,
+    432
+  ],
+  "direct_fv_median_seconds": [
+    0.07650806500168983,
+    0.8600982080006361
+  ],
+  "renewal_block_thomas_median_seconds": [
+    0.04230969499985804,
+    0.3753112529993814
+  ],
+  "fv_over_renewal_speedup": [
+    1.8082868477767693,
+    2.2916930977341456
+  ],
+  "block_factor_seconds": [
+    0.0014658510008302983,
+    0.03258228499908
+  ],
+  "dense_factor_seconds": [
+    0.0016920580001169583,
+    0.041081448000113596
+  ],
+  "block_dense_solution_difference": [
+    1.670026218954979e-14,
+    2.5058682303235775e-14
+  ],
+  "residual": [
+    1.186349016522367e-13,
+    1.8494015242569756e-13
+  ],
+  "relative_fv_renewal_difference": [
+    0.006708945406949526,
+    0.006699350134115416
+  ],
+  "min_renewal": [
+    0.000002286779453965992,
+    1.644183057004887e-9
+  ],
+  "offband_max": 0,
+  "source_sha256": "f6175a4ed8fb8058b5d6b4c761c8842fa5d5868783f22b2a94a10c5c401ac864",
+  "input_sha256": "a6e8c279a1a08477d26e9db2f21849e0398bcec7fee63c3c6f54e3d9bfed6212",
+  "result_sha256": "6c1857828e1df349db092ba45984093ab0028834f92198c0359012065c6db471",
+  "peak_rss_kib": 219024
+}

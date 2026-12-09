@@ -1,0 +1,19 @@
+{
+  "seed": 20261208,
+  "geometry": {
+    "layer_lengths": [0.83, 1.07, 0.94, 1.21],
+    "diffusion_coefficients": [1.0, 2.0, 0.7, 1.5]
+  },
+  "epsilon_values": [0.04, 0.02, 0.01, 0.005],
+  "boundary_identity_trials": 10000,
+  "norm_bridge_trials_per_epsilon_per_layer": 2500,
+  "boundary_corrector_trials_per_epsilon": 2500,
+  "quadrature_order": 180,
+  "weibull_eta": 0.4,
+  "weibull_cases": [
+    {"k": 1.0, "tau": 0.8},
+    {"k": 1.4, "tau": 0.8},
+    {"k": 2.0, "tau": 1.1},
+    {"k": 3.0, "tau": 0.9}
+  ]
+}

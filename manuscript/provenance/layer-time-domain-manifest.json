@@ -1,0 +1,44 @@
+{
+  "task": "N=2/N=3 transient layer occupation from inverse Laplace transform of layer-integrated Renewal resolvent",
+  "files_sha256": {
+    "layer_time_domain.py": "71f30542a78f509a8d163916a93372a2eee54a7e19a7aa09dc6caacf8f622eb1",
+    "run_one.py": "a8e67599d9ae615a3c10bebd6f2eab6c0ad709b44a8064fd8a59e925057d833e",
+    "run_fv.py": "0727c1e7011bc79a8ea21fc0f6b2cd62511aea15a85c55cbb3b55a5552a5f30e",
+    "analyze_results.py": "0be9e14c51b94b60cd188c06c849131c73df4597d8ec44f6a9383d36798abd4e",
+    "plot_transient_layer_occupation.py": "50ab69bffe3834386adc4d7aaba1338e6d458ed5fe05b1f55e70ae99b7d542d2",
+    "layer_time_domain_inputs.json": "482b86b595f1218d3859d39efa94840bbd1f2a8eee19fd0521dff96dc7a2fd5a",
+    "layer_time_domain_results.json": "ed65920eeb3f06e702ecec03f581f396b93ddfe2a8dfa71725bcb5f306450749",
+    "layer_time_domain_native.npz": "cc29e10c41b29ea17514614c7ec51a6f6a92567a07f6cd0c690cc72b18c93efd",
+    "transient_layer_occupation.csv": "19e8203d79677c60cb5726891f5fa6898c0ae3d2f517e55ab9b5f2ec49941c55",
+    "transient_layer_occupation.png": "6ffb1d738ba9b92307465e8858e162f3046d07f1a4b3a3bb597ae0cf507d8858",
+    "transient_layer_occupation.pdf": "fc6e335635281d24c4aa1d17451204aa53f0f29bf7cda36dafc095cecb90020f",
+    "n3_initial_gate_configuration.png": "3ae576aab0b4a341f7102f7864922c657892ce8470cb36847b8725b341084473",
+    "n3_initial_gate_configuration.pdf": "a663fe41165121377ba391a5ddf8c75962ce111c4fac0300656486e3d817711e",
+    "layer_time_domain_summary.md": "091c5b0e2bca43f8a6341269d12978b969e98213d1b3822b17b1ec855d8f6554",
+    "layer_time_domain_provenance.md": "0602db8bda13741296b76971c3137ffd89669924c4ecbb6f995767663f1400a7",
+    "update_archive.py": "8f119f4b4fac64c21e88ff032cbdb7ebaf9901cf6a7073de1f55064f6ea1b0b4",
+    "layer_time_domain_curve_data.json": "8c10feed35448e937cf79bae0780fe6ba8381a41689381b8c77d7bff1864bdd1",
+    "plot_layer_time_domain.py": "05142029c48d178fdfb4aae220b482a8717d96e05b614e57680880119de33444"
+  },
+  "extra_age_resolution_file": "N2_a8_eps0.01_t1_d16.json",
+  "extra_age_resolution_sha256": "3af486f85be522e60fea53b003b46058aba3803b32109f4e5114a39caa3f3eb2",
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpus": 5,
+    "execution": "local ChatGPT Linux CPU-only"
+  },
+  "github_blob_sha": {
+    "manuscript/code/layer_time_domain.py": "402088b60da07f31e37e433e4080872aa05e60e9",
+    "manuscript/code/run_layer_time_domain_point.py": "3e7f328b5673dcc29f036d386af9135c6fbe5dfa",
+    "manuscript/code/run_layer_time_domain_fv.py": "c236c6463bcfc2ed5c3bc66eca903cb912c0569c",
+    "manuscript/plotting/plot_layer_time_domain.py": "011fb424defc656035c044572152da1d9c99522e",
+    "manuscript/figure-data/layer-time-domain-curve-data.json": "6881a0fb905007380ac20dbfb094d39bcc707d53",
+    "manuscript/provenance/layer-time-domain-inputs.json": "641d126a857f7a5369683bc4c5121e29712ab34d",
+    "manuscript/provenance/layer-time-domain-summary.md": "8d66cd4fcd45abdc870e93a61cfc9043f951e404",
+    "manuscript/provenance/layer-time-domain-provenance.md": "3e21a69924eadaae8fcbec3e319e4ffd1b4f55a9"
+  }
+}

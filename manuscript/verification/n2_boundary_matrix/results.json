@@ -1,0 +1,139 @@
+{
+  "Laplacian_eigenvalues": {
+    "CC": [
+      0.0,
+      0.0,
+      0.0,
+      2.1978021978021975
+    ],
+    "CO": [
+      0.0,
+      5.551115123125783e-17,
+      1.5289058767319634
+    ],
+    "OC": [
+      0.0,
+      0.0,
+      1.9370460048426148
+    ],
+    "OO": [
+      0.0,
+      1.2681496837723807
+    ]
+  },
+  "N2_matrix_max_abs_errors": {
+    "CC": 0.0,
+    "CO": 0.0,
+    "OC": 0.0,
+    "OO": 0.0
+  },
+  "capacity_eigenvalues_limit": {
+    "CC": [
+      0.11234567901234566,
+      0.3238095238095238,
+      0.337037037037037,
+      1.7380952380952381
+    ],
+    "CO": [
+      0.17837978823856646,
+      0.33133572437549685,
+      1.7380952380952381
+    ],
+    "OC": [
+      0.19963322212536208,
+      0.3238095238095238,
+      0.6088622790255063
+    ],
+    "OO": [
+      0.2729077910295094,
+      0.5959205066860395
+    ]
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5",
+    "sympy": "1.14.0"
+  },
+  "finite_epsilon_capacity_min_eigenvalue": 0.1075767195767196,
+  "high_frequency_minimum_diagonal_dominance_margin": 0.005865085776889156,
+  "high_frequency_row_check_count": 1680,
+  "high_frequency_start": 7266.435986159168,
+  "input_sha256": "1429a43d4e043b0fb63da7f55f0b4fcd43a85ba5ed14de590dba735bf3d77441",
+  "low_frequency_O_s2_ratios": {
+    "CC": 0.7351054178232508,
+    "CO": 0.7351054178232508,
+    "OC": 0.1926919796482787,
+    "OO": 0.1926919796482787
+  },
+  "parameters": {
+    "complex_frequency_samples": [
+      [
+        0.4,
+        0.2
+      ],
+      [
+        1.2,
+        -0.7
+      ],
+      [
+        5.0,
+        2.5
+      ],
+      [
+        18.0,
+        -9.0
+      ],
+      [
+        100.0,
+        50.0
+      ],
+      [
+        1200.0,
+        -600.0
+      ],
+      [
+        10000.0,
+        3000.0
+      ]
+    ],
+    "diffusivities": [
+      0.42,
+      1.35,
+      2.1
+    ],
+    "epsilon": 0.013,
+    "layer_widths": [
+      0.73,
+      0.91,
+      0.68
+    ]
+  },
+  "sector_invertibility_sample_count": 700,
+  "sector_minimum_sampled_singular_value": 3.0345841710841085e-11,
+  "source_sha256": "876e1b5974803b9dbf97ddfe9847051519da2d4fc407e5fd1d6775dd97bb228e",
+  "symbolic_k2_checks": [
+    true,
+    true,
+    true
+  ],
+  "verdict": "PASS",
+  "weighted_symmetry_errors": {
+    "CC": [
+      0.0,
+      0.0
+    ],
+    "CO": [
+      1.1102230246251565e-16,
+      1.3877787807814457e-17
+    ],
+    "OC": [
+      2.220446049250313e-16,
+      0.0
+    ],
+    "OO": [
+      0.0,
+      0.0
+    ]
+  }
+}

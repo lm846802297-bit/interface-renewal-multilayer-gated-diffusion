@@ -1,0 +1,126 @@
+{
+  "purpose": "Derived stationary gate statistics and single-encounter restart baselines for the existing N=2 and N=3 Weibull transport benchmarks. These are analytic post-processing results, not new simulations.",
+  "N2": {
+    "gate_parameters": {
+      "k_C": 1.5,
+      "tau_C": 0.8,
+      "k_O": 1.8,
+      "tau_O": 1.1
+    },
+    "mean_closed_residence": 0.7221962343607469,
+    "mean_open_residence": 0.9782154056974341,
+    "cycle_mean": 1.700411640058181,
+    "stationary_open_probability": 0.5752815275152807,
+    "stationary_closed_probability": 0.4247184724847192,
+    "expected_number_open": 1.1505630550305614,
+    "probability_number_open": [
+      0.18038578086975324,
+      0.4886653832299321,
+      0.3309488359003147
+    ],
+    "interface_restart_weights": [
+      {
+        "interface": 1,
+        "D_left": 0.7,
+        "D_right": 1.2,
+        "p_restart_left": 0.3684210526315789,
+        "p_restart_right": 0.631578947368421,
+        "stationary_one_encounter_left_to_right": 0.36333570158859835,
+        "stationary_one_encounter_right_to_left": 0.21194582592668235
+      },
+      {
+        "interface": 2,
+        "D_left": 1.2,
+        "D_right": 0.5,
+        "p_restart_left": 0.7058823529411765,
+        "p_restart_right": 0.29411764705882354,
+        "stationary_one_encounter_left_to_right": 0.16920044926920022,
+        "stationary_one_encounter_right_to_left": 0.40608107824608053
+      }
+    ]
+  },
+  "N3": {
+    "gate_parameters": {
+      "k_C": 1.4,
+      "tau_C": 0.8,
+      "k_O": 1.8,
+      "tau_O": 1.05
+    },
+    "mean_closed_residence": 0.7291386717105395,
+    "mean_open_residence": 0.9337510690748235,
+    "cycle_mean": 1.662889740785363,
+    "stationary_open_probability": 0.5615231402136284,
+    "stationary_closed_probability": 0.4384768597863716,
+    "expected_number_open": 1.684569420640885,
+    "probability_number_open": [
+      0.0843024189723719,
+      0.3238786127872365,
+      0.4147660968675261,
+      0.17705287137286543
+    ],
+    "interface_restart_weights": [
+      {
+        "interface": 1,
+        "D_left": 0.7,
+        "D_right": 1.2,
+        "p_restart_left": 0.3684210526315789,
+        "p_restart_right": 0.631578947368421,
+        "stationary_one_encounter_left_to_right": 0.3546461938191337,
+        "stationary_one_encounter_right_to_left": 0.20687694639449464
+      },
+      {
+        "interface": 2,
+        "D_left": 1.2,
+        "D_right": 0.5,
+        "p_restart_left": 0.7058823529411765,
+        "p_restart_right": 0.29411764705882354,
+        "stationary_one_encounter_left_to_right": 0.16515386476871424,
+        "stationary_one_encounter_right_to_left": 0.3963692754449142
+      },
+      {
+        "interface": 3,
+        "D_left": 0.5,
+        "D_right": 1,
+        "p_restart_left": 0.3333333333333333,
+        "p_restart_right": 0.6666666666666666,
+        "stationary_one_encounter_left_to_right": 0.3743487601424189,
+        "stationary_one_encounter_right_to_left": 0.18717438007120946
+      }
+    ]
+  },
+  "dimensionless_time_scale": {
+    "definition": "Theta_{r,g}^{(j)} = mu_{r,g} / t_D,j with t_D,j = ell_j^2 / D_j",
+    "equivalent": "Theta_{r,g}^{(j)} = mu_{r,g} D_j / ell_j^2",
+    "interpretation": {
+      "Theta_much_less_than_1": "gate residence is short relative to layer diffusion time; switching is fast on the layer-crossing scale",
+      "Theta_order_1": "gate residence and layer diffusion times compete",
+      "Theta_much_greater_than_1": "gate residence is long relative to layer diffusion time; the gate is quasi-static over a typical layer crossing"
+    },
+    "note": "Numerical values require the physical or nondimensional layer widths ell_j. The benchmark summaries record diffusivities and equal-layer geometry for N=3 but do not provide a complete dimensional length scale in the input JSON, so no numerical Theta values are asserted."
+  },
+  "interpretation_note": "The stationary gate configuration probabilities are marginals of the autonomous independent gate process. They are not particle layer-occupation probabilities. The one-encounter transmission baselines multiply stationary open probability by the appropriate diffusion-weighted restart probability; they are not long-time effective fluxes, because successive arrival events can correlate particle position with gate histories.",
+  "equilibrium_spatial_occupation": {
+    "invariant_measure": "dx tensor Pi_N for the zero-offset coupled process",
+    "formula": "P_j_eq = ell_j / sum_m ell_m",
+    "N2": {
+      "layer_widths": "not specified in the archived benchmark summary",
+      "occupations": "ell_j / sum_m ell_m; no numerical equal-layer values asserted"
+    },
+    "N3": {
+      "geometry": "four equal-width layers",
+      "occupations": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "scope": "zero-offset process; does not assert finite-offset Weibull Hilbert-resolvent convergence"
+  },
+  "layer_occupation_resolvent": {
+    "formula": "P_hat_j(s)=<1, M_j(y0;s) rho0>",
+    "integrated_source_method": "integrate the 2N source equations over observation layer I_j; the coefficient operator is unchanged and only the right-hand side changes",
+    "factorization_count": "one common interface-source factorization, with N+1 integrated right-hand sides",
+    "numerical_time_curves": "not yet computed"
+  }
+}

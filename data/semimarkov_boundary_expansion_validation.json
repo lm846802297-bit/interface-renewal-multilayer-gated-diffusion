@@ -1,0 +1,346 @@
+{
+  "benchmark": {
+    "gate_approximation": "alternating Erlang-2 phase-type gate C1->C2->O1->O2->C1",
+    "column_generator_Q": [
+      [
+        -1.3,
+        0,
+        0,
+        0.8
+      ],
+      [
+        1.3,
+        -1.3,
+        0,
+        0
+      ],
+      [
+        0,
+        1.3,
+        -0.8,
+        0
+      ],
+      [
+        0,
+        0,
+        0.8,
+        -0.8
+      ]
+    ],
+    "gate_state_order": [
+      "C1",
+      "C2",
+      "O1",
+      "O2"
+    ],
+    "closed_projection": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "phase_rates": {
+      "C_stage_rate": 1.3,
+      "O_stage_rate": 0.8
+    },
+    "diffusitivies": [
+      0.7,
+      1.2
+    ],
+    "restart_probabilities": [
+      0.3684210526315789,
+      0.6315789473684211
+    ],
+    "laplace_points": [
+      [
+        0.4,
+        0
+      ],
+      [
+        0.9,
+        0.3
+      ],
+      [
+        1.7,
+        0.8
+      ]
+    ],
+    "epsilons": [
+      0.04,
+      0.02,
+      0.01,
+      0.005,
+      0.0025
+    ],
+    "interface_trace_vectors": {
+      "v_minus": [
+        [
+          0.7,
+          0.1
+        ],
+        [
+          -0.2,
+          0.3
+        ],
+        [
+          0.2,
+          0.2
+        ],
+        [
+          -0.3,
+          0.4
+        ]
+      ],
+      "v_plus": [
+        [
+          0.4,
+          -0.2
+        ],
+        [
+          0.9,
+          0.1
+        ],
+        [
+          0.2,
+          0.2
+        ],
+        [
+          -0.3,
+          0.4
+        ]
+      ],
+      "open_fick_state": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0.37,
+          0.11
+        ],
+        [
+          -0.22,
+          0.19
+        ]
+      ]
+    }
+  },
+  "source_sha256": "d519812a72e248ba84a8195e1edc19fe4f565092347dbe735d1619f41b0c5040",
+  "input_sha256": "e1f1c479125cdb2e19c9e2030e40a6c4eea662a2fa8a9d4df987e5a2bab02eb3",
+  "runtime_environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "architecture": "x86_64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_cpu_count": 5,
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "results": [
+    {
+      "s_real": 0.4,
+      "s_imag": 0,
+      "epsilon": 0.04,
+      "closed_left_residual_norm": 0.0022183185106622464,
+      "closed_right_residual_norm": 0.0010527772965332448,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.0007873156839924506,
+      "closed_left_scaled_coefficient_error": 0.002863116139287586,
+      "closed_right_scaled_coefficient_error": 0.0011995900608429175,
+      "open_scaled_coefficient_error": 0.0014157640379723465
+    },
+    {
+      "s_real": 0.4,
+      "s_imag": 0,
+      "epsilon": 0.02,
+      "closed_left_residual_norm": 0.000554757536019577,
+      "closed_right_residual_norm": 0.0002630033689111131,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.00019706945750914593,
+      "closed_left_scaled_coefficient_error": 0.0014983484116761476,
+      "closed_right_scaled_coefficient_error": 0.0005687057131013545,
+      "open_scaled_coefficient_error": 0.00074009723319316
+    },
+    {
+      "s_real": 0.4,
+      "s_imag": 0,
+      "epsilon": 0.01,
+      "closed_left_residual_norm": 0.00013872452185803997,
+      "closed_right_residual_norm": 0.0000657292868386051,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.00004929994637727883,
+      "closed_left_scaled_coefficient_error": 0.0007691059038359127,
+      "closed_right_scaled_coefficient_error": 0.0002767079722883308,
+      "open_scaled_coefficient_error": 0.00037821005137705704
+    },
+    {
+      "s_real": 0.4,
+      "s_imag": 0,
+      "epsilon": 0.005,
+      "closed_left_residual_norm": 0.000034686329736197256,
+      "closed_right_residual_norm": 0.00001642977167776862,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.000012329216925511669,
+      "closed_left_scaled_coefficient_error": 0.00038990671989339016,
+      "closed_right_scaled_coefficient_error": 0.00013646003577454094,
+      "open_scaled_coefficient_error": 0.00019115814624914957
+    },
+    {
+      "s_real": 0.4,
+      "s_imag": 0,
+      "epsilon": 0.0025,
+      "closed_left_residual_norm": 0.0000086722828130606,
+      "closed_right_residual_norm": 0.000004107133182949102,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.000003082842884929045,
+      "closed_left_scaled_coefficient_error": 0.00019633607371249493,
+      "closed_right_scaled_coefficient_error": 0.00006775878132308258,
+      "open_scaled_coefficient_error": 0.00009609390162867332
+    },
+    {
+      "s_real": 0.9,
+      "s_imag": 0.3,
+      "epsilon": 0.04,
+      "closed_left_residual_norm": 0.002646969525174091,
+      "closed_right_residual_norm": 0.0014013131543017209,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.001107863285913908,
+      "closed_left_scaled_coefficient_error": 0.0028609095782253504,
+      "closed_right_scaled_coefficient_error": 0.0012585159403416596,
+      "open_scaled_coefficient_error": 0.0018691188331249138
+    },
+    {
+      "s_real": 0.9,
+      "s_imag": 0.3,
+      "epsilon": 0.02,
+      "closed_left_residual_norm": 0.0006617928655022624,
+      "closed_right_residual_norm": 0.00035013143630438476,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.00027729728682308386,
+      "closed_left_scaled_coefficient_error": 0.0014872429453292066,
+      "closed_right_scaled_coefficient_error": 0.0005825356259423801,
+      "open_scaled_coefficient_error": 0.0009893270333518472
+    },
+    {
+      "s_real": 0.9,
+      "s_imag": 0.3,
+      "epsilon": 0.01,
+      "closed_left_residual_norm": 0.00016547274035099525,
+      "closed_right_residual_norm": 0.00008751215438182129,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.00006936993343100982,
+      "closed_left_scaled_coefficient_error": 0.0007651168329418151,
+      "closed_right_scaled_coefficient_error": 0.00028003796511328423,
+      "open_scaled_coefficient_error": 0.0005085007169240884
+    },
+    {
+      "s_real": 0.9,
+      "s_imag": 0.3,
+      "epsilon": 0.005,
+      "closed_left_residual_norm": 0.00004137238980369951,
+      "closed_right_residual_norm": 0.00002187569408374443,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.000017348446660773317,
+      "closed_left_scaled_coefficient_error": 0.00038876558330194565,
+      "closed_right_scaled_coefficient_error": 0.00013727556003546797,
+      "open_scaled_coefficient_error": 0.00025772675651158054
+    },
+    {
+      "s_real": 0.9,
+      "s_imag": 0.3,
+      "epsilon": 0.0025,
+      "closed_left_residual_norm": 0.000010343694275955348,
+      "closed_right_residual_norm": 0.000005468645672007659,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.000004337873465558473,
+      "closed_left_scaled_coefficient_error": 0.00019603331765269023,
+      "closed_right_scaled_coefficient_error": 0.00006796046146178139,
+      "open_scaled_coefficient_error": 0.00012973456264608318
+    },
+    {
+      "s_real": 1.7,
+      "s_imag": 0.8,
+      "epsilon": 0.04,
+      "closed_left_residual_norm": 0.003396928393920117,
+      "closed_right_residual_norm": 0.001998047336598818,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.001693678912775256,
+      "closed_left_scaled_coefficient_error": 0.003058885533432327,
+      "closed_right_scaled_coefficient_error": 0.0013848362184846455,
+      "open_scaled_coefficient_error": 0.002560829872403722
+    },
+    {
+      "s_real": 1.7,
+      "s_imag": 0.8,
+      "epsilon": 0.02,
+      "closed_left_residual_norm": 0.000849057330900304,
+      "closed_right_residual_norm": 0.0004992766600229908,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.00042387294810028475,
+      "closed_left_scaled_coefficient_error": 0.0015021861156524078,
+      "closed_right_scaled_coefficient_error": 0.0006099167702812409,
+      "open_scaled_coefficient_error": 0.0013900762335239643
+    },
+    {
+      "s_real": 1.7,
+      "s_imag": 0.8,
+      "epsilon": 0.01,
+      "closed_left_residual_norm": 0.00021227146416804738,
+      "closed_right_residual_norm": 0.0001247972667027632,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.00010603313761556389,
+      "closed_left_scaled_coefficient_error": 0.000764605881561533,
+      "closed_right_scaled_coefficient_error": 0.0002862436290667329,
+      "open_scaled_coefficient_error": 0.0007227757598915416
+    },
+    {
+      "s_real": 1.7,
+      "s_imag": 0.8,
+      "epsilon": 0.005,
+      "closed_left_residual_norm": 0.00005307056925778567,
+      "closed_right_residual_norm": 0.000031197047642232254,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.00002651691379874585,
+      "closed_left_scaled_coefficient_error": 0.0003881275496616592,
+      "closed_right_scaled_coefficient_error": 0.00013873868077373262,
+      "open_scaled_coefficient_error": 0.00036835896338678295
+    },
+    {
+      "s_real": 1.7,
+      "s_imag": 0.8,
+      "epsilon": 0.0025,
+      "closed_left_residual_norm": 0.000013268093488989149,
+      "closed_right_residual_norm": 0.000007799007536504672,
+      "open_continuity_residual_norm": 0,
+      "open_flux_residual_norm": 0.000006630339469770459,
+      "closed_left_scaled_coefficient_error": 0.00019581169238305885,
+      "closed_right_scaled_coefficient_error": 0.00006831465594203721,
+      "open_scaled_coefficient_error": 0.00018592664274016087
+    }
+  ],
+  "runtime_seconds": 0.008761018001678167
+}
