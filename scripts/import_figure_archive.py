@@ -106,7 +106,7 @@ def main() -> None:
     migration["pending_binary_count"] = sum(
         1
         for x in migration_files
-        if x.get("binary") and x.get("status") not in {"verified_and_materialized", "verified_and_committed", "blob_created_sha_verified"}
+        if x.get("binary") and x.get("status") not in {"verified_and_materialized", "verified_and_committed", "blob_created_sha_verified", "committed_sha_verified"}
     )
     migration["binary_status"] = "All research archives and all 24 figure outputs are verified."
     migration["figure_archive"]["committed_path"] = "artifacts/manuscript-figures-20261210.zip"
