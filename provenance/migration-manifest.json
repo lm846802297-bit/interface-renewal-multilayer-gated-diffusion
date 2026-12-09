@@ -1792,7 +1792,8 @@
       "source_commit": "1a96f4bbf0aeb61572d936f9a1156633f06d0d90",
       "source_blob_sha": "834c668645626f5cbfb6fbd752b1955d67623596",
       "size_bytes": 7345,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "artifacts/corrected_weibull_n2_archive.tar.gz",
@@ -1801,7 +1802,8 @@
       "source_commit": "1b18bb6208e583e464899bd40c64268b3ea8529b",
       "source_blob_sha": "c9588aafd78a7bb88bee8fd04d56f693e39c4ed8",
       "size_bytes": 11785,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "artifacts/full-renewal-block-sources.tar.gz",
@@ -1810,7 +1812,8 @@
       "source_commit": "1a96f4bbf0aeb61572d936f9a1156633f06d0d90",
       "source_blob_sha": "f830ae12eab9b8a653c2481fbb3fec0f8aeac8d4",
       "size_bytes": 7367,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "artifacts/matrixfree_gmres_archive.tar.gz",
@@ -1819,7 +1822,8 @@
       "source_commit": "e2d83a48b378447de93ae430df9f57b1c94f88bd",
       "source_blob_sha": "c402c91ff2eeab4ec5a940207481e8184fc0d61b",
       "size_bytes": 10424,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "artifacts/n3_weibull_banded_archive.tar.gz",
@@ -1828,7 +1832,8 @@
       "source_commit": "e2d83a48b378447de93ae430df9f57b1c94f88bd",
       "source_blob_sha": "97a33b424a49f416708d37aa3415a11950835257",
       "size_bytes": 9172,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "artifacts/n3_weibull_corrected_archive.tar.gz",
@@ -1837,7 +1842,8 @@
       "source_commit": "e2d83a48b378447de93ae430df9f57b1c94f88bd",
       "source_blob_sha": "d804550298d4a80360b0936145cb1c08eaa29147",
       "size_bytes": 8077,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "artifacts/validate_n3_weibull_age_factorization.py.gz",
@@ -1846,7 +1852,8 @@
       "source_commit": "e2d83a48b378447de93ae430df9f57b1c94f88bd",
       "source_blob_sha": "224312f9df01bf9b0162c421900b886e6fc8e7b8",
       "size_bytes": 1853,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "artifacts/weibull_age_fv_vs_renewal_archive.tar.gz",
@@ -1855,7 +1862,8 @@
       "source_commit": "1b18bb6208e583e464899bd40c64268b3ea8529b",
       "source_blob_sha": "b8d92fafd660cbdb3e3f7729667e622a483a6c7f",
       "size_bytes": 12585,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "data/full-renewal-block-end-to-end-results.json.gz",
@@ -1864,7 +1872,8 @@
       "source_commit": "1a96f4bbf0aeb61572d936f9a1156633f06d0d90",
       "source_blob_sha": "42fecfc100eb6df1fb5fd6767cf04a526cd56269",
       "size_bytes": 3282,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "data/n3_fast_gating_uniform_remainder_results.json.gz",
@@ -1873,7 +1882,8 @@
       "source_commit": "cd9cdeea57fe71e913c71116377e2ad5268eae9c",
       "source_blob_sha": "d383dbb05e2efee55b6d9288b1636fa8d7d2e02f",
       "size_bytes": 5963,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "data/n3_fast_gating_validation.json.gz",
@@ -1882,7 +1892,8 @@
       "source_commit": "cd9cdeea57fe71e913c71116377e2ad5268eae9c",
       "source_blob_sha": "b5a64c85cf26b0d1479e2ca38736a8d5316ca8c7",
       "size_bytes": 8920,
-      "status": "pending_binary_transfer"
+      "status": "pending_binary_transfer",
+      "binary": true
     },
     {
       "path": "manuscript/figures/figure01_renewal_architecture.pdf",
@@ -2053,7 +2064,7 @@
       "binary": true
     }
   ],
-  "binary_file_count": 24,
-  "text_file_count": 188,
+  "binary_file_count": 35,
+  "text_file_count": 177,
   "binary_status": "pending transfer"
 }
