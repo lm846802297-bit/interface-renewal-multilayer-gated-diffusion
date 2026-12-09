@@ -5,17 +5,17 @@
 - Source: lm846802297-bit/physics-research-incubator
 - Integrated manuscript commit: 7adf35a5d94ae7a50208b0191817c24d8d7240ef
 - Target: lm846802297-bit/interface-renewal-multilayer-gated-diffusion (Public)
-- Source branch snapshots consolidated: 12
+- Source branch snapshots consolidated: 13
 - Curated current source files: 178
-- Earlier topic revisions preserved: 10
+- Earlier topic revisions preserved: 11
 
 ## Migrated content
 
-- 177 text/source/data/provenance files are committed.
-- All 177 text file Git blob SHA-1 values match their original source blobs exactly.
+- 178 text/source/data/provenance files are committed.
+- Every migrated text file Git blob SHA-1 value matches its original source blob exactly.
 - 11 compressed research archives and native compressed result files are committed.
 - All 11 binary research archive Git blob SHA-1 values match their original source blobs exactly.
-- 10 earlier versions of four evolving theory notes are preserved under history/topic-revisions/.
+- 11 earlier versions of evolving theory notes are preserved under history/topic-revisions/.
 - No unrelated diffusion/Robin research notes were included.
 - No physical transport simulation was rerun.
 

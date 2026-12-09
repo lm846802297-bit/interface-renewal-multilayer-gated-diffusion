@@ -21,6 +21,24 @@
       "tree_retrieved": true
     },
     {
+      "branch": "manuscript/full-paper-integration",
+      "commit": "cd9cdeea57fe71e913c71116377e2ad5268eae9c",
+      "date": "2026-12-09T18:00:25Z",
+      "tree_retrieved": true
+    },
+    {
+      "branch": "manuscript/general-n-renewal-main-theorem",
+      "commit": "7220fc235b312a9b47bc7270c5de42493901abc1",
+      "date": "2026-12-08T09:39:45Z",
+      "tree_retrieved": true
+    },
+    {
+      "branch": "manuscript/weibull-application-chapter",
+      "commit": "a487ae9a7ab5df894c987ac7c4e2c64ff0e580a9",
+      "date": "2026-12-08T09:44:48Z",
+      "tree_retrieved": true
+    },
+    {
       "branch": "research/multilayer-stochastic-gated-interfaces",
       "commit": "71df1ab348d1caef309b8830035f1e5f2a0817fa",
       "date": "2026-12-07T16:45:32Z",
@@ -30,6 +48,12 @@
       "branch": "research/semimarkov-age-graph-domain",
       "commit": "faf61264d3091879090404c388098693360f0ef9",
       "date": "2026-12-07T19:10:41Z",
+      "tree_retrieved": true
+    },
+    {
+      "branch": "research/semimarkov-hilbert-resolvent",
+      "commit": "008400b1b0d51987f9dd99cf4fe4ae12a79583a8",
+      "date": "2026-12-07T19:40:42Z",
       "tree_retrieved": true
     },
     {
@@ -54,24 +78,6 @@
       "branch": "research/weibull-joint-core-closure",
       "commit": "af41d028f08468122789b6de9f34e4e08d9ba61a",
       "date": "2026-12-08T05:45:02Z",
-      "tree_retrieved": true
-    },
-    {
-      "branch": "manuscript/general-n-renewal-main-theorem",
-      "commit": "7220fc235b312a9b47bc7270c5de42493901abc1",
-      "date": "2026-12-08T09:39:45Z",
-      "tree_retrieved": true
-    },
-    {
-      "branch": "manuscript/weibull-application-chapter",
-      "commit": "a487ae9a7ab5df894c987ac7c4e2c64ff0e580a9",
-      "date": "2026-12-08T09:44:48Z",
-      "tree_retrieved": true
-    },
-    {
-      "branch": "manuscript/full-paper-integration",
-      "commit": "cd9cdeea57fe71e913c71116377e2ad5268eae9c",
-      "date": "2026-12-09T18:00:25Z",
       "tree_retrieved": true
     }
   ]
