@@ -19,12 +19,19 @@
 - No unrelated diffusion/Robin research notes were included.
 - No physical transport simulation was rerun.
 
-## Remaining figure binaries
+## Final figure archive import
 
 The original figure archive contains 24 outputs: 11 numbered manuscript PDFs, 11 matching PNGs, and one diagnostic in each format. The archive is independently verified:
 
 - Filename: manuscript-figures-20261210.zip
+- Destination: artifacts/manuscript-figures-20261210.zip
 - Size: 1,560,966 bytes
 - SHA-256: e5f5c588a850c3150f625f94281a4f2fc82092412812e482e028459fa5608eaa
 
-The individual PDF/PNG hashes and byte sizes are retained in manuscript/provenance/figure-build-manifest-20261210.json and provenance/migration-manifest.json. The 24 figure binaries are the only remaining binary migration items.
+To complete the final binary step:
+
+1. Upload the original ZIP to this repository at artifacts/manuscript-figures-20261210.zip using GitHub's Add file → Upload files interface.
+2. Commit the upload to main.
+3. The workflow Import verified manuscript figure archive runs automatically. It verifies the archive SHA-256, ZIP CRC, all 24 output sizes and SHA-256 values, extracts only the files listed in the build manifest, updates the migration manifest and commits the figure binaries.
+
+The workflow never reruns physical simulations or regenerates the figures.

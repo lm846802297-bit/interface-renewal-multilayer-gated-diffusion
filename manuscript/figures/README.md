@@ -4,9 +4,10 @@ The authoritative 2026-12-10 build generated 11 numbered manuscript PDFs, 11 mat
 
 Original delivery archive:
 - Filename: manuscript-figures-20261210.zip
+- Repository destination: artifacts/manuscript-figures-20261210.zip
 - Size: 1,560,966 bytes
 - SHA-256: e5f5c588a850c3150f625f94281a4f2fc82092412812e482e028459fa5608eaa
 
 All 24 output names, byte sizes and SHA-256 fingerprints are recorded in ../provenance/figure-build-manifest-20261210.json. The archive was independently rechecked: ZIP integrity passed and all 24 output hashes matched.
 
-The 24 PDF/PNG binaries are the only remaining binary migration items. Their pending status is tracked in provenance/migration-manifest.json. Do not regenerate the physical simulations to recreate these outputs; the figure-only build uses the archived numerical data.
+Upload the original ZIP to the repository destination above. The GitHub Actions workflow then verifies the archive and imports the 24 PDF/PNG files into this directory. It does not rerun physical simulations.
