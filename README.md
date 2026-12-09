@@ -49,6 +49,10 @@ python manuscript/verification/n2_boundary_matrix/verify_n2_boundary_matrix.py
 
 The figure-only build uses archived data and does not rerun the physical transport simulations. The PDF/PNG outputs are indexed by SHA-256 in manuscript/provenance/figure-build-manifest-20261210.json. Their original archive fingerprint and individual output hashes are recorded in manuscript/figures/README.md.
 
+## Migration and figure assets
+
+The full source migration record is in [MIGRATION.md](MIGRATION.md). The file-level source/target fingerprints are in provenance/migration-manifest.json. The 11 archived solver packages are committed. To import the 24 frozen PDF/PNG outputs, upload the original archive to artifacts/manuscript-figures-20261210.zip; the verified import workflow then checks every hash and commits the outputs without rerunning simulations.
+
 ## Provenance
 
 The original research source was lm846802297-bit/physics-research-incubator. The integrated manuscript revision was merged through PR #19 at commit:

@@ -7,7 +7,7 @@
   "source_branch_count": 13,
   "migrated_text_file_count": 178,
   "historical_topic_revision_count": 11,
-  "pending_research_binary_count": 11,
+  "pending_research_binary_count": 0,
   "pending_figure_binary_count": 24,
   "figure_archive": {
     "filename": "manuscript-figures-20261210.zip",
@@ -22,7 +22,7 @@
       "source_commit": "1a96f4bbf0aeb61572d936f9a1156633f06d0d90",
       "source_blob_sha": "834c668645626f5cbfb6fbd752b1955d67623596",
       "size_bytes": 7345,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "834c668645626f5cbfb6fbd752b1955d67623596"
     },
@@ -33,7 +33,7 @@
       "source_commit": "1b18bb6208e583e464899bd40c64268b3ea8529b",
       "source_blob_sha": "c9588aafd78a7bb88bee8fd04d56f693e39c4ed8",
       "size_bytes": 11785,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "c9588aafd78a7bb88bee8fd04d56f693e39c4ed8"
     },
@@ -44,7 +44,7 @@
       "source_commit": "1a96f4bbf0aeb61572d936f9a1156633f06d0d90",
       "source_blob_sha": "f830ae12eab9b8a653c2481fbb3fec0f8aeac8d4",
       "size_bytes": 7367,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "f830ae12eab9b8a653c2481fbb3fec0f8aeac8d4"
     },
@@ -55,7 +55,7 @@
       "source_commit": "e2d83a48b378447de93ae430df9f57b1c94f88bd",
       "source_blob_sha": "c402c91ff2eeab4ec5a940207481e8184fc0d61b",
       "size_bytes": 10424,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "c402c91ff2eeab4ec5a940207481e8184fc0d61b"
     },
@@ -66,7 +66,7 @@
       "source_commit": "e2d83a48b378447de93ae430df9f57b1c94f88bd",
       "source_blob_sha": "97a33b424a49f416708d37aa3415a11950835257",
       "size_bytes": 9172,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "97a33b424a49f416708d37aa3415a11950835257"
     },
@@ -77,7 +77,7 @@
       "source_commit": "e2d83a48b378447de93ae430df9f57b1c94f88bd",
       "source_blob_sha": "d804550298d4a80360b0936145cb1c08eaa29147",
       "size_bytes": 8077,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "d804550298d4a80360b0936145cb1c08eaa29147"
     },
@@ -88,7 +88,7 @@
       "source_commit": "e2d83a48b378447de93ae430df9f57b1c94f88bd",
       "source_blob_sha": "224312f9df01bf9b0162c421900b886e6fc8e7b8",
       "size_bytes": 1853,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "224312f9df01bf9b0162c421900b886e6fc8e7b8"
     },
@@ -99,7 +99,7 @@
       "source_commit": "1b18bb6208e583e464899bd40c64268b3ea8529b",
       "source_blob_sha": "b8d92fafd660cbdb3e3f7729667e622a483a6c7f",
       "size_bytes": 12585,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "b8d92fafd660cbdb3e3f7729667e622a483a6c7f"
     },
@@ -111,7 +111,7 @@
       "source_blob_sha": "5bc08d3077cc4e4fddaabf0514b3def7433c437f",
       "target_blob_sha": "5bc08d3077cc4e4fddaabf0514b3def7433c437f",
       "size_bytes": 3729,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/benchmark_block_tridiagonal_solver.py",
@@ -121,7 +121,7 @@
       "source_blob_sha": "9b5f82d5164d2c1da6aec651ebf9174dca3fe89d",
       "target_blob_sha": "9b5f82d5164d2c1da6aec651ebf9174dca3fe89d",
       "size_bytes": 6192,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/benchmark_n_interface_renewal_vs_fv.py",
@@ -131,7 +131,7 @@
       "source_blob_sha": "1b3a924923fd3583cee426a5d9256288191ecd83",
       "target_blob_sha": "1b3a924923fd3583cee426a5d9256288191ecd83",
       "size_bytes": 10770,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/compare_n3_mc_to_fv.py",
@@ -141,7 +141,7 @@
       "source_blob_sha": "7368d3abfa9d2c77bbd017ffe5564345800fa4c7",
       "target_blob_sha": "7368d3abfa9d2c77bbd017ffe5564345800fa4c7",
       "size_bytes": 4944,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/compare_n3_renewal_to_fv.py",
@@ -151,7 +151,7 @@
       "source_blob_sha": "cbf320e140b14918cf7238fc1fbe265de0bd56fa",
       "target_blob_sha": "cbf320e140b14918cf7238fc1fbe265de0bd56fa",
       "size_bytes": 5129,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/compare_renewal_to_fv.py",
@@ -161,7 +161,7 @@
       "source_blob_sha": "b8c4d156e8f0343d893be3d2e29b8f5aaf4a3673",
       "target_blob_sha": "b8c4d156e8f0343d893be3d2e29b8f5aaf4a3673",
       "size_bytes": 7319,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/fast_gating_asymptotic_validation.py",
@@ -171,7 +171,7 @@
       "source_blob_sha": "9fb51f1a80979965d1e268b404fa5ee5f2a5739d",
       "target_blob_sha": "9fb51f1a80979965d1e268b404fa5ee5f2a5739d",
       "size_bytes": 7341,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/fast_gating_uniform_remainder.py",
@@ -181,7 +181,7 @@
       "source_blob_sha": "339d15d2872d7462c119d1f1a34707bf7d4e3759",
       "target_blob_sha": "339d15d2872d7462c119d1f1a34707bf7d4e3759",
       "size_bytes": 11513,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/n3_first_passage.py",
@@ -191,7 +191,7 @@
       "source_blob_sha": "5496c33cdc7d9759e129e28045ba1e5aee5d248f",
       "target_blob_sha": "5496c33cdc7d9759e129e28045ba1e5aee5d248f",
       "size_bytes": 13842,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/n3_fpt_mc.cpp",
@@ -201,7 +201,7 @@
       "source_blob_sha": "24b5b8d3d599487b269ef5bca4bc3f1bb68b58fc",
       "target_blob_sha": "24b5b8d3d599487b269ef5bca4bc3f1bb68b58fc",
       "size_bytes": 3546,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/n3_gate_mc.cpp",
@@ -211,7 +211,7 @@
       "source_blob_sha": "102cf38df6f993ed5574f8ba67265c5f8a217fa1",
       "target_blob_sha": "102cf38df6f993ed5574f8ba67265c5f8a217fa1",
       "size_bytes": 4207,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/n3_slow_gating_asymptotics.py",
@@ -221,7 +221,7 @@
       "source_blob_sha": "d7cd0aace12ee0dc0f582df21e12e18d85e24f49",
       "target_blob_sha": "d7cd0aace12ee0dc0f582df21e12e18d85e24f49",
       "size_bytes": 8781,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/n3_weibull_block_thomas.py",
@@ -231,7 +231,7 @@
       "source_blob_sha": "e5a0d9b4834ec8f46d6e0d1256c6dcaad2e460fe",
       "target_blob_sha": "e5a0d9b4834ec8f46d6e0d1256c6dcaad2e460fe",
       "size_bytes": 23,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/review_fast_gating_modal_coupling.py",
@@ -241,7 +241,7 @@
       "source_blob_sha": "f9bf6aa439b89d2aa2589aec2b42fddb27230e31",
       "target_blob_sha": "f9bf6aa439b89d2aa2589aec2b42fddb27230e31",
       "size_bytes": 7634,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_age_projection_graph_bound.py",
@@ -251,7 +251,7 @@
       "source_blob_sha": "f387d3ccec40671f6445f0c4ed3d4d05ca95b794",
       "target_blob_sha": "f387d3ccec40671f6445f0c4ed3d4d05ca95b794",
       "size_bytes": 5221,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_finite_phase_hilbert_resolvent.py",
@@ -261,7 +261,7 @@
       "source_blob_sha": "6d2030a06edf4cc943b3fdbfa13466e75942d1b8",
       "target_blob_sha": "6d2030a06edf4cc943b3fdbfa13466e75942d1b8",
       "size_bytes": 7353,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_n3_fpt_renewal_identity.py",
@@ -271,7 +271,7 @@
       "source_blob_sha": "9bb47089cf9c0fdab5819d9269aba6a57222137e",
       "target_blob_sha": "9bb47089cf9c0fdab5819d9269aba6a57222137e",
       "size_bytes": 4471,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_n3_renewal.py",
@@ -281,7 +281,7 @@
       "source_blob_sha": "0f703702b17410e23da87e9b90e26bc65fc7a2b8",
       "target_blob_sha": "0f703702b17410e23da87e9b90e26bc65fc7a2b8",
       "size_bytes": 7889,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_n3_semimarkov_age_kernel.py",
@@ -291,7 +291,7 @@
       "source_blob_sha": "36dca571b9c0e3d1626e7b9bb3e5b1f1e9c489a2",
       "target_blob_sha": "36dca571b9c0e3d1626e7b9bb3e5b1f1e9c489a2",
       "size_bytes": 7836,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_semimarkov_boundary_expansion.py",
@@ -301,7 +301,7 @@
       "source_blob_sha": "b0c0459691087465337a10fba9bc332498c52b21",
       "target_blob_sha": "b0c0459691087465337a10fba9bc332498c52b21",
       "size_bytes": 7003,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_single_gate_age_kernel.py",
@@ -311,7 +311,7 @@
       "source_blob_sha": "62a89120147e6f7a7bd4825f20d6d7919ddac030",
       "target_blob_sha": "62a89120147e6f7a7bd4825f20d6d7919ddac030",
       "size_bytes": 10493,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_two_gate_age_kernel.py",
@@ -321,7 +321,7 @@
       "source_blob_sha": "65e27ea8daa8436d41eb639700242f295f186d42",
       "target_blob_sha": "65e27ea8daa8436d41eb639700242f295f186d42",
       "size_bytes": 9999,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_two_gate_renewal.py",
@@ -331,7 +331,7 @@
       "source_blob_sha": "a3fc886d466127913b842dcc73ed2b0dd5c7ae0a",
       "target_blob_sha": "a3fc886d466127913b842dcc73ed2b0dd5c7ae0a",
       "size_bytes": 10714,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_weibull_age_dependent_corrector.py",
@@ -341,7 +341,7 @@
       "source_blob_sha": "03e8413fe0b813b11a38b134228761b29c66af8a",
       "target_blob_sha": "03e8413fe0b813b11a38b134228761b29c66af8a",
       "size_bytes": 8607,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_weibull_age_hilbert_moments.py",
@@ -351,7 +351,7 @@
       "source_blob_sha": "82db9a79c0e91b2be7a98774f75ff903e12ee80d",
       "target_blob_sha": "82db9a79c0e91b2be7a98774f75ff903e12ee80d",
       "size_bytes": 3425,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_weibull_finite_offset_weighted_energy.py",
@@ -361,7 +361,7 @@
       "source_blob_sha": "3eff4abed5077d15d569f27a74abadc0695c99bb",
       "target_blob_sha": "3eff4abed5077d15d569f27a74abadc0695c99bb",
       "size_bytes": 10667,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "code/validate_weibull_stationary_trace_identities.py",
@@ -371,7 +371,7 @@
       "source_blob_sha": "c280a72b1bb1b24b1132c2daf216b0aec93fc3c7",
       "target_blob_sha": "c280a72b1bb1b24b1132c2daf216b0aec93fc3c7",
       "size_bytes": 3144,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/age_projection_graph_bound_validation.json",
@@ -381,7 +381,7 @@
       "source_blob_sha": "b371b20f9551d56d57d97e176cac680efa446605",
       "target_blob_sha": "b371b20f9551d56d57d97e176cac680efa446605",
       "size_bytes": 3600,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/block_tridiagonal_solver_results.json",
@@ -391,7 +391,7 @@
       "source_blob_sha": "31451e9b1f121479d54cdb5e9cd1b0955396fe9a",
       "target_blob_sha": "31451e9b1f121479d54cdb5e9cd1b0955396fe9a",
       "size_bytes": 3631,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/fast_gating_modal_coupling_review.json",
@@ -401,7 +401,7 @@
       "source_blob_sha": "e65b95ad76db66bdcaf64594bc07f0d9aa14ad8c",
       "target_blob_sha": "e65b95ad76db66bdcaf64594bc07f0d9aa14ad8c",
       "size_bytes": 3220,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/finite_phase_hilbert_resolvent_validation.json",
@@ -411,7 +411,7 @@
       "source_blob_sha": "e1716d2ead34c220effc8d0fb1ad6125b0fe5a83",
       "target_blob_sha": "e1716d2ead34c220effc8d0fb1ad6125b0fe5a83",
       "size_bytes": 4752,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/full-renewal-block-end-to-end-inputs.json",
@@ -421,7 +421,7 @@
       "source_blob_sha": "0067ea2af87e7c69acfbb8402a10bd923bffc94d",
       "target_blob_sha": "0067ea2af87e7c69acfbb8402a10bd923bffc94d",
       "size_bytes": 260,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/full-renewal-block-end-to-end-results.json.gz",
@@ -430,7 +430,7 @@
       "source_commit": "1a96f4bbf0aeb61572d936f9a1156633f06d0d90",
       "source_blob_sha": "42fecfc100eb6df1fb5fd6767cf04a526cd56269",
       "size_bytes": 3282,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "42fecfc100eb6df1fb5fd6767cf04a526cd56269"
     },
@@ -442,7 +442,7 @@
       "source_blob_sha": "2d5776f449b3fc5e3869243d5337ae5fc8fda968",
       "target_blob_sha": "2d5776f449b3fc5e3869243d5337ae5fc8fda968",
       "size_bytes": 3116,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n_interface_renewal_vs_fv_benchmark_summary.json",
@@ -452,7 +452,7 @@
       "source_blob_sha": "0d7e1fc8e445c0993a364c00c5b610b908bb9f91",
       "target_blob_sha": "0d7e1fc8e445c0993a364c00c5b610b908bb9f91",
       "size_bytes": 2879,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_fast_gating_summary.json",
@@ -462,7 +462,7 @@
       "source_blob_sha": "f9e98001c8b1d2677a7916b1a3181e0228169cef",
       "target_blob_sha": "f9e98001c8b1d2677a7916b1a3181e0228169cef",
       "size_bytes": 4755,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_fast_gating_uniform_remainder_results.json.gz",
@@ -471,7 +471,7 @@
       "source_commit": "cd9cdeea57fe71e913c71116377e2ad5268eae9c",
       "source_blob_sha": "d383dbb05e2efee55b6d9288b1636fa8d7d2e02f",
       "size_bytes": 5963,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "d383dbb05e2efee55b6d9288b1636fa8d7d2e02f"
     },
@@ -483,7 +483,7 @@
       "source_blob_sha": "4cf8789f745e4adfd2c8fa3831be8040db298099",
       "target_blob_sha": "4cf8789f745e4adfd2c8fa3831be8040db298099",
       "size_bytes": 3218,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_fast_gating_validation.json.gz",
@@ -492,7 +492,7 @@
       "source_commit": "cd9cdeea57fe71e913c71116377e2ad5268eae9c",
       "source_blob_sha": "b5a64c85cf26b0d1479e2ca38736a8d5316ca8c7",
       "size_bytes": 8920,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": true,
       "target_blob_sha": "b5a64c85cf26b0d1479e2ca38736a8d5316ca8c7"
     },
@@ -504,7 +504,7 @@
       "source_blob_sha": "92be024346d8b9af75528a921ff5bc129ffaf79c",
       "target_blob_sha": "92be024346d8b9af75528a921ff5bc129ffaf79c",
       "size_bytes": 2891,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_first_passage_summary.json",
@@ -514,7 +514,7 @@
       "source_blob_sha": "1c5e2f4cad2b75aed5935a4e46cc91f7d4b36b49",
       "target_blob_sha": "1c5e2f4cad2b75aed5935a4e46cc91f7d4b36b49",
       "size_bytes": 2908,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_fpt_mc_comparison.json",
@@ -524,7 +524,7 @@
       "source_blob_sha": "77c418cb566073c1673eed224fdda2a35dea8f91",
       "target_blob_sha": "77c418cb566073c1673eed224fdda2a35dea8f91",
       "size_bytes": 5491,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_fpt_renewal_identity.json",
@@ -534,7 +534,7 @@
       "source_blob_sha": "6bbbaeac0cb33ec84652e2ccb908c02ab7dbaac5",
       "target_blob_sha": "6bbbaeac0cb33ec84652e2ccb908c02ab7dbaac5",
       "size_bytes": 813,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_mc_fv_comparison.json",
@@ -544,7 +544,7 @@
       "source_blob_sha": "2671299620ec38d973f595b509b37d51a862ff25",
       "target_blob_sha": "2671299620ec38d973f595b509b37d51a862ff25",
       "size_bytes": 2429,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_renewal_fv_comparison.json",
@@ -554,7 +554,7 @@
       "source_blob_sha": "32c391563c8e0c2b1ebe25059696c5f831174c97",
       "target_blob_sha": "32c391563c8e0c2b1ebe25059696c5f831174c97",
       "size_bytes": 5380,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_renewal_validation.json",
@@ -564,7 +564,7 @@
       "source_blob_sha": "1748a1ffa3008d9ba2b674d9c98b35a54d6d9b5b",
       "target_blob_sha": "1748a1ffa3008d9ba2b674d9c98b35a54d6d9b5b",
       "size_bytes": 4256,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_slow_gating_summary.json",
@@ -574,7 +574,7 @@
       "source_blob_sha": "b409496f8c05711089693329e7ac05bbf58d1ac1",
       "target_blob_sha": "b409496f8c05711089693329e7ac05bbf58d1ac1",
       "size_bytes": 12195,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_weibull_age_factorization_inputs.json",
@@ -584,7 +584,7 @@
       "source_blob_sha": "bb9a2adf1927503b12989f5676b7704d537d8922",
       "target_blob_sha": "bb9a2adf1927503b12989f5676b7704d537d8922",
       "size_bytes": 247,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_weibull_age_factorization_summary.json",
@@ -594,7 +594,7 @@
       "source_blob_sha": "8a0b7d2bce284b391f513e85f0cd24b1d59c8cca",
       "target_blob_sha": "8a0b7d2bce284b391f513e85f0cd24b1d59c8cca",
       "size_bytes": 616,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_weibull_block_thomas_summary.json",
@@ -604,7 +604,7 @@
       "source_blob_sha": "af500b00245990562dae2a14075e064089e0d92b",
       "target_blob_sha": "af500b00245990562dae2a14075e064089e0d92b",
       "size_bytes": 1341,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_weibull_matrixfree_full_resolvent_summary.json",
@@ -614,7 +614,7 @@
       "source_blob_sha": "ba7ac960881074fff34deffc043287450ff46c9d",
       "target_blob_sha": "ba7ac960881074fff34deffc043287450ff46c9d",
       "size_bytes": 1869,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_weibull_renewal_vs_fv_inputs.json",
@@ -624,7 +624,7 @@
       "source_blob_sha": "8a38e7b0396d18fc2a596d9d8a1a99de00466fe9",
       "target_blob_sha": "8a38e7b0396d18fc2a596d9d8a1a99de00466fe9",
       "size_bytes": 389,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/n3_weibull_renewal_vs_fv_summary.json",
@@ -634,7 +634,7 @@
       "source_blob_sha": "e99580d75ea3922210f32f6d467399eec63b27ba",
       "target_blob_sha": "e99580d75ea3922210f32f6d467399eec63b27ba",
       "size_bytes": 1696,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/renewal_fv_comparison.json",
@@ -644,7 +644,7 @@
       "source_blob_sha": "dbec9879127f229bca6345329af2f12a4adeb7c9",
       "target_blob_sha": "dbec9879127f229bca6345329af2f12a4adeb7c9",
       "size_bytes": 4037,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/semimarkov_boundary_expansion_validation.json",
@@ -654,7 +654,7 @@
       "source_blob_sha": "55801b38cb4253245924c8bf8c50eecfbbde82b8",
       "target_blob_sha": "55801b38cb4253245924c8bf8c50eecfbbde82b8",
       "size_bytes": 9923,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/single_gate_age_kernel_validation.json",
@@ -664,7 +664,7 @@
       "source_blob_sha": "4681d63ec357a9fdc45c0aaa98ea500f577c9d18",
       "target_blob_sha": "4681d63ec357a9fdc45c0aaa98ea500f577c9d18",
       "size_bytes": 4054,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/two_gate_age_kernel_validation.json",
@@ -674,7 +674,7 @@
       "source_blob_sha": "24566db351205f9625d41d3d8878a23298e0cdbd",
       "target_blob_sha": "24566db351205f9625d41d3d8878a23298e0cdbd",
       "size_bytes": 6698,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/two_gate_renewal_validation.json",
@@ -684,7 +684,7 @@
       "source_blob_sha": "16cac5de18b878c406d400257af25dde47c27975",
       "target_blob_sha": "16cac5de18b878c406d400257af25dde47c27975",
       "size_bytes": 3368,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/weibull_age_dependent_corrector_inputs.json",
@@ -694,7 +694,7 @@
       "source_blob_sha": "e90c954f70027c1e7c5be2ed1060e0deb36a3884",
       "target_blob_sha": "e90c954f70027c1e7c5be2ed1060e0deb36a3884",
       "size_bytes": 496,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/weibull_age_dependent_corrector_validation.json",
@@ -704,7 +704,7 @@
       "source_blob_sha": "53ec73e2c76f44b5d0f5b765a5c58e358c015674",
       "target_blob_sha": "53ec73e2c76f44b5d0f5b765a5c58e358c015674",
       "size_bytes": 4260,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/weibull_age_fv_vs_renewal_summary.json",
@@ -714,7 +714,7 @@
       "source_blob_sha": "f8d8c51c426b6f5634cf7d9a7ec0ac3981364a5a",
       "target_blob_sha": "f8d8c51c426b6f5634cf7d9a7ec0ac3981364a5a",
       "size_bytes": 1782,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/weibull_age_hilbert_moment_validation.json",
@@ -724,7 +724,7 @@
       "source_blob_sha": "4cf57f36fcb266288fcfb57697a53fa5484c30d8",
       "target_blob_sha": "4cf57f36fcb266288fcfb57697a53fa5484c30d8",
       "size_bytes": 4721,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/weibull_finite_offset_weighted_energy_inputs.json",
@@ -734,7 +734,7 @@
       "source_blob_sha": "6914d257e557c456e802881b32f6c6e6ba9e732d",
       "target_blob_sha": "6914d257e557c456e802881b32f6c6e6ba9e732d",
       "size_bytes": 513,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/weibull_finite_offset_weighted_energy_validation.json",
@@ -744,7 +744,7 @@
       "source_blob_sha": "5275031a7e65abb0d14de05a4654c6b8c38f0847",
       "target_blob_sha": "5275031a7e65abb0d14de05a4654c6b8c38f0847",
       "size_bytes": 3207,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/weibull_stationary_trace_inputs.json",
@@ -754,7 +754,7 @@
       "source_blob_sha": "9a1b41cbbd74b9d54ae9924da415f637d797b9d8",
       "target_blob_sha": "9a1b41cbbd74b9d54ae9924da415f637d797b9d8",
       "size_bytes": 392,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "data/weibull_stationary_trace_validation.json",
@@ -764,7 +764,7 @@
       "source_blob_sha": "4b827fe185d9b6dc53dfb9307efb186407000250",
       "target_blob_sha": "4b827fe185d9b6dc53dfb9307efb186407000250",
       "size_bytes": 1292,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/general-n-semimarkov-resolvent-limit__53771e14.md",
@@ -774,7 +774,7 @@
       "source_blob_sha": "53771e14c12215cb19585ea7b1465085e7407089",
       "target_blob_sha": "53771e14c12215cb19585ea7b1465085e7407089",
       "size_bytes": 17018,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/general-n-semimarkov-resolvent-limit__5c9366eb.md",
@@ -784,7 +784,7 @@
       "source_blob_sha": "5c9366eb472d6299ccf6b3ac902cca5d8ce1960e",
       "target_blob_sha": "5c9366eb472d6299ccf6b3ac902cca5d8ce1960e",
       "size_bytes": 16151,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/general-n-semimarkov-resolvent-limit__a044d229.md",
@@ -794,7 +794,7 @@
       "source_blob_sha": "a044d229c78a0e075fee52f79b501f7244910b3f",
       "target_blob_sha": "a044d229c78a0e075fee52f79b501f7244910b3f",
       "size_bytes": 16023,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/multilayer-stochastic-gated-interfaces__16fb6b28.md",
@@ -804,7 +804,7 @@
       "source_blob_sha": "16fb6b289c558e0e64902255ecaf1b3c8b19c3c1",
       "target_blob_sha": "16fb6b289c558e0e64902255ecaf1b3c8b19c3c1",
       "size_bytes": 15851,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/multilayer-stochastic-gated-interfaces__5fa8af56.md",
@@ -814,7 +814,7 @@
       "source_blob_sha": "5fa8af56e13da848989a15d0f00e36b7047bc2b8",
       "target_blob_sha": "5fa8af56e13da848989a15d0f00e36b7047bc2b8",
       "size_bytes": 16366,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/multilayer-stochastic-gated-interfaces__b1dde3c3.md",
@@ -824,7 +824,7 @@
       "source_blob_sha": "b1dde3c3f1293cedee355d5313785bf50cd8b14a",
       "target_blob_sha": "b1dde3c3f1293cedee355d5313785bf50cd8b14a",
       "size_bytes": 13870,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/multilayer-stochastic-gated-interfaces__cb2726ed.md",
@@ -834,7 +834,7 @@
       "source_blob_sha": "cb2726ed03c9544e9ae408019da0df4da208cf46",
       "target_blob_sha": "cb2726ed03c9544e9ae408019da0df4da208cf46",
       "size_bytes": 15193,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/semimarkov-age-projection-graph-domain__44eba94d.md",
@@ -844,7 +844,7 @@
       "source_blob_sha": "44eba94d85c18665081fd4f652344dcd443c6241",
       "target_blob_sha": "44eba94d85c18665081fd4f652344dcd443c6241",
       "size_bytes": 15041,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/semimarkov-age-projection-graph-domain__be618550.md",
@@ -854,7 +854,7 @@
       "source_blob_sha": "be6185503faed046d88b26bc571547cf9bc222a7",
       "target_blob_sha": "be6185503faed046d88b26bc571547cf9bc222a7",
       "size_bytes": 15152,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "history/topic-revisions/semimarkov-age-projection-graph-domain__d4efef7c.md",
@@ -864,7 +864,7 @@
       "source_blob_sha": "d4efef7c438ae6e035b99d30566d75634ed85295",
       "target_blob_sha": "d4efef7c438ae6e035b99d30566d75634ed85295",
       "size_bytes": 10026,
-      "status": "blob_created_sha_verified",
+      "status": "committed_sha_verified",
       "binary": false
     },
     {
@@ -875,7 +875,7 @@
       "source_blob_sha": "10355c053fb238168faf022ed273c484a023ee38",
       "target_blob_sha": "10355c053fb238168faf022ed273c484a023ee38",
       "size_bytes": 7613,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/code/layer_occupation_executed.py",
@@ -885,7 +885,7 @@
       "source_blob_sha": "40e6f2d7b66ae9d83536659fc3cb9b4988a99a8f",
       "target_blob_sha": "40e6f2d7b66ae9d83536659fc3cb9b4988a99a8f",
       "size_bytes": 11685,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/code/layer_time_domain.py",
@@ -895,7 +895,7 @@
       "source_blob_sha": "402088b60da07f31e37e433e4080872aa05e60e9",
       "target_blob_sha": "402088b60da07f31e37e433e4080872aa05e60e9",
       "size_bytes": 14674,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/code/run_layer_time_domain_fv.py",
@@ -905,7 +905,7 @@
       "source_blob_sha": "c236c6463bcfc2ed5c3bc66eca903cb912c0569c",
       "target_blob_sha": "c236c6463bcfc2ed5c3bc66eca903cb912c0569c",
       "size_bytes": 875,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/code/run_layer_time_domain_point.py",
@@ -915,7 +915,7 @@
       "source_blob_sha": "3e7f328b5673dcc29f036d386af9135c6fbe5dfa",
       "target_blob_sha": "3e7f328b5673dcc29f036d386af9135c6fbe5dfa",
       "size_bytes": 1252,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/code/run_n3_age4_fv4.py",
@@ -925,7 +925,7 @@
       "source_blob_sha": "d3955d44b7c3f892a2e65b6f74998cb2945a45c0",
       "target_blob_sha": "d3955d44b7c3f892a2e65b6f74998cb2945a45c0",
       "size_bytes": 861,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/code/run_n3_age4_point.py",
@@ -935,7 +935,7 @@
       "source_blob_sha": "cf0341bb4ce7037b195fa4184caeedc5b32125b9",
       "target_blob_sha": "cf0341bb4ce7037b195fa4184caeedc5b32125b9",
       "size_bytes": 965,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figure-data/finite-offset-discrepancy.json",
@@ -945,7 +945,7 @@
       "source_blob_sha": "16df42930d15fa3bab17d6dbfce98193e15b9bcb",
       "target_blob_sha": "16df42930d15fa3bab17d6dbfce98193e15b9bcb",
       "size_bytes": 1364,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figure-data/layer-occupation-laplace.json",
@@ -955,7 +955,7 @@
       "source_blob_sha": "0c4a0b38834cc76e58f42c474bdb759d603043b9",
       "target_blob_sha": "0c4a0b38834cc76e58f42c474bdb759d603043b9",
       "size_bytes": 1684,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figure-data/layer-time-domain-curve-data.json",
@@ -965,7 +965,7 @@
       "source_blob_sha": "6881a0fb905007380ac20dbfb094d39bcc707d53",
       "target_blob_sha": "6881a0fb905007380ac20dbfb094d39bcc707d53",
       "size_bytes": 7272,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figure-data/n3-age4-refinement-summary.json",
@@ -975,7 +975,7 @@
       "source_blob_sha": "86bc6cab21b3906d54bccc8fea4f771227f2825b",
       "target_blob_sha": "86bc6cab21b3906d54bccc8fea4f771227f2825b",
       "size_bytes": 1899,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figure-data/n3-age4-refinement.csv",
@@ -985,7 +985,7 @@
       "source_blob_sha": "01f883dfd605dee45c5fd9ec2d839f6d0e1d8422",
       "target_blob_sha": "01f883dfd605dee45c5fd9ec2d839f6d0e1d8422",
       "size_bytes": 3204,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figure-data/runtime-benchmarks.json",
@@ -995,7 +995,7 @@
       "source_blob_sha": "607c42899217a70b9ff207b5360b7a53b4137242",
       "target_blob_sha": "607c42899217a70b9ff207b5360b7a53b4137242",
       "size_bytes": 895,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figure-data/spatial-age-unknown-counts.json",
@@ -1005,7 +1005,7 @@
       "source_blob_sha": "b7f0b24ba73ff7a03161490ebeb460446d00212e",
       "target_blob_sha": "b7f0b24ba73ff7a03161490ebeb460446d00212e",
       "size_bytes": 477,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figure-data/stationary-gate-physics.json",
@@ -1015,7 +1015,7 @@
       "source_blob_sha": "6878a4adc808e741a1a1f6557729bb307609b821",
       "target_blob_sha": "6878a4adc808e741a1a1f6557729bb307609b821",
       "size_bytes": 5330,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/figures/figure01_renewal_architecture.pdf",
@@ -1193,7 +1193,7 @@
       "source_blob_sha": "8d16041782e9c2d56e3bf0209cb3dad7c743ceeb",
       "target_blob_sha": "8d16041782e9c2d56e3bf0209cb3dad7c743ceeb",
       "size_bytes": 171416,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/manuscript-audit-renewal-algebra-and-benchmarks.md",
@@ -1203,7 +1203,7 @@
       "source_blob_sha": "c70e52af696b29854d13da8eacc8d37b831eb689",
       "target_blob_sha": "c70e52af696b29854d13da8eacc8d37b831eb689",
       "size_bytes": 166164,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/plotting/generate_all_figures.sh",
@@ -1213,7 +1213,7 @@
       "source_blob_sha": "9c5d77e21abfcaff7749e31b9c8e3fb45a665ff1",
       "target_blob_sha": "9c5d77e21abfcaff7749e31b9c8e3fb45a665ff1",
       "size_bytes": 2485,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/plotting/plot_layer_occupation.py",
@@ -1223,7 +1223,7 @@
       "source_blob_sha": "f569520714873657cf1dd8b6f4abc3b8d4bbeaab",
       "target_blob_sha": "f569520714873657cf1dd8b6f4abc3b8d4bbeaab",
       "size_bytes": 2055,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/plotting/plot_layer_time_domain.py",
@@ -1233,7 +1233,7 @@
       "source_blob_sha": "fc462a774974169a63e9f697590f2e6407c582d0",
       "target_blob_sha": "fc462a774974169a63e9f697590f2e6407c582d0",
       "size_bytes": 2352,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/plotting/plot_n3_age4_refinement.py",
@@ -1243,7 +1243,7 @@
       "source_blob_sha": "258919f1e9631a81fd6911205b72683f90d17e61",
       "target_blob_sha": "258919f1e9631a81fd6911205b72683f90d17e61",
       "size_bytes": 2015,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/plotting/plot_paper_figures_1_to_6.py",
@@ -1253,7 +1253,7 @@
       "source_blob_sha": "0068b96714ae56636c1a20009a41aaa5065a19bf",
       "target_blob_sha": "0068b96714ae56636c1a20009a41aaa5065a19bf",
       "size_bytes": 6941,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/figure-build-manifest-20261210.json",
@@ -1263,7 +1263,7 @@
       "source_blob_sha": "cbf2bcf3fcba7ee6822811b1e6735778b916819e",
       "target_blob_sha": "cbf2bcf3fcba7ee6822811b1e6735778b916819e",
       "size_bytes": 9348,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/final-figure-provenance.md",
@@ -1273,7 +1273,7 @@
       "source_blob_sha": "d908d8aaf2fffbc2b3120d8e86699d52251033a0",
       "target_blob_sha": "d908d8aaf2fffbc2b3120d8e86699d52251033a0",
       "size_bytes": 7476,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/layer-occupation-inputs.json",
@@ -1283,7 +1283,7 @@
       "source_blob_sha": "b860e838453f27d5350007be6250c21beae48f9a",
       "target_blob_sha": "b860e838453f27d5350007be6250c21beae48f9a",
       "size_bytes": 2041,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/layer-occupation-provenance.md",
@@ -1293,7 +1293,7 @@
       "source_blob_sha": "84eed64c46053542ab86c6f2c06344dbaf6eb26a",
       "target_blob_sha": "84eed64c46053542ab86c6f2c06344dbaf6eb26a",
       "size_bytes": 5540,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/layer-occupation-results.json",
@@ -1303,7 +1303,7 @@
       "source_blob_sha": "137c65ed95963306f77061b23bdd58d1b55576fc",
       "target_blob_sha": "137c65ed95963306f77061b23bdd58d1b55576fc",
       "size_bytes": 4766,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/layer-time-domain-inputs.json",
@@ -1313,7 +1313,7 @@
       "source_blob_sha": "641d126a857f7a5369683bc4c5121e29712ab34d",
       "target_blob_sha": "641d126a857f7a5369683bc4c5121e29712ab34d",
       "size_bytes": 1521,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/layer-time-domain-manifest.json",
@@ -1323,7 +1323,7 @@
       "source_blob_sha": "1556c6c2094abae0b7d9527c1e290b44b3460d23",
       "target_blob_sha": "1556c6c2094abae0b7d9527c1e290b44b3460d23",
       "size_bytes": 3278,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/layer-time-domain-provenance.md",
@@ -1333,7 +1333,7 @@
       "source_blob_sha": "ada0a470f2d7e6f2393dcf066e4a57f7ba5e1b9a",
       "target_blob_sha": "ada0a470f2d7e6f2393dcf066e4a57f7ba5e1b9a",
       "size_bytes": 7770,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/layer-time-domain-summary.md",
@@ -1343,7 +1343,7 @@
       "source_blob_sha": "95a76ea08836eb02b4ae2d8930275991baa51236",
       "target_blob_sha": "95a76ea08836eb02b4ae2d8930275991baa51236",
       "size_bytes": 6442,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/n3-age4-refinement-inputs.json",
@@ -1353,7 +1353,7 @@
       "source_blob_sha": "a9f41035723c2bcf1be9273e0d2b2c9814467f21",
       "target_blob_sha": "a9f41035723c2bcf1be9273e0d2b2c9814467f21",
       "size_bytes": 458,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/provenance/n3-age4-refinement-provenance.md",
@@ -1363,7 +1363,7 @@
       "source_blob_sha": "3df1f2fe394c27c71050753939592eeb06d46af5",
       "target_blob_sha": "3df1f2fe394c27c71050753939592eeb06d46af5",
       "size_bytes": 4159,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/REPRODUCE.md",
@@ -1373,7 +1373,7 @@
       "source_blob_sha": "b3910067224979bba6dd68d28f6d084cff007718",
       "target_blob_sha": "b3910067224979bba6dd68d28f6d084cff007718",
       "size_bytes": 4525,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/layer_time_domain.py",
@@ -1383,7 +1383,7 @@
       "source_blob_sha": "402088b60da07f31e37e433e4080872aa05e60e9",
       "target_blob_sha": "402088b60da07f31e37e433e4080872aa05e60e9",
       "size_bytes": 14674,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/plot_memory_control.py",
@@ -1393,7 +1393,7 @@
       "source_blob_sha": "b4397dd9372920d53207a8bf0998e16e5f1db7de",
       "target_blob_sha": "b4397dd9372920d53207a8bf0998e16e5f1db7de",
       "size_bytes": 2550,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/PROVENANCE.md",
@@ -1403,7 +1403,7 @@
       "source_blob_sha": "e79978081f9aa2b51b9e983b826f4ea579b3a07c",
       "target_blob_sha": "e79978081f9aa2b51b9e983b826f4ea579b3a07c",
       "size_bytes": 1916,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/README.md",
@@ -1413,7 +1413,7 @@
       "source_blob_sha": "61f98f4433e44881eb13533e2fb283bf3b9bcecc",
       "target_blob_sha": "61f98f4433e44881eb13533e2fb283bf3b9bcecc",
       "size_bytes": 1099,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/requirements.txt",
@@ -1423,7 +1423,7 @@
       "source_blob_sha": "3bde898d72d59e4604570f0a9efeec4a59280f78",
       "target_blob_sha": "3bde898d72d59e4604570f0a9efeec4a59280f78",
       "size_bytes": 39,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/results/memory_control_comparison.csv",
@@ -1433,7 +1433,7 @@
       "source_blob_sha": "315255ed93fe523373dd80d480c9d334ac16c1a0",
       "target_blob_sha": "315255ed93fe523373dd80d480c9d334ac16c1a0",
       "size_bytes": 848,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/results/memory_control_comparison.json",
@@ -1443,7 +1443,7 @@
       "source_blob_sha": "daf297c4e774fdb367bcc458d24c367e12b7daba",
       "target_blob_sha": "daf297c4e774fdb367bcc458d24c367e12b7daba",
       "size_bytes": 1128,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/results/memory_control_exp_age4_fv8_full.json",
@@ -1453,7 +1453,7 @@
       "source_blob_sha": "c4157782efce745c9ed53224bbdedd6ae0eb644b",
       "target_blob_sha": "c4157782efce745c9ed53224bbdedd6ae0eb644b",
       "size_bytes": 1308,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/results/memory_control_weibull_age4_fv8_full.json",
@@ -1463,7 +1463,7 @@
       "source_blob_sha": "afe098d40d8dc36066b8518976d976a6010fbd88",
       "target_blob_sha": "afe098d40d8dc36066b8518976d976a6010fbd88",
       "size_bytes": 1286,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/results/talbot_contour_node_checks.json",
@@ -1473,7 +1473,7 @@
       "source_blob_sha": "53b1c77c812f083dece5b62d075ea9b9160fbcd5",
       "target_blob_sha": "53b1c77c812f083dece5b62d075ea9b9160fbcd5",
       "size_bytes": 1752,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/run_memory_exp_age4_fv8_full.py",
@@ -1483,7 +1483,7 @@
       "source_blob_sha": "78bc36884cf2ab17fa2360715bc1e81446282188",
       "target_blob_sha": "78bc36884cf2ab17fa2360715bc1e81446282188",
       "size_bytes": 1306,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/reproducibility_minimal/run_memory_weibull_age4_fv8_full.py",
@@ -1493,7 +1493,7 @@
       "source_blob_sha": "4a4be5e48c21786dd400c4e7ca58b5c057eab661",
       "target_blob_sha": "4a4be5e48c21786dd400c4e7ca58b5c057eab661",
       "size_bytes": 980,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/verification/n2_boundary_matrix/inputs.json",
@@ -1503,7 +1503,7 @@
       "source_blob_sha": "fdf216fcbd60ff6047c31455714c74eede05837d",
       "target_blob_sha": "fdf216fcbd60ff6047c31455714c74eede05837d",
       "size_bytes": 248,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/verification/n2_boundary_matrix/PROVENANCE.md",
@@ -1513,7 +1513,7 @@
       "source_blob_sha": "c5331f3102deb090b535293278decfce736581b3",
       "target_blob_sha": "c5331f3102deb090b535293278decfce736581b3",
       "size_bytes": 2332,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/verification/n2_boundary_matrix/results.json",
@@ -1523,7 +1523,7 @@
       "source_blob_sha": "b49f10df38921cdefd68e611a85a5e7b992c8abf",
       "target_blob_sha": "b49f10df38921cdefd68e611a85a5e7b992c8abf",
       "size_bytes": 2513,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/verification/n2_boundary_matrix/verify_n2_boundary_matrix.py",
@@ -1533,7 +1533,7 @@
       "source_blob_sha": "ae2701fa88bb5e65acfcc9c7c8f3a8327a59076b",
       "target_blob_sha": "ae2701fa88bb5e65acfcc9c7c8f3a8327a59076b",
       "size_bytes": 6343,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "manuscript/weibull-application-chapter-draft.md",
@@ -1543,7 +1543,7 @@
       "source_blob_sha": "841ed2fd59057ba410fa1616ea2ecf699a87f9a0",
       "target_blob_sha": "841ed2fd59057ba410fa1616ea2ecf699a87f9a0",
       "size_bytes": 9406,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/age_projection_graph_bound_provenance.md",
@@ -1553,7 +1553,7 @@
       "source_blob_sha": "73a3882a244c9c1ae9f84d6b9a596501b2c3f022",
       "target_blob_sha": "73a3882a244c9c1ae9f84d6b9a596501b2c3f022",
       "size_bytes": 2359,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/block_tridiagonal_solver_provenance.md",
@@ -1563,7 +1563,7 @@
       "source_blob_sha": "0134dd57d00ef195bb666ca779c070f452eddee7",
       "target_blob_sha": "0134dd57d00ef195bb666ca779c070f452eddee7",
       "size_bytes": 2712,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/fast_gating_modal_coupling_review.md",
@@ -1573,7 +1573,7 @@
       "source_blob_sha": "babb7c633d1e545cdd85b5eb477c3faecf9985c4",
       "target_blob_sha": "babb7c633d1e545cdd85b5eb477c3faecf9985c4",
       "size_bytes": 2223,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/finite_phase_hilbert_resolvent_provenance.md",
@@ -1583,7 +1583,7 @@
       "source_blob_sha": "ca527134c625af1aeb77c0d8f13371b93ea98e6d",
       "target_blob_sha": "ca527134c625af1aeb77c0d8f13371b93ea98e6d",
       "size_bytes": 2947,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/full-renewal-block-end-to-end.md",
@@ -1593,7 +1593,7 @@
       "source_blob_sha": "588a7de6cd2c4ad190ae044ae6c7f69aa01ec765",
       "target_blob_sha": "588a7de6cd2c4ad190ae044ae6c7f69aa01ec765",
       "size_bytes": 2151,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n_interface_renewal_vs_fv_benchmark.md",
@@ -1603,7 +1603,7 @@
       "source_blob_sha": "453838afdd0fc684754d2fba332ecfebbbc12553",
       "target_blob_sha": "453838afdd0fc684754d2fba332ecfebbbc12553",
       "size_bytes": 3058,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_fast_gating_provenance.md",
@@ -1613,7 +1613,7 @@
       "source_blob_sha": "2b744329798179fdb7bf8d7c3efa3ae45614c708",
       "target_blob_sha": "2b744329798179fdb7bf8d7c3efa3ae45614c708",
       "size_bytes": 3469,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_fast_gating_uniform_remainder_provenance.md",
@@ -1623,7 +1623,7 @@
       "source_blob_sha": "4a24d9595bb3ad79c61caff1f57ea8fc0b5e4e04",
       "target_blob_sha": "4a24d9595bb3ad79c61caff1f57ea8fc0b5e4e04",
       "size_bytes": 2306,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_first_passage_provenance.md",
@@ -1633,7 +1633,7 @@
       "source_blob_sha": "f65ab642b8961fd27a9db8ff5b9709aec268f236",
       "target_blob_sha": "f65ab642b8961fd27a9db8ff5b9709aec268f236",
       "size_bytes": 7198,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_monte_carlo_provenance.md",
@@ -1643,7 +1643,7 @@
       "source_blob_sha": "1924f9be0a37edf752e3fe57a2a7b0ae159a24c7",
       "target_blob_sha": "1924f9be0a37edf752e3fe57a2a7b0ae159a24c7",
       "size_bytes": 4358,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_renewal_provenance.md",
@@ -1653,7 +1653,7 @@
       "source_blob_sha": "e5ab7f109e9ccc009585888dd7ea21ac9e850e7d",
       "target_blob_sha": "e5ab7f109e9ccc009585888dd7ea21ac9e850e7d",
       "size_bytes": 5453,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_slow_gating_provenance.md",
@@ -1663,7 +1663,7 @@
       "source_blob_sha": "93a57d2b6b17e7aee1d7154e069ffd1eb8343790",
       "target_blob_sha": "93a57d2b6b17e7aee1d7154e069ffd1eb8343790",
       "size_bytes": 3919,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_weibull_age_factorization_provenance.md",
@@ -1673,7 +1673,7 @@
       "source_blob_sha": "0b569edbd0c1fc293faff5614c90c191d71b0621",
       "target_blob_sha": "0b569edbd0c1fc293faff5614c90c191d71b0621",
       "size_bytes": 745,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_weibull_banded_provenance.md",
@@ -1683,7 +1683,7 @@
       "source_blob_sha": "21de67c0558d9790872d13e7adda1fe1c4bafb7a",
       "target_blob_sha": "21de67c0558d9790872d13e7adda1fe1c4bafb7a",
       "size_bytes": 1461,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_weibull_block_thomas_provenance.md",
@@ -1693,7 +1693,7 @@
       "source_blob_sha": "fe16f03f3e047a065958272ccfa4d20fe7e4edc8",
       "target_blob_sha": "fe16f03f3e047a065958272ccfa4d20fe7e4edc8",
       "size_bytes": 1505,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_weibull_matrixfree_full_resolvent_provenance.md",
@@ -1703,7 +1703,7 @@
       "source_blob_sha": "e746cd2959b2c95c3a05318866173aac516ac918",
       "target_blob_sha": "e746cd2959b2c95c3a05318866173aac516ac918",
       "size_bytes": 2100,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_weibull_matrixfree_gmres_provenance.md",
@@ -1713,7 +1713,7 @@
       "source_blob_sha": "9524f692ba81e3f9e127260c0d0112a2ca9224a8",
       "target_blob_sha": "9524f692ba81e3f9e127260c0d0112a2ca9224a8",
       "size_bytes": 1546,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/n3_weibull_renewal_vs_fv_provenance.md",
@@ -1723,7 +1723,7 @@
       "source_blob_sha": "f07078da175f68fcce1ebe7be49d14e924db35e4",
       "target_blob_sha": "f07078da175f68fcce1ebe7be49d14e924db35e4",
       "size_bytes": 1557,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/semimarkov_boundary_expansion_provenance.md",
@@ -1733,7 +1733,7 @@
       "source_blob_sha": "8f42f07b80429300573999d2d2fe8b023a546f9e",
       "target_blob_sha": "8f42f07b80429300573999d2d2fe8b023a546f9e",
       "size_bytes": 3341,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/single_gate_age_kernel_provenance.md",
@@ -1743,7 +1743,7 @@
       "source_blob_sha": "1c95122dff1cfff7973873c67a1daa03132dbd54",
       "target_blob_sha": "1c95122dff1cfff7973873c67a1daa03132dbd54",
       "size_bytes": 3358,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/two_gate_age_kernel_provenance.md",
@@ -1753,7 +1753,7 @@
       "source_blob_sha": "ab16412bdba4a0fedeb0d90ae605e9698a7d4836",
       "target_blob_sha": "ab16412bdba4a0fedeb0d90ae605e9698a7d4836",
       "size_bytes": 3827,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/two_gate_renewal_provenance.md",
@@ -1763,7 +1763,7 @@
       "source_blob_sha": "db01c1d9ac95aa2466b57bc4e3c07451c75ceb8e",
       "target_blob_sha": "db01c1d9ac95aa2466b57bc4e3c07451c75ceb8e",
       "size_bytes": 5418,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/weibull_age_dependent_corrector_provenance.md",
@@ -1773,7 +1773,7 @@
       "source_blob_sha": "0601b83d25bd133b7a44099ea188bb68be351204",
       "target_blob_sha": "0601b83d25bd133b7a44099ea188bb68be351204",
       "size_bytes": 1910,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/weibull_age_fv_vs_renewal_provenance.md",
@@ -1783,7 +1783,7 @@
       "source_blob_sha": "ba7ebc99d223c9a9b5b0e0c49d0fa5725e3c4f59",
       "target_blob_sha": "ba7ebc99d223c9a9b5b0e0c49d0fa5725e3c4f59",
       "size_bytes": 1909,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/weibull_age_hilbert_moment_provenance.md",
@@ -1793,7 +1793,7 @@
       "source_blob_sha": "cd21a732ec9aaee2266338e3c66af502536b11fa",
       "target_blob_sha": "cd21a732ec9aaee2266338e3c66af502536b11fa",
       "size_bytes": 1778,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/weibull_finite_offset_weighted_energy_provenance.md",
@@ -1803,7 +1803,7 @@
       "source_blob_sha": "041b30d4639de74eabf6b9c034c8d31adc52e597",
       "target_blob_sha": "041b30d4639de74eabf6b9c034c8d31adc52e597",
       "size_bytes": 2291,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "provenance/weibull_stationary_trace_provenance.md",
@@ -1813,7 +1813,7 @@
       "source_blob_sha": "90ba6511999e83d95ec34847dbdef16dba0697fd",
       "target_blob_sha": "90ba6511999e83d95ec34847dbdef16dba0697fd",
       "size_bytes": 1442,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/block-tridiagonal-renewal-solver.md",
@@ -1823,7 +1823,7 @@
       "source_blob_sha": "83ae614650ca49c9981cbb824dfad7044ebfbe0e",
       "target_blob_sha": "83ae614650ca49c9981cbb824dfad7044ebfbe0e",
       "size_bytes": 2212,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/finite-phase-hilbert-resolvent-bound.md",
@@ -1833,7 +1833,7 @@
       "source_blob_sha": "2f87ae0938bcbaef6e665c2c185d45d215c3b546",
       "target_blob_sha": "2f87ae0938bcbaef6e665c2c185d45d215c3b546",
       "size_bytes": 11942,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/full-renewal-block-end-to-end.md",
@@ -1843,7 +1843,7 @@
       "source_blob_sha": "4446b1aeb2694654716160cacb09c3e69eb5d289",
       "target_blob_sha": "4446b1aeb2694654716160cacb09c3e69eb5d289",
       "size_bytes": 2893,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/general-n-semimarkov-age-renewal.md",
@@ -1853,7 +1853,7 @@
       "source_blob_sha": "6019d54fcf5543243f81195fb0ca9909e60c0bb4",
       "target_blob_sha": "6019d54fcf5543243f81195fb0ca9909e60c0bb4",
       "size_bytes": 11305,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/general-n-semimarkov-resolvent-limit.md",
@@ -1863,7 +1863,7 @@
       "source_blob_sha": "5d9b50aecf90361673f1f46ce4bde7dbc721c4c8",
       "target_blob_sha": "5d9b50aecf90361673f1f46ce4bde7dbc721c4c8",
       "size_bytes": 17796,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/multilayer-stochastic-gated-fast-limit.md",
@@ -1873,7 +1873,7 @@
       "source_blob_sha": "f8b6990dbfa010bd1fab80a0353e7e4b1d6601c5",
       "target_blob_sha": "f8b6990dbfa010bd1fab80a0353e7e4b1d6601c5",
       "size_bytes": 5749,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/multilayer-stochastic-gated-first-passage.md",
@@ -1883,7 +1883,7 @@
       "source_blob_sha": "ecbd125bc7c73d0f194dee2c4bdef7b1f8c69e19",
       "target_blob_sha": "ecbd125bc7c73d0f194dee2c4bdef7b1f8c69e19",
       "size_bytes": 7415,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/multilayer-stochastic-gated-interfaces.md",
@@ -1893,7 +1893,7 @@
       "source_blob_sha": "1598f4e4acdaa2f820c637b6c954f618887bc1c2",
       "target_blob_sha": "1598f4e4acdaa2f820c637b6c954f618887bc1c2",
       "size_bytes": 16588,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/multilayer-stochastic-gated-renewal-equations.md",
@@ -1903,7 +1903,7 @@
       "source_blob_sha": "6b5990e225f21bf9915870edf3092560ccad1fba",
       "target_blob_sha": "6b5990e225f21bf9915870edf3092560ccad1fba",
       "size_bytes": 33141,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/multilayer-stochastic-gated-slow-limit.md",
@@ -1913,7 +1913,7 @@
       "source_blob_sha": "d561a72bd62541db249b0e6db77d7ca5092fc1cd",
       "target_blob_sha": "d561a72bd62541db249b0e6db77d7ca5092fc1cd",
       "size_bytes": 10955,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/n-interface-renewal-vs-fv-benchmark.md",
@@ -1923,7 +1923,7 @@
       "source_blob_sha": "f680ee65efd50111457d973a2dbfe904f10b4e54",
       "target_blob_sha": "f680ee65efd50111457d973a2dbfe904f10b4e54",
       "size_bytes": 5158,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/n3-weibull-age-factorization-validation.md",
@@ -1933,7 +1933,7 @@
       "source_blob_sha": "06ea1a359f7cf78cb332781ae96067a1c23a2362",
       "target_blob_sha": "06ea1a359f7cf78cb332781ae96067a1c23a2362",
       "size_bytes": 1678,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/n3-weibull-banded-renewal.md",
@@ -1943,7 +1943,7 @@
       "source_blob_sha": "486aed578cb8dd52fc6c5b8e0e6151f090c8ccda",
       "target_blob_sha": "486aed578cb8dd52fc6c5b8e0e6151f090c8ccda",
       "size_bytes": 2596,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/n3-weibull-block-thomas.md",
@@ -1953,7 +1953,7 @@
       "source_blob_sha": "1e274c00e778d11e66a0be4ce37881c8225e4fa1",
       "target_blob_sha": "1e274c00e778d11e66a0be4ce37881c8225e4fa1",
       "size_bytes": 3094,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/n3-weibull-matrixfree-full-resolvent.md",
@@ -1963,7 +1963,7 @@
       "source_blob_sha": "8f806bc6c9387af9d21a6f9eb85a31df5d041204",
       "target_blob_sha": "8f806bc6c9387af9d21a6f9eb85a31df5d041204",
       "size_bytes": 3640,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/n3-weibull-matrixfree-gmres.md",
@@ -1973,7 +1973,7 @@
       "source_blob_sha": "29319dda8d95da1eb7145d40d27f44f60e8092cc",
       "target_blob_sha": "29319dda8d95da1eb7145d40d27f44f60e8092cc",
       "size_bytes": 2405,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/n3-weibull-renewal-vs-fv.md",
@@ -1983,7 +1983,7 @@
       "source_blob_sha": "2ac9b9e61869f17779b95922dec548a2aeca95bd",
       "target_blob_sha": "2ac9b9e61869f17779b95922dec548a2aeca95bd",
       "size_bytes": 4315,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/semimarkov-age-projection-graph-domain.md",
@@ -1993,7 +1993,7 @@
       "source_blob_sha": "42f00cb0dec5ae0ba9aa4d9a04dfc1e1e7e3df76",
       "target_blob_sha": "42f00cb0dec5ae0ba9aa4d9a04dfc1e1e7e3df76",
       "size_bytes": 15156,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/semimarkov-probabilistic-core-resolvent.md",
@@ -2003,7 +2003,7 @@
       "source_blob_sha": "b82aa8700449bb99d6641499d33ce5dd05f66069",
       "target_blob_sha": "b82aa8700449bb99d6641499d33ce5dd05f66069",
       "size_bytes": 7891,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/semimarkov-single-interface-age-kernel.md",
@@ -2013,7 +2013,7 @@
       "source_blob_sha": "c80087044e4ae91020cdeead4bfd2f3e90317a0b",
       "target_blob_sha": "c80087044e4ae91020cdeead4bfd2f3e90317a0b",
       "size_bytes": 12913,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/semimarkov-zero-offset-resolvent-limit.md",
@@ -2023,7 +2023,7 @@
       "source_blob_sha": "fe03de93aa4fb2dda2e2535c7e0d6638ca5ecde3",
       "target_blob_sha": "fe03de93aa4fb2dda2e2535c7e0d6638ca5ecde3",
       "size_bytes": 7367,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/two-gate-semimarkov-age-kernel.md",
@@ -2033,7 +2033,7 @@
       "source_blob_sha": "ffd90625fd9732b4f6403b592793895e0d7af883",
       "target_blob_sha": "ffd90625fd9732b4f6403b592793895e0d7af883",
       "size_bytes": 10063,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/weibull-age-hilbert-structure.md",
@@ -2043,7 +2043,7 @@
       "source_blob_sha": "7fab2a6b28b959e13c7eb8986a3723a783a6d524",
       "target_blob_sha": "7fab2a6b28b959e13c7eb8986a3723a783a6d524",
       "size_bytes": 7493,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/weibull-age-renewal-vs-fv-benchmark.md",
@@ -2053,7 +2053,7 @@
       "source_blob_sha": "0df79a151ffb5065f1ffe55f196f5b8663039661",
       "target_blob_sha": "0df79a151ffb5065f1ffe55f196f5b8663039661",
       "size_bytes": 3992,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/weibull-finite-offset-hilbert-resolvent.md",
@@ -2063,7 +2063,7 @@
       "source_blob_sha": "350218f7d8ca89ed03199f03ba20ea74acc2164e",
       "target_blob_sha": "350218f7d8ca89ed03199f03ba20ea74acc2164e",
       "size_bytes": 18549,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/weibull-joint-generator-core-closure.md",
@@ -2073,7 +2073,7 @@
       "source_blob_sha": "290a4c6026fb4db34f7eb45d71525a50061a2a68",
       "target_blob_sha": "290a4c6026fb4db34f7eb45d71525a50061a2a68",
       "size_bytes": 14807,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     },
     {
       "path": "topics/weibull-stationary-age-trace-estimate.md",
@@ -2083,12 +2083,12 @@
       "source_blob_sha": "568e145c8a4e392193e5de037e9143d8e758df6f",
       "target_blob_sha": "568e145c8a4e392193e5de037e9143d8e758df6f",
       "size_bytes": 10873,
-      "status": "blob_created_sha_verified"
+      "status": "committed_sha_verified"
     }
   ],
   "binary_file_count": 35,
   "text_file_count": 178,
-  "binary_status": "11 research archives migrated and SHA-verified; 24 PDF/PNG figure assets pending",
+  "binary_status": "11 research archives are committed and SHA-verified; 24 figure outputs await the verified archive-import workflow.",
   "migrated_research_binary_count": 11,
   "pending_binary_count": 24
 }
