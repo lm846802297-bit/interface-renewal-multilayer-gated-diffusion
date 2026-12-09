@@ -53,6 +53,11 @@ The figure-only build uses archived data and does not rerun the physical transpo
 
 The full source migration record is in [MIGRATION.md](MIGRATION.md). The file-level source/target fingerprints are in provenance/migration-manifest.json. The 11 archived solver packages are committed. To import the 24 frozen PDF/PNG outputs, upload the original archive to artifacts/manuscript-figures-20261210.zip; the verified import workflow then checks every hash and commits the outputs without rerunning simulations.
 
+## Independent review
+
+- [External review guide](docs/REVIEW-README.md)
+- [Scientific review checklist](docs/REVIEW-CHECKLIST.md)
+
 ## Provenance
 
 The original research source was lm846802297-bit/physics-research-incubator. The integrated manuscript revision was merged through PR #19 at commit:
