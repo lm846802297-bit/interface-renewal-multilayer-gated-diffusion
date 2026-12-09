@@ -8,11 +8,13 @@
   "migrated_text_file_count": 178,
   "historical_topic_revision_count": 11,
   "pending_research_binary_count": 0,
-  "pending_figure_binary_count": 24,
+  "pending_figure_binary_count": 0,
   "figure_archive": {
     "filename": "manuscript-figures-20261210.zip",
     "size_bytes": 1560966,
-    "sha256": "e5f5c588a850c3150f625f94281a4f2fc82092412812e482e028459fa5608eaa"
+    "sha256": "e5f5c588a850c3150f625f94281a4f2fc82092412812e482e028459fa5608eaa",
+    "committed_path": "artifacts/manuscript-figures-20261210.zip",
+    "status": "verified_and_committed"
   },
   "files": [
     {
@@ -1021,169 +1023,193 @@
       "path": "manuscript/figures/figure01_renewal_architecture.pdf",
       "size_bytes": 16498,
       "sha256": "cc89ffbd912f31fb8b83e9872d2cd986257215052ed47461601b836100cde34f",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "289160f671f39fe8b721372b03ef2546f74c494d"
     },
     {
       "path": "manuscript/figures/figure01_renewal_architecture.png",
       "size_bytes": 83651,
       "sha256": "9ded0ea025f6413c31399f7207d45e05733fcbd28718c227b78ee3d0402fe05f",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "31b96425542896c8f7dfeac7af9e49951d74c07c"
     },
     {
       "path": "manuscript/figures/figure02_spatial_age_unknown_counts.pdf",
       "size_bytes": 14718,
       "sha256": "ef4f337d597faf0b7750753e9132899a642ec691ca7c289c1998e14d6ec922b1",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "b80ab40fcfeb8452ce38d9c3a568da4b9fc66134"
     },
     {
       "path": "manuscript/figures/figure02_spatial_age_unknown_counts.png",
       "size_bytes": 108753,
       "sha256": "8b78cfa53d84dbe4000b143c885603669c415ae23a357bdeab60dc2156b0dc17",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "2ad2cfa9152141958d470d4a0da61dc24dd48a6b"
     },
     {
       "path": "manuscript/figures/figure03_finite_offset_discrepancy.pdf",
       "size_bytes": 20244,
       "sha256": "85eabfb39d1d4df8b6cb3f11869fba7b9ce3cee1c16761a49907cfb944a84f49",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "5ddeb06cba33dc37f316c332ddbf01646355e4aa"
     },
     {
       "path": "manuscript/figures/figure03_finite_offset_discrepancy.png",
       "size_bytes": 169096,
       "sha256": "e19d0fd5d16060d8be6a4aaea0c0997e20f76c6319c92d4cedb74c867d480979",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "e9bb0eb00edb82b9699de99d61f28d9b3e032e95"
     },
     {
       "path": "manuscript/figures/figure04_runtime_benchmarks.pdf",
       "size_bytes": 17551,
       "sha256": "d8b7af6f147fcc0303e236bd786d38822c9cb532d65b160decf168859fb036eb",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "f8b3720caf5e2b30fb58f8b4db59ef8078e0a24a"
     },
     {
       "path": "manuscript/figures/figure04_runtime_benchmarks.png",
       "size_bytes": 175422,
       "sha256": "e1c292c245a170ebaecd4ca41f936c1fb3e13bfbb1e333e8e77b7a3b7efc200f",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "a17ae0029e0e693e9dc9912d2b700ddb3444e6e4"
     },
     {
       "path": "manuscript/figures/figure05_stationary_gate_configurations.pdf",
       "size_bytes": 12985,
       "sha256": "aec152cf2ef26681323a3c7e976657d0a7041efd98f1714e0de636c726ebd7b2",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "167756d2f38c6d58d1f33c6d01a8c567dc08f215"
     },
     {
       "path": "manuscript/figures/figure05_stationary_gate_configurations.png",
       "size_bytes": 94311,
       "sha256": "3a89d0727ca7ddeeafca33befe9eb7c94fb66687bc8ff3d1336e94e0bdae72ca",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "b049280433ac98e24d4d8e24fdab6bfe5edffa26"
     },
     {
       "path": "manuscript/figures/figure06_interface_restart_statistics.pdf",
       "size_bytes": 16140,
       "sha256": "c9ddf87d4e228f49f78c5fbd473d34471d1a1112eaae9f920c09321e71933357",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "206ecd16d4a36ec19b906336dd8801deaad1be37"
     },
     {
       "path": "manuscript/figures/figure06_interface_restart_statistics.png",
       "size_bytes": 107052,
       "sha256": "9f830110d8e9d4c81f36a18a2b71227551969ca3a8fb8fca0544ba3adc12337b",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "2ef30dc9fee0e79e6ff9c769419ebc5ff31a00c9"
     },
     {
       "path": "manuscript/figures/figure11_weibull_vs_exponential_memory.pdf",
       "size_bytes": 21963,
       "sha256": "6f2f20b9f7efe963b3c81e9f622d83a4e852e9b6fcfd8f134b5619cc2b7449cf",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "f44b9799ba1808e07ff28aa6eeba970cceeac96b"
     },
     {
       "path": "manuscript/figures/figure11_weibull_vs_exponential_memory.png",
       "size_bytes": 161924,
       "sha256": "ac968987f31833cdf94143d19b5ad6efd1d783838f2b7019d9bac5caa5101808",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "951b044cccc2e33b8d7c8e61b6710fcbdec8011f"
     },
     {
       "path": "manuscript/figures/gate_diffusion_timescales.pdf",
       "size_bytes": 18643,
       "sha256": "8d91c19672c28126d78e557c7d9697d41f80d0c4334ac1811da041096502a8f2",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "ba4e9487d5108216e5bb78243fd2e3ef0fd39181"
     },
     {
       "path": "manuscript/figures/gate_diffusion_timescales.png",
       "size_bytes": 102856,
       "sha256": "c9e088e8123369daf2015a9ce12d3e3bae7b80b039c58cb7084e676d3cae16a1",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "a69e9732e37a8a5afa866c8ef69a61d592b00f09"
     },
     {
       "path": "manuscript/figures/layer_occupation_shares.pdf",
       "size_bytes": 21219,
       "sha256": "c54c4f1cea6f61774a2a0384f8ccc94678fb34731bda83dafd35a54317222738",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "906c00b2bd894e3ccd40139fe999c23541612756"
     },
     {
       "path": "manuscript/figures/layer_occupation_shares.png",
       "size_bytes": 111423,
       "sha256": "bff5a249b4020a93f9b5eea0daaf510b8323de54ee8eb1d04ae6c1d3fb7ff7aa",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "db8c9b1d6b2b10a9064d717ca50b8ad84b9bd83b"
     },
     {
       "path": "manuscript/figures/n3_age4_convergence.pdf",
       "size_bytes": 24100,
       "sha256": "ac479b25c977da3a003526cff6955a68e2f006883fbec9f410094fd9da4ca985",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "a9860bfc85b6ad81f4bcf8dcfa72560d4f7adc40"
     },
     {
       "path": "manuscript/figures/n3_age4_convergence.png",
       "size_bytes": 335723,
       "sha256": "b2f7b16926781f913d8abe706d85462652d85251f9adae97fec7507c58c468a4",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "d7695ddc7122a8105a6ddca38b56e4ffb5f8ef72"
     },
     {
       "path": "manuscript/figures/n3_initial_gate_configuration.pdf",
       "size_bytes": 18915,
       "sha256": "c4887bfc897d98ff34118ff33ff4b16f01e46d5e37f730af9ca901d132333e38",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "917dcd47e61d15bc4f596634c6dedabd4a574fdb"
     },
     {
       "path": "manuscript/figures/n3_initial_gate_configuration.png",
       "size_bytes": 82966,
       "sha256": "7ce5bf45ed3c76347b6871e50b411087cbc6be0ca90421dd249cb7c2bf331196",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "3b23666241663a6798dbfd8fa1ffdd219fe1362a"
     },
     {
       "path": "manuscript/figures/transient_layer_occupation.pdf",
       "size_bytes": 23292,
       "sha256": "2af598ec3422b982de6faa7aadd161a93bdc79602cb48954c203ba20facb3069",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "afa91bfa08f1cd86d77c7681f6c0a4c4554dd13b"
     },
     {
       "path": "manuscript/figures/transient_layer_occupation.png",
       "size_bytes": 168947,
       "sha256": "8ee981ad032bec24bf57ec8068aa9b2beddbbd3f454504db215765fce4535c0a",
-      "status": "pending_binary_transfer",
-      "binary": true
+      "status": "verified_and_materialized",
+      "binary": true,
+      "target_blob_sha": "300e4bea30028026cc6144082e4abcbbc9341bb1"
     },
     {
       "path": "manuscript/interface-renewal-multilayer-gated-diffusion-draft.md",
@@ -2084,11 +2110,20 @@
       "target_blob_sha": "568e145c8a4e392193e5de037e9143d8e758df6f",
       "size_bytes": 10873,
       "status": "committed_sha_verified"
+    },
+    {
+      "path": "artifacts/manuscript-figures-20261210.zip",
+      "binary": true,
+      "size_bytes": 1560966,
+      "sha256": "e5f5c588a850c3150f625f94281a4f2fc82092412812e482e028459fa5608eaa",
+      "target_blob_sha": "f128d0c92d4cde3c07b73d7ebc3873110dd498e5",
+      "status": "verified_and_committed"
     }
   ],
   "binary_file_count": 35,
   "text_file_count": 178,
-  "binary_status": "11 research archives are committed and SHA-verified; 24 figure outputs await the verified archive-import workflow.",
+  "binary_status": "All research archives and all 24 figure outputs are verified.",
   "migrated_research_binary_count": 11,
-  "pending_binary_count": 24
+  "pending_binary_count": 0,
+  "migrated_figure_binary_count": 24
 }
