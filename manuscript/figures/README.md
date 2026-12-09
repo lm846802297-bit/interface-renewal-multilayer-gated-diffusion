@@ -9,4 +9,4 @@ Original delivery archive:
 
 All 24 output names, byte sizes and SHA-256 fingerprints are recorded in ../provenance/figure-build-manifest-20261210.json. The archive was independently rechecked: ZIP integrity passed and all 24 output hashes matched.
 
-The binary files themselves are tracked as pending binary transfer in provenance/migration-manifest.json. Do not regenerate the physical simulations to recreate these outputs; the figure-only build uses the archived numerical data.
+The 24 PDF/PNG binaries are the only remaining binary migration items. Their pending status is tracked in provenance/migration-manifest.json. Do not regenerate the physical simulations to recreate these outputs; the figure-only build uses the archived numerical data.
