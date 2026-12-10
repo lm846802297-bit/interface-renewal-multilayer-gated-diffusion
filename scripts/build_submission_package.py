@@ -25,7 +25,20 @@ SOURCE_BRANCH = "main"
 SOURCE_PATH = "manuscript/interface-renewal-multilayer-gated-diffusion-draft.md"
 SOURCE_BLOB_SHA1 = "6ca77f3040f6323495f726ee78f6b0d2ae9828e1"
 PREVIOUS_R2_SHA256 = "ceca1438da3654c0ea9613dec1a4c1f41d81aff9bccc80900bdd6d45ad8fbddf"
-PACKAGE_NAME = "interface-renewal-submission-package-20261210-r3.zip"
+PACKAGE_NAME = "interface-renewal-submission-package-20261210-r4.zip"
+
+MANUSCRIPT_METADATA = {
+    "authors": [
+        {
+            "name": "Ming Li",
+            "affiliation": "School of Physics, Beihang University, Beijing 102206, China",
+            "orcid": "0009-0007-7322-010X",
+            "orcid_url": "https://orcid.org/0009-0007-7322-010X",
+        }
+    ]
+}
+AUTHOR_TEX = r"""\hypersetup{pdfauthor={Ming Li}}
+\author{Ming Li\\{\small School of Physics, Beihang University, Beijing 102206, China}\\{\small ORCID: \href{https://orcid.org/0009-0007-7322-010X}{0009-0007-7322-010X}}}"""
 
 FIGURES = [
     ("figure01_renewal_architecture", "fig:figure-01"),
@@ -118,6 +131,25 @@ def build_markdown(source_text: str, build_dir: Path) -> tuple[str, list[dict]]:
         raise RuntimeError("The authoritative Markdown title line was not found.")
     title = lines[0][2:].strip()
     body = "\n".join(lines[1:]) + "\n"
+
+    # Two frozen Markdown section headings immediately follow prose without a
+    # blank line. Insert the required block boundary so Pandoc renders them as
+    # Section 2 and Section 3 rather than appending them to the preceding text.
+    body, heading_boundary_count = re.subn(
+        r"(?m)(?<!\n)\n(?=#{2,6}\s)", "\n\n", body
+    )
+    if heading_boundary_count != 2:
+        raise RuntimeError(
+            f"Expected exactly two missing Markdown heading boundaries; found {heading_boundary_count}."
+        )
+
+    # Add a legal break opportunity in the first column of a narrow audit table.
+    table_header_count = body.count("Model/interface")
+    if table_header_count != 1:
+        raise RuntimeError(
+            f"Expected exactly one Model/interface table header; found {table_header_count}."
+        )
+    body = body.replace("Model/interface", "Model / interface")
 
     # Repair three malformed inline-math closing delimiters in the frozen source.
     # This is a typesetting-only transformation; the authoritative Markdown is
@@ -363,6 +395,20 @@ def main() -> None:
     if not tex_path.is_file() or tex_path.stat().st_size < 10000:
         raise RuntimeError("Pandoc did not produce a complete TeX source.")
 
+    tex_text = tex_path.read_text(encoding="utf-8")
+    if tex_text.count(r"\author{}") != 1:
+        raise RuntimeError("Expected exactly one empty Pandoc author field.")
+    tex_text = tex_text.replace(r"\author{}", AUTHOR_TEX)
+    section3 = r"\section{3. General finite-\(N\) interface Renewal representation}"
+    section3_pdf_safe = (
+        r"\section{\texorpdfstring{3. General finite-\(N\) interface Renewal representation}"
+        r"{3. General finite-N interface Renewal representation}}"
+    )
+    if tex_text.count(section3) != 1:
+        raise RuntimeError("Expected exactly one Section 3 heading for PDF bookmark repair.")
+    tex_text = tex_text.replace(section3, section3_pdf_safe)
+    tex_path.write_text(tex_text, encoding="utf-8")
+
     latexmk_cmd = [
         "latexmk", "-xelatex", "-interaction=nonstopmode",
         "-halt-on-error", "-file-line-error", "paper.tex"
@@ -482,10 +528,20 @@ materials provide the audit trail, data, code, and validation records.
 The TeX and PDF in this package were generated from the Markdown at the frozen
 commit. The 2026-12-09 Library TeX/PDF snapshot was not used.
 
+## Author metadata
+
+- Author: Ming Li
+- Affiliation: School of Physics, Beihang University, Beijing 102206, China
+- ORCID: 0009-0007-7322-010X
+
+The author and affiliation block is supplied as submission metadata during
+typesetting; the frozen scientific Markdown remains byte-for-byte unchanged.
+
 ## Contents
 
 - manuscript/: exact authoritative Markdown and the formal figure set.
 - paper.tex, paper.pdf: current typeset manuscript.
+- submission-metadata.json: author, affiliation, and ORCID metadata.
 - supplementary/: proof audit, reproducibility guide, archived numerical
   inputs, plotting code, provenance, independent verification, and a complete
   source snapshot at the frozen commit.
@@ -525,8 +581,15 @@ https://github.com/lm846802297-bit/interface-renewal-multilayer-gated-diffusion/
 
 The TeX and PDF in this package were freshly generated from this exact Markdown
 source. The older 2026-12-09 TeX/PDF snapshot was not used.
+
+Submission title-page metadata is stored separately in submission-metadata.json:
+Ming Li; School of Physics, Beihang University, Beijing 102206, China;
+ORCID 0009-0007-7322-010X. The authoritative Markdown source is unchanged.
 """
     (package_dir / "MANUSCRIPT-SOURCE-POINTER.txt").write_text(pointer, encoding="utf-8")
+    (package_dir / "submission-metadata.json").write_text(
+        json.dumps(MANUSCRIPT_METADATA, indent=2) + "\n", encoding="utf-8"
+    )
 
     figure_build_readme = f"""Interface Renewal - formal figure and manuscript build
 
@@ -567,6 +630,7 @@ frozen commit. No physical transport simulations were rerun.
             "sha256": source_sha256,
             "git_blob_sha1": SOURCE_BLOB_SHA1,
         },
+        "manuscript_metadata": MANUSCRIPT_METADATA,
         "previous_external_review_r2": {
             "filename": "interface-renewal-external-review-support-20261210-r2.zip",
             "bytes": 1676424,
@@ -602,6 +666,10 @@ frozen commit. No physical transport simulations were rerun.
             "typesetting_transforms": [
                 "Used the first Markdown H1 as document metadata.",
                 "Shifted remaining Markdown heading levels by one to retain section hierarchy.",
+                "Inserted blank-line boundaries before the two frozen section headings that otherwise remained attached to preceding paragraphs.",
+                "Added Ming Li, Beihang University affiliation, and ORCID to the submission title page without changing the frozen Markdown.",
+                "Used texorpdfstring for the Section 3 heading to keep the PDF bookmark free of math-mode tokens.",
+                "Inserted a legal line-break opportunity in the narrow Model / interface table header.",
                 "Rendered the prose question box as a framed parbox instead of a minipage inside math mode.",
                 "Reflowed the zero-offset domain boundary conditions into aligned rows within the text width.",
                 "Inserted a paragraph break after the edgewise-domain display to separate its explanatory prose.",
@@ -654,6 +722,9 @@ frozen commit. No physical transport simulations were rerun.
         f"Generated TeX SHA-256: {sha256(package_dir / 'paper.tex')}\n"
         f"Generated PDF SHA-256: {sha256(package_dir / 'paper.pdf')}\n"
         f"Manuscript PDF pages: {paper_pages}\n"
+        "Author: Ming Li; School of Physics, Beihang University, Beijing 102206, China.\n"
+        "ORCID: 0009-0007-7322-010X.\n"
+        "Sections 2 and 3 are rendered as independent section headings.\n"
         "Formal figures: 11 PDF + 11 PNG; all source hashes matched.\n"
         "Formal figure PDFs: 11/11 valid and single-page.\n"
         f"Supplementary source snapshot: {source_archive.name}\n"
