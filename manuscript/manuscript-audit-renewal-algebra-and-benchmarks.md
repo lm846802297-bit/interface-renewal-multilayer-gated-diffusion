@@ -2315,13 +2315,15 @@ The targeted calculation uses the exact repository solver manuscript/code/layer_
 
 All predeclared acceptance checks pass. The raw arrays, input manifest, JSON summary, runner, and environment record are archived with the manuscript. No space-age finite-volume simulation or physical transport parameter scan was rerun in this targeted check.
 
-### 48.4 Matched-mean memory-control metric
+### 48.4 Matched-mean memory-control correction
 
-The manuscript now distinguishes the two reported metrics. The 19.8% maximum is the relative Euclidean difference of the full four-layer occupation vector at \(t=1\). The deepest-layer absolute difference is a separate quantity; its sampled maximum is \(0.042442\), or 4.24 percentage points, at \(t=2\). The conclusion now reports both with their corresponding observables and times, under the stated all-closed, zero-age initialization.
+PR #1 replaces the historical age-bin comparison with paired continuous switching-time histories. The age-bin model's conditional expected switching times from age zero are 0.4750472 (closed) and 0.5072918 (open), rather than the continuous Weibull means 0.7291387 and 0.9337511. The historical 19.8% full-vector separation therefore does not estimate a matched-mean effect.
+
+The corrected benchmark uses 8,192 paired histories, common inverse-transform variates, and 8- and 16-cell-per-layer spatial finite-volume meshes. Under all-closed, age-zero initialization, the 16-cell results give deepest-layer snapshot occupation contrasts (Weibull minus exponential) of -0.580 ± 0.057, +0.414 ± 0.082, and +3.019 ± 0.146 percentage points at \(t=0.5,1,2\), respectively. The maximum mesh-to-mesh contrast change is 0.0011 percentage points. These are paired Monte Carlo pointwise intervals and a two-mesh spatial sensitivity check.
 
 ### 48.5 Reproduction record
 
 The minimal requirements now include SymPy for the independent N=2 boundary-matrix verification. REPRODUCE.md points all 24 PDF/PNG output hashes to figure-build-manifest-20261210.json; final-figure-provenance.md remains the record of plotting-source and input-data fingerprints. The third-offset calculation is directly runnable with python manuscript/code/run_layer_time_domain_offset_convergence.py.
 
-This section supersedes the intermediate delivery status recorded in Section 47. The earlier PR #19 was merged before this dedicated-repository revision. The 24 formal PDF/PNG binaries remain a separate archive-import item.
+This section supersedes the intermediate delivery status recorded in Section 47. The earlier PR #19 was merged before this dedicated-repository revision. The 24 formal PDF/PNG binaries remain a separate archive-import item. The corrected continuous-clock Figure 11 PDF/PNG and its independent benchmark are now included from PR #1.
 

@@ -62,6 +62,13 @@ The targeted third-offset time-domain convergence check is reproduced from the r
 
 It evaluates the same stationary-initial layer-occupation observable at \(t=1\) for \(\epsilon/\ell=0.01,0.005,0.0025\), for N=2 (six age bins per state) and N=3 (three age bins per state), using Talbot degree 16. The input, JSON results, native NPZ arrays, and provenance are stored in manuscript/provenance/ and manuscript/reproducibility_minimal/results/.
 
+
+The targeted third-offset time-domain convergence check is reproduced from the repository root with:
+
+    python manuscript/code/run_layer_time_domain_offset_convergence.py
+
+It evaluates the same stationary-initial layer-occupation observable at \(t=1\) for \(\epsilon/\ell=0.01,0.005,0.0025\), for N=2 (six age bins per state) and N=3 (three age bins per state), using Talbot degree 16. The input, JSON results, native NPZ arrays, and provenance are stored in manuscript/provenance/ and manuscript/reproducibility_minimal/results/.
+
 ## 5. Reproducibility layers
 
 - Scientific data: original inputs, native arrays, JSON/CSV results, and provenance.

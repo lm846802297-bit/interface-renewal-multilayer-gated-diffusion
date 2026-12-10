@@ -11,13 +11,10 @@ python manuscript/plotting/plot_layer_occupation.py
 python manuscript/plotting/plot_layer_time_domain.py
 python manuscript/plotting/plot_n3_age4_refinement.py
 
-# Figure 11 uses the already archived matched-mean native FV arrays.
-python manuscript/reproducibility_minimal/plot_memory_control.py
-mkdir -p manuscript/figures
-cp manuscript/reproducibility_minimal/figures/figure11_weibull_vs_exponential_memory.pdf manuscript/figures/
-cp manuscript/reproducibility_minimal/figures/figure11_weibull_vs_exponential_memory.png manuscript/figures/
+# Figure 11 uses the corrected continuous-clock benchmark.
+python manuscript/verification/figure11_matched_mean/plot.py
 
-# Validate all eleven numbered PDF/PNG outputs, the diagnostic, and Figure 11 tables.
+# Validate the eleven numbered outputs and the diagnostic.
 python - <<'PY'
 from pathlib import Path
 
@@ -33,7 +30,7 @@ stems = [
     "transient_layer_occupation",
     "n3_initial_gate_configuration",
     "n3_age4_convergence",
-    "figure11_weibull_vs_exponential_memory",
+    "figure11_matched_mean_continuous_clocks",
 ]
 for stem in stems:
     pdf = root / f"{stem}.pdf"
@@ -53,10 +50,5 @@ for name, signature in [
     if not data.startswith(signature):
         raise SystemExit(f"Invalid diagnostic output: {name}")
 
-results = Path("manuscript/reproducibility_minimal/results")
-for name in ["memory_control_comparison.csv", "memory_control_comparison.json"]:
-    if not (results / name).is_file() or (results / name).stat().st_size == 0:
-        raise SystemExit(f"Missing Figure 11 derived result: {name}")
-
-print("Validated 11 PDF files, 11 PNG files, 2 diagnostic files, and Figure 11 comparison tables.")
+print("Validated 11 PDF files, 11 PNG files, and 2 diagnostic files.")
 PY
