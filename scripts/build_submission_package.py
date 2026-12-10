@@ -131,6 +131,29 @@ def build_markdown(source_text: str, build_dir: Path) -> tuple[str, list[dict]]:
         )
     body = body.replace(malformed_square, corrected_square)
 
+    # Reflow the long zero-offset domain condition into aligned rows so the
+    # displayed equation fits the text block without changing its conditions.
+    domain_pattern = re.compile(
+        r"\\\[\s*D\(\\mathcal A_0\)=\\left\\\{u:.*?\\right\\\},\s*\\\]",
+        re.DOTALL,
+    )
+    domain_replacement = r"""\[
+D(\mathcal A_0)=\left\{u:\begin{aligned}
+&u_{\sigma,j}\in H^2(I_j),\\
+&u'_{\sigma,1}(a_0)=u'_{\sigma,N+1}(a_{N+1})=0,\\
+&u'_{\sigma,r}(a_r^-)=u'_{\sigma,r+1}(a_r^+)=0,
+\quad \gamma_r(\sigma)=C,\\
+&u_{\sigma,r}(a_r^-)=u_{\sigma,r+1}(a_r^+),\\
+&D_r u'_{\sigma,r}(a_r^-)=D_{r+1}u'_{\sigma,r+1}(a_r^+),
+\quad \gamma_r(\sigma)=O
+\end{aligned}\right\},
+\]"""
+    body, domain_count = domain_pattern.subn(domain_replacement, body)
+    if domain_count != 1:
+        raise RuntimeError(
+            f"Expected exactly one zero-offset domain display to reflow; found {domain_count}."
+        )
+
     # Keep the explanatory sentence after the edgewise-domain display in a
     # separate paragraph; this avoids a 130-pt overfull line in the PDF.
     domain_display_end = r"\]" + "\nwhere the first subscript"
@@ -580,7 +603,8 @@ frozen commit. No physical transport simulations were rerun.
                 "Used the first Markdown H1 as document metadata.",
                 "Shifted remaining Markdown heading levels by one to retain section hierarchy.",
                 "Rendered the prose question box as a framed parbox instead of a minipage inside math mode.",
-                "Inserted a paragraph break after the edgewise-domain display to prevent an overfull text line.",
+                "Reflowed the zero-offset domain boundary conditions into aligned rows within the text width.",
+                "Inserted a paragraph break after the edgewise-domain display to separate its explanatory prose.",
                 "Converted the manuscript's eleven Figure 1-11 descriptions into formal vector-figure floats.",
             ],
             "physical_transport_simulations_rerun": False,
