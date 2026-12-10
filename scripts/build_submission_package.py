@@ -373,6 +373,14 @@ def main() -> None:
         "manuscript/reproducibility_minimal",
         package_dir / "supplementary/reproducibility_minimal",
     )
+    copy_file(
+        "scripts/build_submission_package.py",
+        package_dir / "supplementary/build-tools/build_submission_package.py",
+    )
+    copy_file(
+        ".github/workflows/build-submission-package.yml",
+        package_dir / "supplementary/build-tools/build-submission-package.yml",
+    )
 
     source_archive = (
         package_dir / "supplementary"
@@ -545,6 +553,16 @@ frozen commit. No physical transport simulations were rerun.
             "latexmk": first_line(["latexmk", "-v"]),
             "pdfinfo": first_line(["pdfinfo", "-v"]),
             "build_command": "python3 scripts/build_submission_package.py",
+            "build_tool": {
+                "path": "supplementary/build-tools/build_submission_package.py",
+                "sha256": sha256(package_dir / "supplementary/build-tools/build_submission_package.py"),
+                "git_blob_sha1": command_output(["git", "rev-parse", "HEAD:scripts/build_submission_package.py"], cwd=ROOT),
+            },
+            "workflow": {
+                "path": "supplementary/build-tools/build-submission-package.yml",
+                "sha256": sha256(package_dir / "supplementary/build-tools/build-submission-package.yml"),
+                "git_blob_sha1": command_output(["git", "rev-parse", "HEAD:.github/workflows/build-submission-package.yml"], cwd=ROOT),
+            },
             "pandoc_command": pandoc_cmd,
             "latexmk_command": latexmk_cmd,
             "typesetting_transforms": [
