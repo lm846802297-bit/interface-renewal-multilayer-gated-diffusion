@@ -110,7 +110,7 @@ Source and run fingerprints:
 - Solver SHA-256: 8c29397ae49bb994d6e1f6b94ee36ef706de0ba6caedea49c9a12579f3f33655.
 - Runner SHA-256: 966c5975e8b83719be00e48c8ecce50e165c05dbe12073aeb64f80a7e98fe83f.
 - Input manifest SHA-256: 3ef34b95f53136126bc4b614faaacaa25345da89c8feb9e3323f3c2eb21bb91b.
-- Native JSON SHA-256: f1a6f10f12825b49bcfc6152c3ac27596a29eacaff04a39dc9773957e3416ae1.
+- Native JSON SHA-256: ff109dc5f4e73b14d9db25edf3b535a14a7e31c7e7446bb5e03f4fb81b448ff9.
 - Native NPZ SHA-256: 270db3af89b82ae536377af4636b2916033f3836394400ba121f414f2660d9e6.
 - Environment: Linux x86_64, Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, OpenBLAS single-threaded.
 
