@@ -2209,7 +2209,7 @@ The plotting inputs and native Figure 11 arrays were parsed directly from the PR
 - the Weibull and mean-matched exponential native arrays use identical time samples, with mass errors 3.83e-13 and 9.39e-14;
 - the archived full-occupation-vector difference reaches 19.77%, consistent with the manuscript's 19.8% statement.
 
-These are input/archive consistency checks. They do not constitute generated-figure or rendering-hash verification.
+These are input/archive consistency checks. They do not constitute generated-figure or rendering-hash verification. The 19.8% value documents the historical age-bin outputs only; the age-bin Weibull means do not match those of the exponential model. See the [replacement Figure 11 benchmark](verification/figure11_matched_mean/README.md).
 
 ### 46.3 Figure-build entry point strengthened
 

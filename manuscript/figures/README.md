@@ -1,5 +1,7 @@
 # Figure binary archive
 
+The current Figure 11 is `figure11_matched_mean_continuous_clocks.pdf` (with PNG preview). The old `figure11_weibull_vs_exponential_memory` files and their 2026-12-10 import manifest are unchanged and retained for provenance.
+
 The authoritative 2026-12-10 build generated 11 numbered manuscript PDFs, 11 matching PNG previews, and one additional diagnostic in each format.
 
 Original delivery archive:
