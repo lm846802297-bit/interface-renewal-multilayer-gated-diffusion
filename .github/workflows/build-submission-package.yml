@@ -40,9 +40,9 @@ jobs:
       - name: Upload finished package and standalone manuscript
         uses: actions/upload-artifact@v4
         with:
-          name: interface-renewal-submission-package-20261210-r3
+          name: interface-renewal-submission-package-20261210-r4
           path: |
-            submission/interface-renewal-submission-package-20261210-r3.zip
+            submission/interface-renewal-submission-package-20261210-r4.zip
             submission/paper.tex
             submission/paper.pdf
             submission/build-record.json
