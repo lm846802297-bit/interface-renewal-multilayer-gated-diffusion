@@ -122,7 +122,7 @@ def build_markdown(source_text: str, build_dir: Path) -> tuple[str, list[dict]]:
     # Repair three malformed inline-math closing delimiters in the frozen source.
     # This is a typesetting-only transformation; the authoritative Markdown is
     # copied byte-for-byte into the package and remains unchanged.
-    malformed_square = r"\(\square" + chr(96)
+    malformed_square = r"\(\square" + "\\" + chr(96)
     corrected_square = r"\(\square\)"
     malformed_count = body.count(malformed_square)
     if malformed_count != 3:
