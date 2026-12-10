@@ -131,6 +131,7 @@ def build_markdown(source_text: str, build_dir: Path) -> tuple[str, list[dict]]:
         raise RuntimeError("The authoritative Markdown title line was not found.")
     title = lines[0][2:].strip()
     body = "\n".join(lines[1:]) + "\n"
+    body = body.lstrip("\n")
 
     # Two frozen Markdown section headings immediately follow prose without a
     # blank line. Insert the required block boundary so Pandoc renders them as
