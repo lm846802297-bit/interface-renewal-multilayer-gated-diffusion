@@ -68,4 +68,4 @@ It evaluates the same stationary-initial layer-occupation observable at \(t=1\) 
 - Plotting source: Python scripts and their SHA-256 fingerprints.
 - Presentation: PDF/PNG figures generated from the archived data.
 
-The vector-PDF fingerprints for the intended figure set are recorded in manuscript/provenance/final-figure-provenance.md. After running the figure-only build, compare the generated files against those recorded fingerprints. A mismatch should be investigated as a plotting-source, dependency, or rendering-environment change; it does not by itself imply a change in the underlying physical calculation.
+The SHA-256 fingerprints for the original 2026-12-10 PDF/PNG build (11 numbered figures plus two diagnostics) are recorded in manuscript/provenance/figure-build-manifest-20261210.json. The corrected continuous-clock Figure 11 has its own PDF/PNG fingerprints in manuscript/verification/figure11_matched_mean/SHA256SUMS. The final-figure-provenance.md file records plotting-source and input-data fingerprints. Compare each output with the corresponding manifest.

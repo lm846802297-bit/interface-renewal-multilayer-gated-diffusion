@@ -2,7 +2,7 @@
 
 ## Abstract
 
-We develop an exact Renewal reduction for single-particle diffusion through a heterogeneous one-dimensional medium with \(N\) independently gated interfaces. The central construction stops the particle at the first exit from each layer and replaces the spatially distributed interior unknowns by exactly two restart/source functions per interface. During each random Brownian first-passage interval, the full collection of gates is propagated to the same common stopping time, retaining their joint Markov or semi-Markov state and age information. This yields a finite-\(N\), nearest-neighbour interface Renewal system for arbitrary conservative Markov gates and non-explosive semi-Markov gates. We prove fixed-offset existence and uniqueness of its bounded source solution. For finite-phase-type gates, we establish a uniform Hilbert-space resolvent bound as the offset vanishes and strong resolvent convergence on the full Hilbert space. For continuous-age Weibull gates, we derive the invariant stationary-age measure and construct the zero-offset joint spatial-age semigroup. The finite-offset process has a common invariant spatial density for every gate configuration, giving a product invariant measure and an L2-contractive interlaced semigroup. After unitary identification of the offset-dependent Hilbert spaces, we prove strong semigroup and strong-resolvent convergence to the zero-offset process. For continuous-age Weibull gates with shape parameters \(k_{r,g}\ge1\), we characterize the full zero-offset generator domain and prove the algebraic spatial-age core theorem. For finite-phase gates, we also establish an identity-embedding resolvent intertwining between the unweighted boundary-value realization and the invariant-space Markov generator, and derive the corresponding singular unitary-conjugate operator. We further prove that, for each fixed \(\epsilon>0\), the finite-offset boundary-value operator generates a positive \(C_0\) semigroup on unweighted \(L^2(dx\otimes\pi)\), using a forward-density estimate for the boundary-reset process. A boundary-matrix sectorial estimate then yields a uniform semigroup bound and compact-time strong semigroup convergence as the offset vanishes. As a further observable-level consequence, all \(N+1\) total layer-occupation transforms follow from the same \(2N\)-source coefficient operator using one common factorization and \(N+1\) contracted right-hand sides. Numerical N=2 and N=3 examples validate the construction against direct space-age finite-volume calculations. A matched-mean exponential control additionally quantifies how non-exponential gate memory changes transient penetration into the deepest layer.
+We develop an exact Renewal reduction for single-particle diffusion through a heterogeneous one-dimensional medium with \(N\) independently gated interfaces. The central construction stops the particle at the first exit from each layer and replaces the spatially distributed interior unknowns by exactly two restart/source functions per interface. During each random Brownian first-passage interval, the full collection of gates is propagated to the same common stopping time, retaining their joint Markov or semi-Markov state and age information. This yields a finite-\(N\), nearest-neighbour interface Renewal system for arbitrary conservative Markov gates and non-explosive semi-Markov gates. We prove fixed-offset existence and uniqueness of its bounded source solution. For finite-phase-type gates, we establish a uniform Hilbert-space resolvent bound, strong resolvent convergence, and operator-norm resolvent convergence at rate \(O(\sqrt{\epsilon})\) uniformly on compact subsets of the right half-plane. For continuous-age Weibull gates, we derive the invariant stationary-age measure and construct the zero-offset joint spatial-age semigroup. The finite-offset process has a common invariant spatial density for every gate configuration, giving a product invariant measure and an L2-contractive interlaced semigroup. After unitary identification of the offset-dependent Hilbert spaces, we prove strong semigroup and strong-resolvent convergence to the zero-offset process. For continuous-age Weibull gates with shape parameters \(k_{r,g}\ge1\), we characterize the full zero-offset generator domain and prove the algebraic spatial-age core theorem. For finite-phase gates, we also establish an identity-embedding resolvent intertwining between the unweighted boundary-value realization and the invariant-space Markov generator, and derive the corresponding singular unitary-conjugate operator. We further prove that, for each fixed \(\epsilon>0\), the finite-offset boundary-value operator generates a positive \(C_0\) semigroup on unweighted \(L^2(dx\otimes\pi)\), using a forward-density estimate for the boundary-reset process. A boundary-matrix sectorial estimate then yields a uniform semigroup bound and compact-time strong semigroup convergence as the offset vanishes. As a further observable-level consequence, all \(N+1\) total layer-occupation transforms follow from the same \(2N\)-source coefficient operator using one common factorization and \(N+1\) contracted right-hand sides. Numerical N=2 and N=3 examples validate the construction against direct space-age finite-volume calculations. A matched-mean exponential control additionally quantifies how non-exponential gate memory changes transient penetration into the deepest layer.
 
 ## 1. Introduction
 
@@ -47,7 +47,7 @@ All gates are propagated over the same Brownian first-passage time \(t\). Their 
 
 The principal result is the exact finite-offset Renewal representation for arbitrary finite \(N\), for conservative Markov gates and non-explosive semi-Markov gates. It reduces the spatially distributed problem to exactly \(2N\) restart/source functions, with nearest-neighbour interface coupling, while propagating the full joint gate-state and age-state process over the same random Brownian first-passage time. We prove uniqueness of its bounded source solution for every fixed positive offset and \(\operatorname{Re}s>0\). This is the central mathematical contribution: the spatial reduction and the common-stopping-time gate evolution are derived together in a single finite-interface system.
 
-Several supporting results establish the analytical scope and computational utility of this construction. For finite-phase-type gates, we establish a uniform Hilbert-space resolvent bound as the offset tends to zero and prove strong resolvent convergence on the entire Hilbert space. For continuous-age Weibull gates, we construct the invariant stationary-age measure and the zero-offset joint spatial-age semigroup. For finite offset, a triangularly depleted spatial density is invariant for every fixed gate configuration; its product with the stationary gate-age measure gives a contractive interlaced semigroup. We prove strong semigroup and strong-resolvent convergence after unitary identification of the offset-dependent Hilbert spaces. Integrating the source equations over each observation layer yields all scalar total-occupation transforms from one common source factorization and \(N+1\) contracted right-hand sides. If the complete terminal gate-state/age kernel is required, the same factorization is reused for a basis of terminal states.
+Several supporting results establish the analytical scope and computational utility of this construction. For finite-phase-type gates, we establish a uniform Hilbert-space resolvent bound, strong resolvent convergence, and operator-norm resolvent convergence at rate \(O(\sqrt{\epsilon})\) uniformly on compact subsets of the right half-plane. For continuous-age Weibull gates, we construct the invariant stationary-age measure and the zero-offset joint spatial-age semigroup. For finite offset, a triangularly depleted spatial density is invariant for every fixed gate configuration; its product with the stationary gate-age measure gives a contractive interlaced semigroup. We prove strong semigroup and strong-resolvent convergence after unitary identification of the offset-dependent Hilbert spaces. Integrating the source equations over each observation layer yields all scalar total-occupation transforms from one common source factorization and \(N+1\) contracted right-hand sides. If the complete terminal gate-state/age kernel is required, the same factorization is reused for a basis of terminal states.
 
 The N=2 and N=3 Weibull calculations validate the layer-resolved observables against direct space-age finite-volume evolution and quantify the age-grid sensitivity separately. As an additional physical application, a matched-mean exponential control compares transient deepest-layer occupation for two residence-time laws with equal means. The finite-offset-to-zero-offset semigroup and resolvent limit is established in Section 5.4 after unitary identification of the offset-dependent invariant Hilbert spaces. Section 5.5 characterizes the full zero-offset generator domain for Weibull shapes \(k_{r,g}\ge1\) and proves that the algebraic spatial-age sum has a common core; it also gives the corresponding core in the finite-offset invariant Hilbert space. Section 5.6 relates the unweighted finite-phase boundary-value resolvent to the invariant-space Markov resolvent and computes the singular unitary conjugate.
 
@@ -160,7 +160,26 @@ For comparison, in the backward age-function convention the same chronological c
 =\int_0^\infty e^{-st}f_{j,r}(y,t)
 \big(\mathcal T_t^{(N)}[\mathcal B_{r,\mathrm{side}}U]\big)(\mathbf z)\,dt.
 \]
-Here \(\mathcal B\) first applies the restart rule to the arrival-state value, and \(\mathcal K\) propagates the initial age state to the first-hit time. These are forward matrix and backward function representations of the same composition; one must not replace matrices by age operators while retaining the opposite composition order.
+For clarity, in the backward age-function convention the restart operator acts on the pair of directional source functions
+\[
+\mathbf U_r=(U_{r,-},U_{r,+})\in B_b(\mathsf Z_N)^2.
+\]
+Its two arrival-side versions are
+\[
+\begin{aligned}
+(\mathcal B_{r,-}\mathbf U_r)(\mathbf g,\mathbf a)
+={}&\mathbf1_{\{g_r=C\}}U_{r,-}(\mathbf g,\mathbf a)\\
+&+\mathbf1_{\{g_r=O\}}
+\left[p_{r,-}U_{r,-}(\mathbf g,\mathbf a)
++p_{r,+}U_{r,+}(\mathbf g,\mathbf a)\right],\\
+(\mathcal B_{r,+}\mathbf U_r)(\mathbf g,\mathbf a)
+={}&\mathbf1_{\{g_r=C\}}U_{r,+}(\mathbf g,\mathbf a)\\
+&+\mathbf1_{\{g_r=O\}}
+\left[p_{r,-}U_{r,-}(\mathbf g,\mathbf a)
++p_{r,+}U_{r,+}(\mathbf g,\mathbf a)\right].
+\end{aligned}
+\]
+The gate state and age in \((\mathbf g,\mathbf a)\) are those at arrival; the restart itself leaves them unchanged. Thus a closed gate restarts on the arrival side, while an open gate uses the diffusion-weighted mixture of the two restart sides. Here \(\mathcal B\) first applies the restart rule to the arrival-state value, and \(\mathcal K\) propagates the initial age state to the first-hit time. These are forward matrix and backward function representations of the same composition; one must not replace matrices by age operators while retaining the opposite composition order.
 
 For \(r=1,\ldots,N\), first-exit decomposition gives
 \[
@@ -202,10 +221,11 @@ and let \(\varphi\in B_b(\mathsf E)\). Define
 =\mathbb E_{y,\mathbf z}\!\left[\int_0^\infty e^{-st}
 \varphi(X_t,\mathbf Z_t)\,dt\right].
 \]
-For each restart source, set
+For each interface, collect the two directional restart sources as
 \[
+\mathbf u_r^\varphi=(u_{r,-}^\varphi,u_{r,+}^\varphi),\qquad
 u_{r,\pm}^{\varphi}(\mathbf z;s)
-=(R_\epsilon(s)\varphi)(z_{r,\pm},\mathbf z),
+=(R_\epsilon(s)\varphi)(z_{r,\pm},\mathbf z).
 \]
 and define the killed-layer contribution
 \[
@@ -220,7 +240,7 @@ u_{r,\pm}^{\varphi}(\cdot;s)
 +\sum_{q\in\partial I_{\ell(r,\pm)}}
 \mathcal K_{\ell(r,\pm),q}^{(N)}(z_{r,\pm},s)
 \mathcal B_{q,\operatorname{side}(\ell(r,\pm),q)}
-u_{q,\operatorname{side}(\ell(r,\pm),q)}^\varphi(\cdot;s).
+\mathbf u_q^\varphi(\cdot;s),
 \]
 For \(y\in I_j\), the corresponding reconstruction is
 \[
@@ -230,7 +250,7 @@ For \(y\in I_j\), the corresponding reconstruction is
 \left[
 \mathcal K_{j,r}^{(N)}(y,s)
 \mathcal B_{r,\operatorname{side}(j,r)}
-u_{r,\operatorname{side}(j,r)}^\varphi(\cdot;s)
+\mathbf u_r^\varphi(\cdot;s)
 \right](\mathbf z).
 \]
 The unique bounded solution therefore determines the resolvent action for every \(\varphi\in B_b(\mathsf E)\). In the finite-state case, choosing terminal-state indicator observables recovers the matrix formulas (3.6) and (3.7). For an initial point \(y\in I_j\),
@@ -520,6 +540,13 @@ Moreover, for every \(f\in\mathcal H_{\rm ph}\),
 }
 \tag{5.5}
 \]
+The same theorem also gives, for every compact \(K\Subset\{\operatorname{Re}s>0\}\), the resolvents satisfy the operator-norm estimate
+\[
+\sup_{s\in K}
+\left\|(s-\mathcal A_\epsilon)^{-1}-(s-\mathcal A_0)^{-1}\right\|_{\mathcal L(\mathcal H_{\rm ph})}
+\le C_{K,N,D,Q}\sqrt{\epsilon}
+\]
+for all sufficiently small positive \(\epsilon\).
 
 The proof uses exact Taylor-integral identities for the finite-offset boundary conditions. These yield \(O(\sqrt\epsilon)\) control of closed-state boundary derivatives and open-state flux defects in terms of second spatial derivatives. Integration by parts, together with dissipativity of the finite phase generator, gives the uniform energy estimate.
 
@@ -2875,7 +2902,7 @@ The central contribution is the finite-(N) Renewal reduction itself. Its key mec
 
 Talbot inversion of the layer-integrated resolvent yields the time-domain layer occupations at eight sampled times. The zero-offset Richardson estimates agree with direct space-age FV evolution to within \(0.0812\%\) for N=2 and \(0.0502\%\) for N=3. The eight N=3 initial gate configurations exhibit distinct early-time penetration profiles and approach the width-proportional equilibrium. The tested age-grid refinements change stationary-initial curves by at most \(1.56\%\) for N=2 (four to six bins) and \(1.45\%\) for N=3 (three to four bins); the corresponding deterministic-initial changes reach \(3.23\%\) and \(3.37\%\). For the N=3 three-to-four-bin refinement, the maximum deterministic-initial change falls to \(0.232\%\) by \(t=4\) and below \(10^{-4}\%\) by \(t=12\), quantifying the concentration of age-discretization sensitivity in the early transient.
 
-The operator-theoretic results have distinct scopes. The finite-phase-type model has a complete uniform Hilbert-resolvent estimate, whole-space strong resolvent convergence, and (O(\sqrt{\epsilon})) operator-norm resolvent convergence uniformly on compact subsets of the right half-plane. The continuous-age Weibull model has a stationary-age invariant measure and an \(L^2\)-contractive age semigroup. The finite-offset spatial process preserves a common triangularly depleted invariant density, and its pathwise semigroups and resolvents converge strongly after unitary identification of the offset-dependent Hilbert spaces. For continuous-age Weibull shapes \(k_{r,g}\ge1\), the zero-offset generator domain is characterized by the no-switch tensor-product generator, with the reset gain a perturbation of zero relative bound; the algebraic spatial-age sum has a common core. The finite-offset Markov realization has the corresponding core in its invariant Hilbert space. The numerical Weibull resolvent comparisons provide finite-resolution benchmarks. For the finite-phase finite-offset model, the unweighted boundary-value resolvent and the invariant-space Markov resolvent satisfy an identity-embedding intertwining. The Radon--Nikodym unitary instead produces a singular differential expression with weighted interface traces and derivative jumps. For each fixed \(\epsilon>0\), the unweighted boundary-value operator has an independent smooth generator core and generates a positive \(C_0\) semigroup on unweighted \(L^2(dx\otimes\pi)\). The forward-density renewal estimate supplies its fixed-offset Hille--Yosida bounds. The exact edge-transfer boundary matrix gives the low-frequency graph-Laplacian/capacity decomposition, compact-frequency invertibility, and high-frequency diagonal dominance. The four \(N=2\) configurations have also been expanded explicitly and independently checked against the generic edge assembly. These estimates yield a uniform sectorial resolvent bound, a semigroup bound independent of \(\epsilon\), and compact-time strong semigroup convergence to the zero-offset finite-phase process.
+The operator-theoretic results have distinct scopes. The finite-phase-type model has a complete uniform Hilbert-resolvent estimate, whole-space strong resolvent convergence, and operator-norm resolvent convergence at rate \(O(\sqrt{\epsilon})\) uniformly on compact subsets of the right half-plane. The continuous-age Weibull model has a stationary-age invariant measure and an \(L^2\)-contractive age semigroup. The finite-offset spatial process preserves a common triangularly depleted invariant density, and its pathwise semigroups and resolvents converge strongly after unitary identification of the offset-dependent Hilbert spaces. For continuous-age Weibull shapes \(k_{r,g}\ge1\), the zero-offset generator domain is characterized by the no-switch tensor-product generator, with the reset gain a perturbation of zero relative bound; the algebraic spatial-age sum has a common core. The finite-offset Markov realization has the corresponding core in its invariant Hilbert space. The numerical Weibull resolvent comparisons provide finite-resolution benchmarks. For the finite-phase finite-offset model, the unweighted boundary-value resolvent and the invariant-space Markov resolvent satisfy an identity-embedding intertwining. The Radon--Nikodym unitary instead produces a singular differential expression with weighted interface traces and derivative jumps. For each fixed \(\epsilon>0\), the unweighted boundary-value operator has an independent smooth generator core and generates a positive \(C_0\) semigroup on unweighted \(L^2(dx\otimes\pi)\). The forward-density renewal estimate supplies its fixed-offset Hille--Yosida bounds. The exact edge-transfer boundary matrix gives the low-frequency graph-Laplacian/capacity decomposition, compact-frequency invertibility, and high-frequency diagonal dominance. The four \(N=2\) configurations have also been expanded explicitly and independently checked against the generic edge assembly. These estimates yield a uniform sectorial resolvent bound, a semigroup bound independent of \(\epsilon\), and compact-time strong semigroup convergence to the zero-offset finite-phase process.
 
 ## 8. Conclusion
 
