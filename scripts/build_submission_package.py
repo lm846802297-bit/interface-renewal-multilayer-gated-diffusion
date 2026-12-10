@@ -400,14 +400,6 @@ def main() -> None:
     if tex_text.count(r"\author{}") != 1:
         raise RuntimeError("Expected exactly one empty Pandoc author field.")
     tex_text = tex_text.replace(r"\author{}", AUTHOR_TEX)
-    section3 = r"\section{3. General finite-\(N\) interface Renewal representation}"
-    section3_pdf_safe = (
-        r"\section{\texorpdfstring{3. General finite-\(N\) interface Renewal representation}"
-        r"{3. General finite-N interface Renewal representation}}"
-    )
-    if tex_text.count(section3) != 1:
-        raise RuntimeError("Expected exactly one Section 3 heading for PDF bookmark repair.")
-    tex_text = tex_text.replace(section3, section3_pdf_safe)
     tex_path.write_text(tex_text, encoding="utf-8")
 
     latexmk_cmd = [
