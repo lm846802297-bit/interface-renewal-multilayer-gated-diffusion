@@ -194,6 +194,13 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
         )
     body = body.replace(domain_display_end, domain_display_end_fixed)
 
+    # Keep the expanded related-work table intact by starting its lead-in
+    # paragraph and table at the top of a fresh page.
+    literature_lead = "Stochastically gated transport has been studied at the single-interface level and in several multi-gate settings."
+    if body.count(literature_lead) != 1:
+        raise RuntimeError("Expected exactly one expanded related-work lead-in paragraph.")
+    body = body.replace(literature_lead, r"\clearpage" + "\n\n" + literature_lead, 1)
+
     # Keep major end-matter headings with the material that follows them.
     for heading, command in (
         ("## 8. Conclusion", r"\Needspace{6\baselineskip}"),
@@ -673,6 +680,7 @@ frozen commit. No physical transport simulations were rerun.
                 "Rendered the prose question box as a framed parbox instead of a minipage inside math mode.",
                 "Reflowed the zero-offset domain boundary conditions into aligned rows within the text width.",
                 "Inserted a paragraph break after the edgewise-domain display to separate its explanatory prose.",
+                "Started the expanded related-work paragraph and comparison table on a fresh page to keep the table together.",
                 "Added needspace guards before the Conclusion and Reproducibility headings and started References on a fresh page.",
                 "Converted the manuscript's eleven Figure 1-11 descriptions into formal vector-figure floats.",
             ],
