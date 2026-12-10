@@ -1,0 +1,12 @@
+legacy discretized means: 0.4750472090441577 0.5072918330172198
+continuous means: 0.7291386717105396 0.9337510690748236
+FV8 t=0.25: deterministic exponential P4=0.0012848942
+FV8 t=0.5: deterministic exponential P4=0.0118006315
+FV8 t=1: deterministic exponential P4=0.0564465989
+FV8 t=2: deterministic exponential P4=0.1457249696
+FV16 t=0.25: deterministic exponential P4=0.0012871582
+FV16 t=0.5: deterministic exponential P4=0.0118126587
+FV16 t=1: deterministic exponential P4=0.0564782948
+FV16 t=2: deterministic exponential P4=0.1457660178
+Maximum paired P4 contrast drift: 0.0010036 percentage points
+PASS

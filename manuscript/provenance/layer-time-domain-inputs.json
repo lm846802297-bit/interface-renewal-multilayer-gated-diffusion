@@ -2,56 +2,143 @@
   "geometry": "unit interval, equal-width layers, reflecting outer boundaries",
   "initial_particle_position": "0.31 of first-layer width",
   "N2": {
-    "D": [0.7, 1.2, 0.5],
+    "D": [
+      0.7,
+      1.2,
+      0.5
+    ],
     "kC": 1.5,
     "tauC": 0.8,
     "kO": 1.8,
     "tauO": 1.1,
     "s_anchor": 0.7,
-    "age_bins_per_state": [4, 6]
+    "age_bins_per_state": [
+      4,
+      6
+    ]
   },
   "N3": {
-    "D": [0.7, 1.2, 0.5, 1.0],
+    "D": [
+      0.7,
+      1.2,
+      0.5,
+      1
+    ],
     "kC": 1.4,
     "tauC": 0.8,
     "kO": 1.8,
     "tauO": 1.05,
     "s_anchor": 0.8,
-    "age_bins_per_state": [2, 3]
+    "age_bins_per_state": [
+      2,
+      3
+    ]
   },
   "Talbot_degrees": {
     "primary": 16,
     "comparison": 12
   },
-  "times": [0.1, 0.25, 0.5, 1.0, 2.0, 4.0, 8.0, 12.0],
-  "offsets_over_layer_width": [0.01, 0.005],
-  "direct_FV_cells_per_layer": [4, 8],
+  "times": [
+    0.1,
+    0.25,
+    0.5,
+    1,
+    2,
+    4,
+    8,
+    12
+  ],
+  "offsets_over_layer_width": [
+    0.01,
+    0.005
+  ],
+  "direct_FV_cells_per_layer": [
+    4,
+    8
+  ],
   "initial_gate_laws": "stationary product age law and all deterministic gate configurations with each gate age in its first age bin",
   "offset_schedule": {
     "full_time_series": {
-      "epsilon_over_layer_width": [0.01, 0.005],
+      "epsilon_over_layer_width": [
+        0.01,
+        0.005
+      ],
       "talbot_degree": 16
     },
     "contour_order_check": {
       "epsilon_over_layer_width": 0.01,
-      "talbot_degrees": [12, 16],
-      "times": [0.25, 1.0, 4.0, 12.0]
+      "talbot_degrees": [
+        12,
+        16
+      ],
+      "times": [
+        0.25,
+        1,
+        4,
+        12
+      ]
     },
     "equilibrium_extrapolation_at_t12": {
-      "epsilon_over_layer_width": [0.01, 0.005, 0.0025],
+      "epsilon_over_layer_width": [
+        0.01,
+        0.005,
+        0.0025
+      ],
       "talbot_degree": 16
     }
   },
   "additional_age_grid_screening": {
     "N2": {
-      "time": 1.0,
+      "time": 1,
       "epsilon_over_layer_width": 0.01,
       "talbot_degree": 16,
-      "age_bins_per_state": [6, 8]
+      "age_bins_per_state": [
+        6,
+        8
+      ]
     },
     "N3": {
       "age_bins_per_state_beyond_primary": null,
       "status": "not run in this calculation set"
     }
+  },
+  "third_offset_first_order_check": {
+    "time": 1,
+    "talbot_degree": 16,
+    "epsilon_over_layer_width": [
+      0.01,
+      0.005,
+      0.0025
+    ],
+    "initial_gate_law": "stationary product age law",
+    "initial_particle_position": "0.31 of first-layer width",
+    "cases": [
+      {
+        "N": 2,
+        "age_bins_per_state": 6
+      },
+      {
+        "N": 3,
+        "age_bins_per_state": 3
+      }
+    ],
+    "observables": [
+      "full layer-occupation vector",
+      "deepest-layer component"
+    ],
+    "acceptance": {
+      "full_vector_successive_difference_ratio": [
+        1.8,
+        2.2
+      ],
+      "deepest_layer_successive_difference_ratio": [
+        1.8,
+        2.2
+      ],
+      "maximum_probability_mass_error": 1e-9,
+      "successive_richardson_estimate_relative_difference": 0.00001
+    },
+    "results_path": "manuscript/provenance/offset-convergence-results.json",
+    "native_arrays_path": "manuscript/reproducibility_minimal/results/offset_convergence_native.npz"
   }
 }

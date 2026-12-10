@@ -1,0 +1,114 @@
+{
+  "task": "Third-offset first-order convergence check for the time-domain Renewal layer-occupation observable",
+  "input_manifest_sha256": "3ef34b95f53136126bc4b614faaacaa25345da89c8feb9e3323f3c2eb21bb91b",
+  "input_manifest_path": "manuscript/provenance/offset-convergence-inputs.json",
+  "solver_path": "manuscript/code/layer_time_domain.py",
+  "solver_git_blob_sha1": "402088b60da07f31e37e433e4080872aa05e60e9",
+  "solver_sha256": "8c29397ae49bb994d6e1f6b94ee36ef706de0ba6caedea49c9a12579f3f33655",
+  "solver_computed_git_blob_sha1": "402088b60da07f31e37e433e4080872aa05e60e9",
+  "runner_sha256": "966c5975e8b83719be00e48c8ecce50e165c05dbe12073aeb64f80a7e98fe83f",
+  "native_npz_path": "manuscript/reproducibility_minimal/results/offset_convergence_native.npz",
+  "native_npz_sha256": "270db3af89b82ae536377af4636b2916033f3836394400ba121f414f2660d9e6",
+  "parameters": {
+    "time": 1.0,
+    "talbot_degree": 16,
+    "epsilon_over_layer_width": [0.01, 0.005, 0.0025],
+    "same_initial_gate_age_law_across_offsets": true,
+    "same_initial_particle_position_across_offsets": true
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "cpu_count": 5,
+    "openblas_threads": "1",
+    "omp_num_threads": "1"
+  },
+  "results": [
+    {
+      "N": 2,
+      "age_bins_per_gate_state": 6,
+      "time": 1.0,
+      "talbot_degree": 16,
+      "initial_particle_position_fraction_of_first_layer": 0.31,
+      "initial_gate_age_law": "Stationary product distribution of the discretized Weibull gate-age generators.",
+      "primary_observable": "full layer-occupation vector",
+      "secondary_observable": "deepest-layer occupation P_3(t)",
+      "offset_runs": [
+        {
+          "epsilon_over_layer_width": 0.01,
+          "stationary_initial_layer_occupation": [0.4178142358576846, 0.3263657029492617, 0.25582006118783995],
+          "mass_error_all_initial_conditions": 5.323519403077626e-12,
+          "minimum_occupation_all_initial_conditions": 0.2038045735052108,
+          "runtime_seconds": 1.0031000760001188
+        },
+        {
+          "epsilon_over_layer_width": 0.005,
+          "stationary_initial_layer_occupation": [0.41748145080316257, 0.32690076794042805, 0.25561778125203094],
+          "mass_error_all_initial_conditions": 5.3868021154812595e-12,
+          "minimum_occupation_all_initial_conditions": 0.20366344542472692,
+          "runtime_seconds": 1.1202880549999463
+        },
+        {
+          "epsilon_over_layer_width": 0.0025,
+          "stationary_initial_layer_occupation": [0.4173158281817728, 0.32716693687068055, 0.2555172349402821],
+          "mass_error_all_initial_conditions": 8.339329227169401e-12,
+          "minimum_occupation_all_initial_conditions": 0.20359339921399836,
+          "runtime_seconds": 0.8948297180004374
+        }
+      ],
+      "full_vector_successive_difference_norms": [0.0006617836577885458, 0.000329220766286186],
+      "full_vector_first_order_ratio": 2.0101516233434333,
+      "deepest_layer_successive_absolute_differences": [0.00020227993580901327, 0.00010054631174882811],
+      "deepest_layer_first_order_ratio": 2.0118086112827593,
+      "richardson_estimate_from_0.01_0.005": [0.4171486657486405, 0.3274358329315944, 0.2554155013162219],
+      "richardson_estimate_from_0.005_0.0025": [0.41715020556038307, 0.32743310580093304, 0.2554166886285333],
+      "richardson_estimate_pair_difference_norm": 3.3493241663499314e-06,
+      "richardson_estimate_pair_relative_difference": 5.690205220019601e-06,
+      "acceptance": "PASS"
+    },
+    {
+      "N": 3,
+      "age_bins_per_gate_state": 3,
+      "time": 1.0,
+      "talbot_degree": 16,
+      "initial_particle_position_fraction_of_first_layer": 0.31,
+      "initial_gate_age_law": "Stationary product distribution of the discretized Weibull gate-age generators.",
+      "primary_observable": "full layer-occupation vector",
+      "secondary_observable": "deepest-layer occupation P_4(t)",
+      "offset_runs": [
+        {
+          "epsilon_over_layer_width": 0.01,
+          "stationary_initial_layer_occupation": [0.38556964166450236, 0.28549625046662, 0.19452194498473283, 0.1344121628787583],
+          "mass_error_all_initial_conditions": 7.0562444776101074e-12,
+          "minimum_occupation_all_initial_conditions": 0.09692901128721837,
+          "runtime_seconds": 4.088238190000084
+        },
+        {
+          "epsilon_over_layer_width": 0.005,
+          "stationary_initial_layer_occupation": [0.38519557516322533, 0.2858877689823568, 0.19473092061818587, 0.13418573523080765],
+          "mass_error_all_initial_conditions": 8.407496920881385e-12,
+          "minimum_occupation_all_initial_conditions": 0.09675985510553178,
+          "runtime_seconds": 3.897531147999871
+        },
+        {
+          "epsilon_over_layer_width": 0.0025,
+          "stationary_initial_layer_occupation": [0.3850096203145087, 0.2860825687357312, 0.19483473376121185, 0.13407307717255446],
+          "mass_error_all_initial_conditions": 2.168409896086132e-11,
+          "minimum_occupation_all_initial_conditions": 0.0966757109949209,
+          "runtime_seconds": 3.368470176000301
+        }
+      ],
+      "full_vector_successive_difference_norms": [0.0006230190933477992, 0.00030983085132095067],
+      "full_vector_first_order_ratio": 2.0108362052764717,
+      "deepest_layer_successive_absolute_differences": [0.00022642764795063886, 0.00011265805825319553],
+      "deepest_layer_first_order_ratio": 2.009866417560204,
+      "richardson_estimate_from_0.01_0.005": [0.3848215086619483, 0.28627928749809356, 0.1949398962516389, 0.133959307582857],
+      "richardson_estimate_from_0.005_0.0025": [0.38482366546579205, 0.28627736848910557, 0.19493854690423784, 0.13396041911430126],
+      "richardson_estimate_pair_difference_norm": 3.3750020558072413e-06,
+      "richardson_estimate_pair_relative_difference": 6.311005441747613e-06,
+      "acceptance": "PASS"
+    }
+  ]
+}
