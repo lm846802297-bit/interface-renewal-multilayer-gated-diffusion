@@ -131,6 +131,17 @@ def build_markdown(source_text: str, build_dir: Path) -> tuple[str, list[dict]]:
         )
     body = body.replace(malformed_square, corrected_square)
 
+    # Keep the explanatory sentence after the edgewise-domain display in a
+    # separate paragraph; this avoids a 130-pt overfull line in the PDF.
+    domain_display_end = r"\]" + "\nwhere the first subscript"
+    domain_display_end_fixed = r"\]" + "\n\nwhere the first subscript"
+    domain_break_count = body.count(domain_display_end)
+    if domain_break_count != 1:
+        raise RuntimeError(
+            f"Expected one edgewise-domain paragraph boundary; found {domain_break_count}."
+        )
+    body = body.replace(domain_display_end, domain_display_end_fixed)
+
     # Render the prose question as a framed text box; the source's minipage
     # inside math delimiters is not a valid LaTeX construction.
     question_pattern = re.compile(
@@ -569,6 +580,7 @@ frozen commit. No physical transport simulations were rerun.
                 "Used the first Markdown H1 as document metadata.",
                 "Shifted remaining Markdown heading levels by one to retain section hierarchy.",
                 "Rendered the prose question box as a framed parbox instead of a minipage inside math mode.",
+                "Inserted a paragraph break after the edgewise-domain display to prevent an overfull text line.",
                 "Converted the manuscript's eleven Figure 1-11 descriptions into formal vector-figure floats.",
             ],
             "physical_transport_simulations_rerun": False,
