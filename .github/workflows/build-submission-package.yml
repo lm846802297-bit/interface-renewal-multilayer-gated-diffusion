@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build-submission:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Check out revised manuscript and frozen build source
         uses: actions/checkout@v4
