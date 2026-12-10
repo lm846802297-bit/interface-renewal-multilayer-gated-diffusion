@@ -119,6 +119,18 @@ def build_markdown(source_text: str, build_dir: Path) -> tuple[str, list[dict]]:
     title = lines[0][2:].strip()
     body = "\n".join(lines[1:]) + "\n"
 
+    # Repair three malformed inline-math closing delimiters in the frozen source.
+    # This is a typesetting-only transformation; the authoritative Markdown is
+    # copied byte-for-byte into the package and remains unchanged.
+    malformed_square = r"\(\square" + chr(96)
+    corrected_square = r"\(\square\)"
+    malformed_count = body.count(malformed_square)
+    if malformed_count != 3:
+        raise RuntimeError(
+            f"Expected exactly three known malformed square delimiters; found {malformed_count}."
+        )
+    body = body.replace(malformed_square, corrected_square)
+
     # Render the prose question as a framed text box; the source's minipage
     # inside math delimiters is not a valid LaTeX construction.
     question_pattern = re.compile(
