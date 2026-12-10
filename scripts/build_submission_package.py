@@ -60,6 +60,7 @@ HEADER_TEX = r"""
 \usepackage{float}
 \usepackage{caption}
 \usepackage{placeins}
+\usepackage{needspace}
 \captionsetup{font=small,labelfont=bf}
 \setlength{\emergencystretch}{3em}
 \setlength{\parskip}{0.22em}
@@ -192,6 +193,17 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
             f"Expected one edgewise-domain paragraph boundary; found {domain_break_count}."
         )
     body = body.replace(domain_display_end, domain_display_end_fixed)
+
+    # Keep major end-matter headings with the material that follows them.
+    for heading, command in (
+        ("## 8. Conclusion", r"\Needspace{6\baselineskip}"),
+        ("## Reproducibility record", r"\Needspace{6\baselineskip}"),
+        ("## References", r"\clearpage"),
+    ):
+        token = "\n" + heading + "\n"
+        if body.count(token) != 1:
+            raise RuntimeError(f"Expected exactly one heading boundary for {heading}.")
+        body = body.replace(token, "\n" + command + "\n\n" + heading + "\n", 1)
 
     # Render the prose question as a framed text box; the source's minipage
     # inside math delimiters is not a valid LaTeX construction.
@@ -661,6 +673,7 @@ frozen commit. No physical transport simulations were rerun.
                 "Rendered the prose question box as a framed parbox instead of a minipage inside math mode.",
                 "Reflowed the zero-offset domain boundary conditions into aligned rows within the text width.",
                 "Inserted a paragraph break after the edgewise-domain display to separate its explanatory prose.",
+                "Added needspace guards before the Conclusion and Reproducibility headings and started References on a fresh page.",
                 "Converted the manuscript's eleven Figure 1-11 descriptions into formal vector-figure floats.",
             ],
             "physical_transport_simulations_rerun": False,
