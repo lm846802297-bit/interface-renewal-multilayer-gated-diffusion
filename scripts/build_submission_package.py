@@ -170,7 +170,7 @@ def build_markdown(source_text: str, build_dir: Path) -> tuple[str, list[dict]]:
         n = int(number)
         caption = f"{title_text.strip()} {description.strip()}"
         caption = caption.replace("%", r"\%")
-        image_rel = f"figures/{filename}.pdf"
+        image_rel = f"manuscript/figures/{filename}.pdf"
         figure_blocks.append(
             "\\clearpage\n"
             "\\begin{figure}[p]\n"
@@ -287,11 +287,11 @@ def main() -> None:
     figure_hashes = verify_figure_hashes(package_dir)
 
     # The TeX source uses vector PDF figures; keep the PNG previews in the package.
-    (work_dir / "figures").mkdir(parents=True, exist_ok=True)
+    (work_dir / "manuscript/figures").mkdir(parents=True, exist_ok=True)
     for filename, _label in FIGURES:
         shutil.copy2(
             ROOT / "manuscript/figures" / f"{filename}.pdf",
-            work_dir / "figures" / f"{filename}.pdf",
+            work_dir / "manuscript/figures" / f"{filename}.pdf",
         )
 
     pandoc_cmd = [
