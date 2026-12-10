@@ -181,7 +181,7 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
 \quad \gamma_r(\sigma)=O
 \end{aligned}\right\},
 \]"""
-    body, domain_count = domain_pattern.subn(domain_replacement, body)
+    body, domain_count = domain_pattern.subn(lambda _match: domain_replacement, body)
     if domain_count != 1:
         raise RuntimeError(
             f"Expected exactly one zero-offset domain display to reflow; found {domain_count}."
