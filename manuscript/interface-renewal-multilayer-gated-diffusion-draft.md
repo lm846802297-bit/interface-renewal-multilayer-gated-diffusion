@@ -2749,7 +2749,7 @@ The source code, fixed numerical inputs, native computational outputs, plotting 
 
 ## References
 
-[1] P. C. Bressloff, “Renewal Equations for Single-Particle Diffusion through a Semipermeable Interface,” *Physical Review E* **107**(1), 014110 (2023). \\url{https://doi.org/10.1103/PhysRevE.107.014110}.
+[1] P. C. Bressloff, “Renewal Equations for Single-Particle Diffusion through a Semipermeable Interface,” *Physical Review E* **107**(1), 014110 (2023). \url{https://doi.org/10.1103/PhysRevE.107.014110}.
 
 [2] P. C. Bressloff, “Renewal Equations for Single-Particle Diffusion in Multilayered Media,” *SIAM Journal on Applied Mathematics* **83**(4), 1518–1545 (2023). https://doi.org/10.1137/23M1545835.
 
