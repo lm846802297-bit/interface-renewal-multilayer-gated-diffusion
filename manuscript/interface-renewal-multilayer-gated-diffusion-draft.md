@@ -2093,7 +2093,7 @@ p_{1,-}\eta_1+p_{1,+}d_2&-p_{1,+}q_2\\
 -p_{2,-}q_2&p_{2,-}d_2+p_{2,+}\eta_3
 \end{pmatrix},
 \quad (v_1,v_2).
-\tag{5.72e}
+\tag{5.72b}
 \]
 These are the complete boundary matrices for \(N=2\), including both the side-specific closed-state rows and the diffusion-weighted open-state rows. The diagonal symmetrizers for the four configurations, in the same vertex orders, are
 \[
@@ -2104,7 +2104,7 @@ CO&(1,p_{2,-},1)&2\\
 OC&(1,p_{1,+},1)&2\\
 OO&(p_{2,-},p_{1,+})&1
 \end{array}
-\tag{5.72f}
+\tag{5.72c}
 \]
 The kernel dimensions equal the number of connected components of the corresponding boundary-vertex forest. For the full configuration, define the boundary-vertex set
 \[
@@ -2128,14 +2128,14 @@ where
 d_e=1-\frac{\sinh(k_e(\ell_e-\epsilon))}{\sinh(k_e\ell_e)},
 \qquad
 q_e=\frac{\sinh(k_e\epsilon)}{\sinh(k_e\ell_e)}.
-\tag{5.72b}
+\tag{5.72d}
 \]
 If the other endpoint is reflecting, the edge solution is
 \(u_e(x)=c_v\cosh(k_e(\ell_e-x))/\cosh(k_e\ell_e)\), and its contribution is
 \[
 \omega_{v,e}d_e^{N}c_v,\qquad
 d_e^{N}=1-\frac{\cosh(k_e(\ell_e-\epsilon))}{\cosh(k_e\ell_e)}.
-\tag{5.72c}
+\tag{5.72e}
 \]
 These formulas give every entry of the boundary matrix. In particular,
 \[
@@ -2144,7 +2144,7 @@ M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g},
 (L_{\mathbf g}c)_v
 =\sum_{\substack{e=(v,w)\\w\in\mathcal V_{\mathbf g}}}
 \frac{\omega_{v,e}}{\ell_e}(c_v-c_w).
-\tag{5.72d}
+\tag{5.72f}
 \]
 The graph of boundary vertices is a forest because the physical medium is one-dimensional. Hence there are positive weights \(\mu_v\), unique up to one factor on each connected component, such that
 \(\mu_v\omega_{v,e}=\mu_w\omega_{w,e}\) on every internal edge. In the weighted inner product with weights \(\mu_v\), \(L_{\mathbf g}\) is self-adjoint and nonnegative, with kernel consisting of vectors constant on each connected component.
@@ -2254,7 +2254,7 @@ where \(D_{\max}=\max_jD_j\), and \(s_*\) is chosen large enough for the high-fr
 **Proof.**
 The principal roots satisfy \(\operatorname{Re}k_e\ge c_\theta|k_e|\) throughout \(\Sigma_{\pi-\theta}\). We divide the proof into low, compact, and high frequencies.
 
-At \(s=0\), (5.72d) gives \(M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g}\). The diagonal symmetrizer \(\mu\) constructed above makes \(L_{\mathbf g}\) self-adjoint and nonnegative. Its kernel consists of constants on the connected components of the boundary-vertex forest.
+At \(s=0\), (5.72f) gives \(M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g}\). The diagonal symmetrizer \(\mu\) constructed above makes \(L_{\mathbf g}\) self-adjoint and nonnegative. Its kernel consists of constants on the connected components of the boundary-vertex forest.
 
 The low-frequency expansions of the exact edge factors are
 \[
@@ -2288,7 +2288,7 @@ An edge ending at a reflecting outer endpoint contributes the positive diagonal 
 C_{e,\epsilon}^{N}
 =\omega_{v,e}\frac{\ell_e-\epsilon/2}{D_e}.
 \]
-The exact Taylor expansions of (5.72b)--(5.72c) therefore give
+The exact Taylor expansions of (5.72d)--(5.72e) therefore give
 \[
 \boxed{
 \frac1\epsilon M_{\mathbf g,\epsilon}(s)
@@ -2527,7 +2527,7 @@ An independent implementation assembles the matrices edge by edge and compares t
 \]
 the two assemblies agree exactly at all seven sampled complex frequencies. The weighted symmetry errors are below \(2.3\times10^{-16}\), and the smallest limiting capacity eigenvalue is \(0.1123456790\). The independent script also checks 700 sector-frequency matrices and 1680 high-frequency row tests; all sampled tests pass. These finite-dimensional checks validate the explicit assembly and its numerical conditioning for the declared test set. The general sectorial theorem continues to rest on the analytic estimates of Section 5.8.
 
-The source, fixed inputs, native results, SHA-256 fingerprints, and execution environment are archived in the repository under manuscript/verification/n2_boundary_matrix/. The test is an operator-matrix verification and is separate from the N=2 Weibull transport benchmark in Section 6.2.
+The source, fixed inputs, native results, and execution environment for this independent matrix check are included in the versioned reproducibility materials. This operator-matrix verification is separate from the N=2 Weibull transport benchmark in Section 6.2.
 
 ## 6. Numerical implementation and Weibull applications
 
@@ -2630,7 +2630,7 @@ E_{\rm rel}(\epsilon)
 \]
 The Frobenius norm includes all four observation probes and every joint gate-age matrix entry. The probe locations are \(x_j=(j+0.69)\ell\), \(j=0,1,2,3\), with \(\ell=1/4\); the initial particle position is \(x_{\rm init}=0.31\ell\). Thus this is a stacked full-resolvent relative error, not an age-marginal error or an operator-norm estimate. The N=3 source uses the probe-dependent right-hand side \(B_i(x)=G_j(x,y_i)\), one common source-matrix factorization, and a separate reconstruction at each probe.
 
-At \(\epsilon/\ell=0.01\), this metric is \(0.6708945\%\) and \(0.6699350\%\) for two and three age bins per physical gate state. The maximum source-system residual is \(1.87\times10^{-13}\), and all sampled Renewal entries are positive. The exact executed source is retained in the corrected N=3 Weibull archive with SHA-256 \`c18f8c7a698177272c755b57d368fe66f03f0b2449b468abeed2648e4008ed80\`; the input SHA-256 is \`a6e8c279a1a08477d26e9db2f21849e0398bcec7fee63c3c6f54e3d9bfed6212\`.
+At \(\epsilon/\ell=0.01\), this metric is \(0.6708945\%\) and \(0.6699350\%\) for two and three age bins per physical gate state. The maximum source-system residual is \(1.87\times10^{-13}\), and all sampled Renewal entries are positive. The numerical inputs and executed source are included in the versioned reproducibility materials.
 
 The offset-dependent Renewal--FV probe discrepancy is:
 
@@ -2947,13 +2947,13 @@ The observable is the probability \(P_4(t)\) of occupying the deepest layer **at
 | 1 | 0.060319 | 0.056176 | +0.414 ± 0.082 |
 | 2 | 0.175000 | 0.144815 | +3.019 ± 0.146 |
 
-The Weibull occupation is lower at the two early sampled times and higher at the two later ones, despite identical mean open and closed dwell times. The difference at \(t=2\) is about 3.02 percentage points. Doubling the spatial resolution from 8 to 16 cells per layer changes the differences by at most 0.0011 percentage points at these times. This checks spatial sensitivity on two meshes; it is not a continuum error bound or a claim about other initial gate preparations. [Figure 11 (PDF)](figures/figure11_matched_mean_continuous_clocks.pdf) plots the sampled occupations and their contrast.
+The Weibull occupation is lower at the two early sampled times and higher at the two later ones, despite identical mean open and closed dwell times. The difference at \(t=2\) is about 3.02 percentage points. Doubling the spatial resolution from 8 to 16 cells per layer changes the differences by at most 0.0011 percentage points at these times. This checks spatial sensitivity on two meshes. Figure 11 plots the sampled occupations and their contrast.
 
-The earlier age-bin comparison is retained as a historical record, not as evidence for a matched-mean effect: its discretized Weibull dwell means were about 0.475 and 0.507, rather than the continuous means used for the exponential control. See the [reproduction and audit notes](verification/figure11_matched_mean/README.md).
+The comparison uses continuous residence-time sampling and matched continuous mean dwell times.
 
 ### 6.6 Figure plan and plotting data
 
-The numerical figures are generated from the archived machine-readable records in \`manuscript/figure-data/\`.
+The figures and their underlying numerical data are supplied with the article's reproducibility materials.
 
 - **Figure 1 — Interface Renewal architecture.** Schematic of the \(N+1\) diffusion layers, \(N\) stochastic interfaces, two restart points per interface, and the block-tridiagonal source coupling.
 - **Figure 2 — Spatial-age unknown counts.** Direct FV versus Renewal source-point counts for N=2 and N=3 at both age resolutions. The plotted ratio is the structural count in (6.3).
@@ -2968,7 +2968,7 @@ The numerical figures are generated from the archived machine-readable records i
 - **Figure 11 — Non-exponential gate-memory control.** Paired continuous-clock estimates of deepest-layer occupation for N=3 Weibull gates and a mean-matched exponential control under identical all-closed, age-zero initialization.
 
 
-The plotting data files are:
+The plotting data are supplied as machine-readable supplementary files.
 \`figure-data/finite-offset-discrepancy.json\`,
 \`figure-data/spatial-age-unknown-counts.json\`,
 \`figure-data/runtime-benchmarks.json\`, and
@@ -2999,11 +2999,9 @@ The Talbot time-domain reconstruction makes the gate-history dependence explicit
 
 The results provide a probabilistic and operator-theoretic framework for analysing transport through serial collections of dynamic barriers. They make it possible to relate the diffusion time scales of the layers to the residence-time statistics of the gates and to calculate the resulting single-particle propagator through a finite system of interface sources.
 
-## Reproducibility record
+## Code and data availability
 
-The N=2 and N=3 layer-integrated and time-domain calculations are reproducible from the source, fixed inputs, native numerical arrays, machine-readable results, and provenance records in \`manuscript/code/\`, \`manuscript/figure-data/\`, and \`manuscript/provenance/\`. The time-domain reconstruction uses the fixed Talbot contour at degree 16 for the primary curves and degree 12 at selected times for the contour-order check. The primary time curves use first-order Richardson numerical estimates from epsilon/ell=0.01 and 0.005. The targeted t=1 offset-order check uses epsilon/ell=0.01, 0.005, and 0.0025 at degree 16; the t=12 equilibrium check additionally uses epsilon/ell=0.0025. Direct-FV semigroup evolution uses four and eight spatial cells per layer. Timing values for N=2 and N=3 are separate model-specific benchmarks rather than a controlled scaling curve in \(N\).
-
-The corrected matched-mean control is reproducible from the continuous-clock runner, native paired results and plotting code in `manuscript/verification/figure11_matched_mean/`. The old age-bin arrays remain available as a historical benchmark, not as a matched-mean control. The Talbot contour-node audit is stored alongside the minimal reproduction materials. The independent \(N=2\) finite-dimensional boundary-matrix check is archived in \`manuscript/verification/n2_boundary_matrix/\`, including its exact source, fixed input, native result, and SHA-256 provenance. It verifies the four gate configurations \(CC,CO,OC,OO\), the low-frequency transfer expansions, weighted symmetry, positive capacity matrices, sampled sector invertibility, and high-frequency row diagonal dominance.
+The source code, fixed numerical inputs, native computational outputs, plotting scripts, and provenance records supporting this work are available in the version-controlled repository at [github.com/lm846802297-bit/interface-renewal-multilayer-gated-diffusion](https://github.com/lm846802297-bit/interface-renewal-multilayer-gated-diffusion). The repository includes scripts and machine-readable data for reproducing the numerical comparisons and formal figures. The supplementary materials provide the numerical datasets and build information.
 
 ## References
 
