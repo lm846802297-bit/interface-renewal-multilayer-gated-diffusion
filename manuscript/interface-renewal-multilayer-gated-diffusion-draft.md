@@ -479,7 +479,7 @@ This is the spatial transfer-matrix representation of the finite-state zero-offs
 
 For positive restart offset, the interface rule couples traces at \(a_r^\pm\) to values at \(a_r\pm\epsilon\) inside adjacent layers. A spatial transfer implementation must therefore split the layer propagation at these interior restart points and impose the nonlocal restart relations there; it is not the same local interface transfer matrix as in the zero-offset problem. The first-exit Renewal system handles these interior restart relations directly through its source equations.
 
-For continuous-age semi-Markov gates, \(Q_N\) is replaced by an unbounded generator on the joint gate-state/age space. The formal spatial transfer object is then operator-valued and requires a separate domain, functional-calculus, and trace analysis. The finite-source Renewal kernel remains defined directly from the joint age transition kernels under the bounded-kernel assumptions of Section 3.1. The present paper establishes the finite-phase strong-resolvent limit and the continuous-age renewal representation; it does not claim an operator-valued transfer-matrix equivalence theorem for arbitrary continuous-age gates.
+For continuous-age semi-Markov gates, \(Q_N\) is replaced by an unbounded generator on the joint gate-state/age space. The formal spatial transfer object is then operator-valued and requires a separate domain, functional-calculus, and trace analysis. The finite-source Renewal kernel remains defined directly from the joint age transition kernels under the bounded-kernel assumptions of Section 3.1. The present analysis establishes the finite-phase strong-resolvent limit and the continuous-age Renewal representation within the bounded-kernel setting of Section 3.1.
 
 ## 5. Hilbert-space framework and resolvent convergence
 
@@ -2674,7 +2674,7 @@ compared with direct FV values
 \]
 This provides a separate check of the dependence of transient layer occupation on the initial gate configuration.
 
-The derived gate statistics and interface restart baselines are archived in \`figure-data/stationary-gate-physics.json\`.
+The derived gate statistics and interface restart baselines are included in the supplementary numerical data.
 
 ### 6.5.2 Time-domain layer occupation
 
@@ -2732,11 +2732,6 @@ The figures and their underlying numerical data are supplied with the article's 
 
 
 The plotting data are supplied as machine-readable supplementary files.
-\`figure-data/finite-offset-discrepancy.json\`,
-\`figure-data/spatial-age-unknown-counts.json\`,
-\`figure-data/runtime-benchmarks.json\`, and
-\`figure-data/stationary-gate-physics.json\`,
-\`figure-data/layer-time-domain-curve-data.json\`.
 
 ## 7. Discussion and conclusion
 

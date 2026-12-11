@@ -70,8 +70,8 @@ Using the explicit matrices and symmetrizers in Supplementary Note S1.1, we reco
 
 At zero frequency,
 \[
-d_2(0)=q_2(0)=\frac{\epsilon}{L_2},
-\qquad n_1(0)=n_3(0)=0.
+d_2(0)=q_2(0)=\frac{\epsilon}{\ell_2},
+\qquad \eta_1(0)=\eta_3(0)=0.
 \]
 Thus the four matrices reduce to the corresponding weighted graph Laplacians multiplied by \(\epsilon\). The kernel dimensions are \(3,2,2,1\), respectively: each connected component contributes one constant mode.
 
@@ -80,25 +80,25 @@ For completeness, the compression of the first frequency coefficient to the comp
 \begin{array}{c|c}
 \text{configuration}&\text{capacity row sums}\\ \hline
 CC&
-\left(\dfrac{L_1}{D_1},
-\dfrac{L_2}{2D_2},
-\dfrac{L_2}{2D_2},
-\dfrac{L_3}{D_3}\right)\\[2mm]
+\left(\dfrac{\ell_1}{D_1},
+\dfrac{\ell_2}{2D_2},
+\dfrac{\ell_2}{2D_2},
+\dfrac{\ell_3}{D_3}\right)\\[2mm]
 CO&
-\left(\dfrac{L_1}{D_1},
-\dfrac{L_2}{2D_2},
-p_{2,-}\dfrac{L_2}{2D_2}
-+p_{2,+}\dfrac{L_3}{D_3}\right)\\[2mm]
+\left(\dfrac{\ell_1}{D_1},
+\dfrac{\ell_2}{2D_2},
+p_{2,-}\dfrac{\ell_2}{2D_2}
++p_{2,+}\dfrac{\ell_3}{D_3}\right)\\[2mm]
 OC&
-\left(p_{1,-}\dfrac{L_1}{D_1}
-+p_{1,+}\dfrac{L_2}{2D_2},
-\dfrac{L_2}{2D_2},
-\dfrac{L_3}{D_3}\right)\\[2mm]
+\left(p_{1,-}\dfrac{\ell_1}{D_1}
++p_{1,+}\dfrac{\ell_2}{2D_2},
+\dfrac{\ell_2}{2D_2},
+\dfrac{\ell_3}{D_3}\right)\\[2mm]
 OO&
-\left(p_{1,-}\dfrac{L_1}{D_1}
-+p_{1,+}\dfrac{L_2}{2D_2},
-p_{2,-}\dfrac{L_2}{2D_2}
-+p_{2,+}\dfrac{L_3}{D_3}\right).
+\left(p_{1,-}\dfrac{\ell_1}{D_1}
++p_{1,+}\dfrac{\ell_2}{2D_2},
+p_{2,-}\dfrac{\ell_2}{2D_2}
++p_{2,+}\dfrac{\ell_3}{D_3}\right).
 \end{array}
 \tag{S1.3}
 \]
@@ -106,7 +106,7 @@ Every entry is strictly positive. Since the capacity coefficient is symmetric in
 
 An independent implementation assembles the matrices edge by edge and compares them with the four configuration formulas in Section 5.8. For the fixed test input
 \[
-(L_1,L_2,L_3)=(0.73,0.91,0.68),\quad
+(\ell_1,\ell_2,\ell_3)=(0.73,0.91,0.68),\quad
 (D_1,D_2,D_3)=(0.42,1.35,2.10),\quad
 \epsilon=0.013,
 \]
