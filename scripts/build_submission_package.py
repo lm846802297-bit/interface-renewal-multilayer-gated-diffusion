@@ -20,12 +20,12 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_COMMIT = "ed07e7e077093a0ece63c8d9db417b571da47278"
-SOURCE_BRANCH = "revision/theorem-5-proof-completions-20261211"
+SOURCE_COMMIT = "684f457669d2d959c4fcee0a6bbff239f5545f72"
+SOURCE_BRANCH = "revision/jpa-editorial-cleanup-20261211"
 SOURCE_PATH = "manuscript/interface-renewal-multilayer-gated-diffusion-draft.md"
-SOURCE_BLOB_SHA1 = "e483b83ea37a3585653e83b8c640902c0080b566"
+SOURCE_BLOB_SHA1 = "a14e1669c391181c88128de652cf906a9c72c43f"
 PREVIOUS_R2_SHA256 = "ceca1438da3654c0ea9613dec1a4c1f41d81aff9bccc80900bdd6d45ad8fbddf"
-PACKAGE_NAME = "interface-renewal-submission-package-20261211-r7.zip"
+PACKAGE_NAME = "interface-renewal-submission-package-20261211-r9.zip"
 
 MANUSCRIPT_METADATA = {
     "authors": [
@@ -61,6 +61,7 @@ HEADER_TEX = r"""
 \usepackage{caption}
 \usepackage{placeins}
 \usepackage{needspace}
+\usepackage{xurl}
 \captionsetup{font=small,labelfont=bf}
 \setlength{\emergencystretch}{3em}
 \setlength{\parskip}{0.22em}
@@ -203,8 +204,8 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
 
     # Keep major end-matter headings with the material that follows them.
     for heading, command in (
-        ("## 8. Conclusion", r"\Needspace{6\baselineskip}"),
-        ("## Reproducibility record", r"\Needspace{6\baselineskip}"),
+        ("## 7. Discussion and conclusion", r"\Needspace{6\baselineskip}"),
+        ("## Code and data availability", r"\Needspace{6\baselineskip}"),
         ("## References", r"\clearpage"),
     ):
         token = "\n" + heading + "\n"
@@ -253,15 +254,13 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
         caption = caption.replace("%", r"\%")
         image_rel = f"manuscript/figures/{filename}.pdf"
         figure_blocks.append(
-            "\\clearpage\n"
-            "\\begin{figure}[p]\n"
+            "\\begin{figure}[htbp]\n"
             "\\centering\n"
-            f"\\includegraphics[width=0.97\\textwidth,height=0.74\\textheight,"
+            f"\\includegraphics[width=0.92\\textwidth,height=0.38\\textheight,"
             f"keepaspectratio]{{{image_rel}}}\n"
             f"\\caption{{{caption}}}\n"
             f"\\label{{{label}}}\n"
-            "\\end{figure}\n"
-            "\\clearpage"
+            "\\end{figure}"
         )
         figure_records.append({
             "number": n,
@@ -275,11 +274,14 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
         "",
         body,
     )
-    marker = "The plotting data files are:"
+    marker = "The plotting data are supplied as machine-readable supplementary files."
     if body.count(marker) != 1:
         raise RuntimeError("Could not locate the unique plotting-data paragraph.")
     body = body.replace(
-        marker, "\n\n" + "\n\n".join(figure_blocks) + "\n\n" + marker, 1
+        marker,
+        "\n\n" + "\n\n".join(figure_blocks)
+        + "\n\n\\FloatBarrier\n\n" + marker,
+        1,
     )
 
     build_markdown = build_dir / "paper_build.md"
@@ -384,11 +386,11 @@ def main() -> None:
         f"--metadata=title={title}",
         "--variable=documentclass:article",
         "--variable=papersize:a4",
-        "--variable=fontsize:10pt",
-        "--variable=geometry:margin=0.88in",
+        "--variable=fontsize:12pt",
+        "--variable=geometry:margin=1in",
         "--variable=mainfont:Latin Modern Roman",
         "--variable=monofont:Latin Modern Mono",
-        "--variable=linestretch:1.08",
+        "--variable=linestretch:1.15",
         "--variable=colorlinks:true",
         "--variable=linkcolor:blue",
         "--variable=urlcolor:blue",
@@ -446,6 +448,7 @@ def main() -> None:
     # Supporting materials: audit, archived data, plotting sources, provenance,
     # independent checks, and a complete source snapshot at the frozen commit.
     copy_file("manuscript/REPRODUCE.md", package_dir / "supplementary/REPRODUCE.md")
+    copy_tree("manuscript/supplementary", package_dir / "supplementary/notes")
     copy_file(
         "manuscript/manuscript-audit-renewal-algebra-and-benchmarks.md",
         package_dir / "supplementary/manuscript-audit-renewal-algebra-and-benchmarks.md",
@@ -681,7 +684,8 @@ frozen commit. No physical transport simulations were rerun.
                 "Reflowed the zero-offset domain boundary conditions into aligned rows within the text width.",
                 "Inserted a paragraph break after the edgewise-domain display to separate its explanatory prose.",
                 "Started the expanded related-work paragraph and comparison table on a fresh page to keep the table together.",
-                "Added needspace guards before the Conclusion and Reproducibility headings and started References on a fresh page.",
+                "Added needspace guards before the Conclusion and Code/data availability headings and started References on a fresh page.",
+                "Enabled URL line breaking with xurl so long DOI and repository links remain inside the text block.",
                 "Converted the manuscript's eleven Figure 1-11 descriptions into formal vector-figure floats.",
             ],
             "physical_transport_simulations_rerun": False,

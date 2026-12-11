@@ -1,10 +1,11 @@
-name: Build frozen manuscript submission package r7
+name: Build JPA editorial submission package r9
 
 on:
   push:
     branches:
-      - build/submission-package-20261211-r7
+      - build/jpa-submission-package-20261211-r8-final3
     paths:
+      - manuscript/interface-renewal-multilayer-gated-diffusion-draft.md
       - scripts/build_submission_package.py
       - .github/workflows/build-submission-package.yml
 
@@ -37,12 +38,25 @@ jobs:
       - name: Build final manuscript and independent review package
         run: python3 scripts/build_submission_package.py
 
+      - name: Upload TeX diagnostics if the build fails
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jpa-r9-tex-diagnostics
+          path: |
+            build/paper-build/paper.tex
+            build/paper-build/paper.log
+            build/paper-build/paper.fls
+            build/paper-build/paper_build.md
+          if-no-files-found: warn
+          retention-days: 7
+
       - name: Upload final package and standalone manuscript
         uses: actions/upload-artifact@v4
         with:
-          name: interface-renewal-submission-package-20261211-r7-final
+          name: interface-renewal-submission-package-20261211-r9-final3-final
           path: |
-            submission/interface-renewal-submission-package-20261211-r7.zip
+            submission/interface-renewal-submission-package-20261211-r9.zip
             submission/paper.tex
             submission/paper.pdf
             submission/build-record.json
