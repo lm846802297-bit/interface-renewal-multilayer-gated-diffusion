@@ -20,12 +20,12 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_COMMIT = "ed07e7e077093a0ece63c8d9db417b571da47278"
-SOURCE_BRANCH = "revision/theorem-5-proof-completions-20261211"
+SOURCE_COMMIT = "5b61ff65001f6667a9b6e9f5369487e48729b0ea"
+SOURCE_BRANCH = "revision/jpa-editorial-cleanup-20261211"
 SOURCE_PATH = "manuscript/interface-renewal-multilayer-gated-diffusion-draft.md"
-SOURCE_BLOB_SHA1 = "e483b83ea37a3585653e83b8c640902c0080b566"
+SOURCE_BLOB_SHA1 = "9e45fbe88a3f5938f22a2424504f46f7ad0ca45e"
 PREVIOUS_R2_SHA256 = "ceca1438da3654c0ea9613dec1a4c1f41d81aff9bccc80900bdd6d45ad8fbddf"
-PACKAGE_NAME = "interface-renewal-submission-package-20261211-r7.zip"
+PACKAGE_NAME = "interface-renewal-submission-package-20261211-r8.zip"
 
 MANUSCRIPT_METADATA = {
     "authors": [
@@ -204,7 +204,7 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
     # Keep major end-matter headings with the material that follows them.
     for heading, command in (
         ("## 8. Conclusion", r"\Needspace{6\baselineskip}"),
-        ("## Reproducibility record", r"\Needspace{6\baselineskip}"),
+        ("## Code and data availability", r"\Needspace{6\baselineskip}"),
         ("## References", r"\clearpage"),
     ):
         token = "\n" + heading + "\n"
@@ -253,15 +253,13 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
         caption = caption.replace("%", r"\%")
         image_rel = f"manuscript/figures/{filename}.pdf"
         figure_blocks.append(
-            "\\clearpage\n"
-            "\\begin{figure}[p]\n"
+            "\\begin{figure}[htbp]\n"
             "\\centering\n"
-            f"\\includegraphics[width=0.97\\textwidth,height=0.74\\textheight,"
+            f"\\includegraphics[width=0.92\\textwidth,height=0.38\\textheight,"
             f"keepaspectratio]{{{image_rel}}}\n"
             f"\\caption{{{caption}}}\n"
             f"\\label{{{label}}}\n"
-            "\\end{figure}\n"
-            "\\clearpage"
+            "\\end{figure}"
         )
         figure_records.append({
             "number": n,
@@ -275,11 +273,14 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
         "",
         body,
     )
-    marker = "The plotting data files are:"
+    marker = "The plotting data are supplied as machine-readable supplementary files."
     if body.count(marker) != 1:
         raise RuntimeError("Could not locate the unique plotting-data paragraph.")
     body = body.replace(
-        marker, "\n\n" + "\n\n".join(figure_blocks) + "\n\n" + marker, 1
+        marker,
+        "\n\n" + "\n\n".join(figure_blocks)
+        + "\n\n\\FloatBarrier\n\n" + marker,
+        1,
     )
 
     build_markdown = build_dir / "paper_build.md"
@@ -384,11 +385,11 @@ def main() -> None:
         f"--metadata=title={title}",
         "--variable=documentclass:article",
         "--variable=papersize:a4",
-        "--variable=fontsize:10pt",
-        "--variable=geometry:margin=0.88in",
+        "--variable=fontsize:12pt",
+        "--variable=geometry:margin=1in",
         "--variable=mainfont:Latin Modern Roman",
         "--variable=monofont:Latin Modern Mono",
-        "--variable=linestretch:1.08",
+        "--variable=linestretch:1.15",
         "--variable=colorlinks:true",
         "--variable=linkcolor:blue",
         "--variable=urlcolor:blue",
