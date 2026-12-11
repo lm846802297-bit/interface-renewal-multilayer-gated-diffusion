@@ -89,6 +89,22 @@ p_{r,+}=\frac{D_{r+1}}{D_r+D_{r+1}}.
 \]
 Thus the gate state controls whether the encounter produces reflection or interlayer transmission, while the coefficients of the neighbouring layers determine the open-state restart weights. The offset regularizes the post-encounter starting point and separates the first-passage event from the subsequent restart rule.
 
+The diffusivity weighting has a direct interface interpretation. At an open encounter, the particle is restarted a distance \\(\\epsilon\\) from the interface, and the side with larger diffusivity is selected with the larger probability. This weighting balances the two one-sided diffusive responses in the zero-offset limit. To see this, let \\(u_-\\) and \\(u_+\\) be smooth resolvent traces on the left and right of an interface \\(a_r\\). The open-state restart row in Section 5.1 has the expansion
+\\[
+\\begin{aligned}
+& p_{r,-}\\bigl[u_-(a_r^-)-u_-(a_r-\\epsilon)\\bigr]
++p_{r,+}\\bigl[u_+(a_r^+)-u_+(a_r+\\epsilon)\\bigr]\\
+&\\qquad=\\epsilon\\left[
+p_{r,-}u_-'(a_r^-)-p_{r,+}u_+'(a_r^+)
+\\right]+O(\\epsilon^2).
+\\end{aligned}
+\\]
+With the probabilities in (2.1), the leading-order balance as \\(\\epsilon\\downarrow0\\) becomes
+\\[
+D_r u_-'(a_r^-)=D_{r+1}u_+'(a_r^+).
+\\]
+Together with the open-state continuity condition, this is continuity of the physical diffusive flux \\(J=-D\\,\\partial_xu\\) across the interface. Thus (2.1) assigns restart probability in proportion to the diffusivity on each side precisely so that the finite-offset open-gate rule converges to the standard transmitting-interface condition.
+
 We take
 \[
 0<\epsilon<\frac12\min_j(a_j-a_{j-1}),
