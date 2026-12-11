@@ -907,7 +907,7 @@ Fix one gate \(r\), and write \(\mathscr K_r=L^2(\Pi_{\widehat r})\) for the \(L
 \lambda\|v\|_{L^2(\Pi_N)}
 +\|\mathcal L_rv\|_{L^2(\Pi_N)}
 \right).
-\tag{5.30}
+\tag{5.35}
 \]
 The constant is the scalar two-state resolvent-trace constant; it is unchanged by tensoring with the identity on the remaining gate coordinates.
 
@@ -917,7 +917,7 @@ u\in H^1\!\left(I_j;D(\mathcal L_r)\right),
 \]
 where the Bochner space is equipped with the graph norm
 \(\|v\|_{D(\mathcal L_r)}=\|v\|_{L^2(\Pi_N)}+\|\mathcal L_rv\|_{L^2(\Pi_N)}\).
-Applying (5.30) to \(u(x,\cdot)\) and to its weak spatial derivative, and then using the one-dimensional vector-valued trace theorem, gives
+Applying (5.26) to \(u(x,\cdot)\) and to its weak spatial derivative, and then using the one-dimensional vector-valued trace theorem, gives
 \[
 \begin{aligned}
 &\left(
@@ -930,7 +930,7 @@ Applying (5.30) to \(u(x,\cdot)\) and to its weak spatial derivative, and then u
 +\|\mathcal L_ru\|_{H^1(I_j;L^2(\Pi_N))}
 \right].
 \end{aligned}
-\tag{5.31}
+\tag{5.27}
 \]
 The same estimate holds for either one-sided spatial trace at an internal interface. It controls the age-reset value at the spatial interface in the \(L^2\) space of all remaining gate coordinates.
 
@@ -954,7 +954,7 @@ C_{r,\lambda}
 +\|\mathcal L_ru\|_{L^2(I_j\times\Pi_N)}
 \right],
 \end{aligned}
-\tag{5.32}
+\tag{5.28}
 \]
 while its spatial interface trace satisfies
 \[
@@ -966,11 +966,11 @@ while its spatial interface trace satisfies
 +\|\mathcal L_ru\|_{H^1(I_j;L^2(\Pi_N))}
 \right].
 \end{aligned}
-\tag{5.33}
+\tag{5.29}
 \]
 The constants depend on the Weibull parameters through the age-trace and risk-rate moments, and on the fixed layer through the spatial trace constant.
 
-**Scope of the estimate.** Equations (5.31)--(5.33) are mixed graph estimates on the explicit Bochner domain \(H^1(I_j;D(\mathcal L_r))\). They retain the partial generator \(\mathcal L_r\), including its spatial derivative in the interface trace bound. They do not yet bound these terms by the graph norm of the full sum \(A_{\rm diff}+\mathcal L_N\). Establishing that replacement requires the common-domain/core and mixed-regularity estimate discussed in Section 5.3; no joint maximal-dissipativity or continuous-age strong-resolvent conclusion is inferred here.
+**Scope of the estimate.** Equations (5.27)--(5.29) are mixed graph estimates on the explicit Bochner domain \(H^1(I_j;D(\mathcal L_r))\). They retain the partial generator \(\mathcal L_r\), including its spatial derivative in the interface trace bound. They do not yet bound these terms by the graph norm of the full sum \(A_{\rm diff}+\mathcal L_N\). Establishing that replacement requires the common-domain/core and mixed-regularity estimate discussed in Section 5.3; no joint maximal-dissipativity or continuous-age strong-resolvent conclusion is inferred here.
 
 
 #### Joint-generator age trace and interface-defect estimate
@@ -1021,7 +1021,7 @@ Let \(\mathcal L_N\) be the generator of the product of the \(N\) independent st
 \le C_{r,\lambda}^{\rm joint}
 \|(\lambda-\mathcal L_N)u\|_{L^2(\Pi_N)}.
 }
-\tag{5.34}
+\tag{5.26}
 \]
 The trace is first defined on the algebraic tensor core and extends uniquely to \(D(\mathcal L_N)\) in its graph norm.
 
@@ -1064,7 +1064,7 @@ The two-by-two operator system is invertible by a Neumann series because
 \|\mathsf C_{r,C}(\mathsf B)\mathsf C_{r,O}(\mathsf B)\|
 \le\beta_{r,C}(\lambda)\beta_{r,O}(\lambda)<1.
 \]
-This proves (5.34) on the algebraic tensor core. The product semigroup is a strongly continuous contraction semigroup and its generator is the graph closure of the sum on this core; hence the estimate extends to \(D(\mathcal L_N)\). The integrating-factor boundary term at infinity vanishes along a sequence by the weighted \(L^2(\Pi_N)\) condition, while the derivative terms are integrable by the same Cauchy--Schwarz estimate. \(\square\)
+This proves (5.30) on the algebraic tensor core. The product semigroup is a strongly continuous contraction semigroup and its generator is the graph closure of the sum on this core; hence the estimate extends to \(D(\mathcal L_N)\). The integrating-factor boundary term at infinity vanishes along a sequence by the weighted \(L^2(\Pi_N)\) condition, while the derivative terms are integrable by the same Cauchy--Schwarz estimate. \(\square\)
 
 For \(k_{r,g}\ge1\), the exact commutator identity and the risk-rate moments now give a bound in the **full age-generator graph norm**:
 \[
@@ -1074,9 +1074,9 @@ For \(k_{r,g}\ge1\), the exact commutator identity and the risk-rate moments now
 \|(\lambda-\mathcal L_N)u\|_{L^2(\Pi_N)},
 \qquad u\in D(\mathcal L_N).
 }
-\tag{5.35}
+\tag{5.27}
 \]
-This strengthens (5.32): it controls the reset commutator by the joint age-generator graph norm, not by the partial graph norm of \(\mathcal L_r\).
+This strengthens (5.28): it controls the reset commutator by the joint age-generator graph norm, not by the partial graph norm of \(\mathcal L_r\).
 
 The same argument applies to spatially dependent functions in the Bochner domain \(H^m(I_j;D(\mathcal L_N))\), for \(m=1,2\). The joint age-zero trace is a bounded map from \(D(\mathcal L_N)\) to \(\mathscr K_r\), and hence
 \[
@@ -1117,7 +1117,7 @@ we obtain
 \|u\|_{H^2(I_r;D(\mathcal L_N))
 \oplus H^2(I_{r+1};D(\mathcal L_N))}.
 }
-\tag{5.36}
+\tag{5.28}
 \]
 The estimate is a joint **mixed Bochner graph-norm** bound. It is not yet a bound by the graph norm of the full spatial-age operator \(A_{\rm diff}+\mathcal L_N\).
 
@@ -1144,11 +1144,11 @@ For \(F\in\mathcal H_N=L^2(dx\,\Pi_N)\), define
 =\mathbb E_z\!\left[
 \mathcal U_Z(t,0)F(\cdot,Z_t)
 \right].
-\tag{5.37}
+\tag{5.29}
 \]
 
 **Proposition 5.4 (Interlaced zero-offset contraction semigroup).**  
-The family \((\mathcal P_t)_{t\ge0}\) defined by (5.37) is a strongly continuous contraction semigroup on \(\mathcal H_N\). It preserves the product measure \(dx\,\Pi_N\). Its generator \(\mathcal G\) is maximal dissipative.
+The family \((\mathcal P_t)_{t\ge0}\) defined by (5.33) is a strongly continuous contraction semigroup on \(\mathcal H_N\). It preserves the product measure \(dx\,\Pi_N\). Its generator \(\mathcal G\) is maximal dissipative.
 
 **Proof.** The cocycle identity for the chronological propagator and the Markov property of \(Z_t\) give \(\mathcal P_{t+s}=\mathcal P_t\mathcal P_s\). By Jensen's inequality, contraction of every \(S_{\mathbf g}\), and invariance of \(\Pi_N\),
 \[
@@ -1168,7 +1168,7 @@ t\Lambda_N,\qquad
 \int_0^\infty\pi_{r,g}(a)h_{r,g}(a)\,da
 =2\sum_{r=1}^N\frac1{\mu_{r,C}+\mu_{r,O}}.
 \]
-Hence the probability of at least one gate transition is at most \(t\Lambda_N\). On the no-transition event, strong continuity follows from that of \(S_{\mathbf g}(t)\) and the age-shift semigroup. The transition-event contribution tends to zero for bounded \(F\). Density and the contraction bound extend strong continuity to all of \(\mathcal H_N\). Each spatial semigroup preserves Lebesgue measure, and \(Z_t\) preserves \(\Pi_N\), so integrating (5.37) proves invariance of \(dx\,\Pi_N\). The generator of a strongly continuous contraction semigroup is maximal dissipative. \(\square\)
+Hence the probability of at least one gate transition is at most \(t\Lambda_N\). On the no-transition event, strong continuity follows from that of \(S_{\mathbf g}(t)\) and the age-shift semigroup. The transition-event contribution tends to zero for bounded \(F\). Density and the contraction bound extend strong continuity to all of \(\mathcal H_N\). Each spatial semigroup preserves Lebesgue measure, and \(Z_t\) preserves \(\Pi_N\), so integrating (5.33) proves invariance of \(dx\,\Pi_N\). The generator of a strongly continuous contraction semigroup is maximal dissipative. \(\square\)
 
 On the dense test domain
 \[
@@ -1190,7 +1190,7 @@ with age traces chosen so that the reset terms are well-defined in \(\mathcal H_
 F_{\mathbf g^{(r)}}(\cdot,\mathbf a^{(r\to0)})
 -F_{\mathbf g}(\cdot,\mathbf a)
 \right].
-\tag{5.38}
+\tag{5.30}
 \]
 This follows by conditioning over zero or one gate transition during a short time interval and using the generator of \(S_{\mathbf g}\) between transitions. The domain \(\mathscr D_0\) is dense; the present proposition identifies the action of \(\mathcal G\) there. It does not assert that \(\mathscr D_0\), or the algebraic intersection \(D(A_{\rm diff})\cap D(\mathcal L_N)\), is a core for \(\mathcal G\).
 
@@ -1201,11 +1201,11 @@ The pathwise construction supplies a canonical maximal-dissipative realization o
 The formal zero-offset generator is
 \[
 \mathcal A_0=A_{\rm diff}+\mathcal L_N.
-\tag{5.26}
+\tag{5.31}
 \]
 The spatial diffusion form domain depends on the gate configuration, while \(\mathcal L_N\) changes the configuration and resets one age coordinate. Separate dissipativity of the two components does not by itself establish closedness or maximal dissipativity of their sum.
 
-For continuous-age Weibull gates, Proposition 5.4 constructs a canonical zero-offset contraction semigroup by pathwise interlacing of the configuration-dependent spatial diffusion semigroups along the autonomous non-explosive gate-age process. Its generator is maximal dissipative and agrees with the formal expression on the dense test domain stated above. Section 5.4 proves the finite-offset strong semigroup and resolvent limit after unitary identification. Section 5.5 identifies the full zero-offset generator domain and proves that the algebraic spatial-age sum has a common core. The mixed trace and interface-defect estimates (5.30)--(5.36) retain their stated Bochner domains; the core proof uses the no-switch semigroup and the age-zero reset trace instead of replacing them by a full mixed graph estimate.
+For continuous-age Weibull gates, Proposition 5.4 constructs a canonical zero-offset contraction semigroup by pathwise interlacing of the configuration-dependent spatial diffusion semigroups along the autonomous non-explosive gate-age process. Its generator is maximal dissipative and agrees with the formal expression on the dense test domain stated above. Section 5.4 proves the finite-offset strong semigroup and resolvent limit after unitary identification. Section 5.5 identifies the full zero-offset generator domain and proves that the algebraic spatial-age sum has a common core. The mixed trace and interface-defect estimates (5.26)--(5.32) retain their stated Bochner domains; the core proof uses the no-switch semigroup and the age-zero reset trace instead of replacing them by a full mixed graph estimate.
 
 For \(0<k<1\), the hazard diverges at age zero as \(h(a)\sim c a^{k-1}\). The standard weighted \(C_0\) projection argument fails at that boundary, so this regime requires a separate age-zero trace domain. It is not included in the current Weibull joint-domain result.
 
@@ -1218,14 +1218,14 @@ w_\epsilon(x)=
 |x-a_r|/\epsilon,& |x-a_r|<\epsilon\text{ for some }r,\\
 1,&\text{otherwise}.
 \end{cases}
-\tag{5.39}
+\tag{5.32}
 \]
 The interface neighbourhoods are disjoint and
 \(\int w_\epsilon dx=L_{\rm tot}-N\epsilon\). Set
 \[
 \nu_\epsilon(dx)=\frac{w_\epsilon(x)}{L_{\rm tot}-N\epsilon}\,dx,
 \qquad \nu_0(dx)=\frac{dx}{L_{\rm tot}}.
-\tag{5.40}
+\tag{5.33}
 \]
 
 **Lemma 5.5 (Common invariant spatial measure).**
@@ -1254,7 +1254,7 @@ Since each interface removes area \(\epsilon\),
 \[
 \|\nu_\epsilon-\nu_0\|_{\rm TV}
 \le \frac{N\epsilon}{L_{\rm tot}-N\epsilon}\longrightarrow0.
-\tag{5.41}
+\tag{5.34}
 \]
 The measure is common to all configurations because the open restart weights are diffusion-weighted.
 
@@ -1272,7 +1272,7 @@ The latter is (5.19) up to a constant normalization. With
 r_\epsilon(x)=\frac{L_{\rm tot}w_\epsilon(x)}{L_{\rm tot}-N\epsilon},
 \qquad
 (\mathscr J_\epsilon F)(x,z)=r_\epsilon(x)^{1/2}F(x,z),
-\tag{5.42}
+\tag{5.36}
 \]
 \(\mathscr J_\epsilon:\mathcal H_\epsilon\to\mathcal H_0\) is unitary and converges strongly to the identity as a multiplier on \(\mathcal H_0\).
 
@@ -1285,14 +1285,14 @@ Interlace the semigroups \(S_{\mathbf g,\epsilon}\) along the same autonomous no
 \|\mathscr J_\epsilon\mathcal P_t^\epsilon\mathscr J_\epsilon^{-1}F
 -\mathcal P_t^0F\|_{\mathcal H_0}\longrightarrow0
 \quad(F\in\mathcal H_0,\ t\ge0).
-\tag{5.43}
+\tag{5.37}
 \]
 4. For every \(\lambda>0\),
 \[
 \mathscr J_\epsilon(\lambda-\mathcal G_\epsilon)^{-1}
 \mathscr J_\epsilon^{-1}F
 \longrightarrow(\lambda-\mathcal G_0)^{-1}F
-\tag{5.44}
+\tag{5.38}
 \]
 strongly in \(\mathcal H_0\), with uniform resolvent norm at most \(\lambda^{-1}\).
 
@@ -1313,7 +1313,7 @@ both its \(L^2\) norm and its piecewise \(H^1\) seminorm are uniformly bounded. 
 \]
 Hence the conjugated fixed-configuration resolvents converge on this dense class. The conjugated semigroups are contractions on the common space \(L^2(\nu_0)\); their resolvents are bounded by \(\lambda^{-1}\), so density extends convergence to the whole space. Trotter--Kato gives strong convergence of each conjugated spatial semigroup, locally uniformly on compact time intervals.
 
-Couple all offsets to the same gate-age path. Almost every path has finitely many gate switches on \([0,t]\), so its spatial propagator is a finite product of the fixed-configuration semigroups. The product therefore converges strongly pathwise. Jensen's inequality and dominated convergence, with dominating function \(4\|F(\cdot,Z_t)\|_{L^2(\nu_0)}^2\), give (5.43); stationarity of \(\Pi_N\) makes the bound integrable. Taking Laplace transforms of the contraction semigroups gives (5.44). \(\square\)
+Couple all offsets to the same gate-age path. Almost every path has finitely many gate switches on \([0,t]\), so its spatial propagator is a finite product of the fixed-configuration semigroups. The product therefore converges strongly pathwise. Jensen's inequality and dominated convergence, with dominating function \(4\|F(\cdot,Z_t)\|_{L^2(\nu_0)}^2\), give (5.40); stationarity of \(\Pi_N\) makes the bound integrable. Taking Laplace transforms of the contraction semigroups gives (5.41). \(\square\)
 
 The first-exit strong Markov decomposition gives the Renewal system of Section 3. Fixed-offset uniqueness in Theorem 3.2 therefore identifies its resolvent with the finite-offset Renewal resolvent of Theorem 3.1 and Remark 3.2. Section 5.5 identifies the full zero-offset pathwise generator domain and proves that the algebraic spatial-age sum has a common core. It also gives the corresponding core for the finite-offset Markov realization on its invariant Hilbert space. The unweighted finite-phase boundary-value realization remains the separate setting of Theorem 5.1.
 
@@ -1335,7 +1335,7 @@ The no-switch age semigroup is
 \prod_{r=1}^N
 \frac{\Psi_{r,g_r}(a_r+t)}{\Psi_{r,g_r}(a_r)}
 f(\mathbf a+t\mathbf 1).
-\tag{5.45}
+\tag{5.39}
 \]
 It advances every age by the same physical time and weights the path by the probability that no gate switches during that interval. Its generator on the tensor core is
 \[
@@ -1343,7 +1343,7 @@ It advances every age by the same physical time and weights the path by the prob
 =
 \sum_{r=1}^N
 \left[\partial_{a_r}f(\mathbf a)-h_{r,g_r}(a_r)f(\mathbf a)\right].
-\tag{5.46}
+\tag{5.40}
 \]
 
 For one gate, the unitary map
@@ -1383,7 +1383,7 @@ M_r\int_0^\infty e^{-2\lambda a}
 \Psi_{r,g_r}(a)\,da
 \right)^{1/2}
 \|(\lambda-K_{\mathbf g})f\|_{L^2(\Pi_{\mathbf g})}.
-\tag{5.47}
+\tag{5.41}
 \]
 Moreover,
 \[
@@ -1393,7 +1393,7 @@ J_{r,g}
 =
 \frac{k_{r,g}}{M_r\tau_{r,g}}
 \Gamma\left(2-\frac1{k_{r,g}}\right),
-\tag{5.48}
+\tag{5.42}
 \]
 and
 \[
@@ -1401,7 +1401,7 @@ and
 \le C_N\lambda^{-1/2},
 \qquad
 C_N^2=\frac N2\sum_{r=1}^N M_r\max_{g\in\{C,O\}}J_{r,g}.
-\tag{5.49}
+\tag{5.43}
 \]
 
 **Proof.**
@@ -1414,7 +1414,7 @@ Regard the other \(N-1\) ages as Hilbert-valued coefficients and solve the no-sw
 K_{\widehat r,\mathbf g}(a)
 [(\lambda-K_{\mathbf g})f](a)\,da,
 \]
-where \(K_{\widehat r,\mathbf g}(a)\) is the contraction semigroup of the other ages. Cauchy--Schwarz with \(\pi_{r,g_r}=\Psi_{r,g_r}/M_r\) gives (5.47), first on the tensor core and then on \(D(K_{\mathbf g})\) by graph closure.
+where \(K_{\widehat r,\mathbf g}(a)\) is the contraction semigroup of the other ages. Cauchy--Schwarz with \(\pi_{r,g_r}=\Psi_{r,g_r}/M_r\) gives (5.44), first on the tensor core and then on \(D(K_{\mathbf g})\) by graph closure.
 
 Integration over the reset age gives
 \[
@@ -1423,9 +1423,9 @@ Integration over the reset age gives
 \sum_{\mathbf g}J_{r,g_r}
 \|\gamma_{r,\mathbf g^{(r)}}f_{\mathbf g^{(r)}}\|^2.
 \]
-Combining this with (5.47), using
+Combining this with (5.44), using
 \(\int_0^\infty e^{-2\lambda a}\Psi_{r,g}(a)\,da\le(2\lambda)^{-1}\),
-and applying \(\|\sum_r v_r\|^2\le N\sum_r\|v_r\|^2\), gives (5.49). The same estimate with the spatial factor absent shows that \(K+B_{\rm age}\) is closed on \(D(K)\), has a surjective resolvent for large \(\lambda\), and is dissipative because it agrees on the tensor core with the known age generator. Lumer--Phillips and maximality therefore give
+and applying \(\|\sum_r v_r\|^2\le N\sum_r\|v_r\|^2\), gives (5.46). The same estimate with the spatial factor absent shows that \(K+B_{\rm age}\) is closed on \(D(K)\), has a surjective resolvent for large \(\lambda\), and is dissipative because it agrees on the tensor core with the known age generator. Lumer--Phillips and maximality therefore give
 \[
 D(\mathcal L_N)=D(K),\qquad
 \mathcal L_N=K+B_{\rm age}.
@@ -1436,14 +1436,14 @@ Now let \(\sharp=0\) denote the zero-offset model on
 \(\mathcal H_0=L^2(\nu_0\otimes\Pi_N)\), and let \(\sharp=\epsilon\) denote the finite-offset Markov realization on
 \(\mathcal H_\epsilon=L^2(\nu_\epsilon\otimes\Pi_N)\). Write
 \(S_{\mathbf g,\sharp}(t)\) for the corresponding fixed-configuration spatial contraction semigroup on \(L^2(\nu_\sharp)\), where
-\(\nu_0=dx/L_{\rm tot}\) and \(\nu_\epsilon\) is given by (5.40). Let \(A_{\mathbf g,\sharp}\) be its generator, and define
+\(\nu_0=dx/L_{\rm tot}\) and \(\nu_\epsilon\) is given by (5.37). Let \(A_{\mathbf g,\sharp}\) be its generator, and define
 \[
 T_{\mathbf g,\sharp}
 =
 \operatorname{Gen}\bigl(S_{\mathbf g,\sharp}(t)\otimes K_{\mathbf g}(t)\bigr),
 \qquad
 T_\sharp=\bigoplus_{\mathbf g}T_{\mathbf g,\sharp}.
-\tag{5.50}
+\tag{5.44}
 \]
 The standard tensor-product semigroup theorem states that the generator of \(S(t)\otimes K(t)\) is the closure of \(A\otimes I+I\otimes K\) on the algebraic tensor product of generator cores [6, Sec. 3.7]. It follows that
 \[
@@ -1480,7 +1480,7 @@ The joint reset-gain operator is
 =
 \sum_{r=1}^N h_{r,g_r}(a_r)
 F_{\mathbf g^{(r)}}(\mathbf a^{(r\to0)}).
-\tag{5.51}
+\tag{5.45}
 \]
 For clarity, the spatial factor in the age-zero trace formula can be displayed explicitly. Fix \(r\), put \(G=(\lambda-T_{\mathbf g,\sharp})F\), and define
 \(\iota_{r,t}G(x,\widehat{\mathbf a})=G(x,\widehat{\mathbf a},a_r=t)\).
@@ -1490,7 +1490,7 @@ Evaluating the no-switch resolvent characteristic at \(a_r=0\) gives
 =\int_0^\infty e^{-\lambda t}\Psi_{r,g_r}(t)
 \bigl(S_{\mathbf g,\sharp}(t)\otimes K_{\widehat r,\mathbf g}(t)\bigr)
 \iota_{r,t}G\,dt.
-\tag{5.52a}
+\tag{5.46a}
 \]
 Both factors in this tensor semigroup are contractions: the spatial factor is contractive on \(L^2(\nu_\sharp)\) by invariance of \(\nu_\sharp\), and the remaining-age factor is contractive on \(L^2(\Pi_{\widehat r})\). Since
 \(d\Pi_{r,g_r}(t)=\Psi_{r,g_r}(t)\,dt/M_r\), Cauchy--Schwarz gives
@@ -1500,17 +1500,17 @@ Both factors in this tensor semigroup are contractions: the spatial factor is co
 \left(M_r\int_0^\infty e^{-2\lambda t}
 \Psi_{r,g_r}(t)\,dt\right)^{1/2}
 \|G\|_{L^2(\nu_\sharp\otimes\Pi_{\mathbf g})}.
-\tag{5.52b}
+\tag{5.46b}
 \]
-The right-hand constant is independent of \(\sharp\), because both spatial semigroups are contractions in their own invariant spaces. Summing over \(r\) exactly as in (5.49) therefore yields the same bound for both offsets. Consequently,
+The right-hand constant is independent of \(\sharp\), because both spatial semigroups are contractions in their own invariant spaces. Summing over \(r\) exactly as in (5.46) therefore yields the same bound for both offsets. Consequently,
 \[
 \boxed{
 \|B(\lambda-T_\sharp)^{-1}\|
 \le C_N\lambda^{-1/2},
 }
-\tag{5.52}
+\tag{5.46}
 \]
-with the same \(C_N\) as in (5.49), independent of the offset.
+with the same \(C_N\) as in (5.46), independent of the offset.
 
 **Theorem 5.8 (Full domain and common core of the interlaced generator).**
 For \(\sharp=0\), and for the finite-offset Markov realization \(\sharp=\epsilon\) on its invariant Hilbert space \(\mathcal H_\epsilon\),
@@ -1520,7 +1520,7 @@ D(\mathcal G_\sharp)=D(T_\sharp),
 \qquad
 \mathcal G_\sharp=T_\sharp+B.
 }
-\tag{5.53}
+\tag{5.47}
 \]
 The class \(\mathscr C_\sharp\) is a core for \(\mathcal G_\sharp\). In particular, at zero offset,
 \[
@@ -1531,12 +1531,12 @@ The class \(\mathscr C_\sharp\) is a core for \(\mathcal G_\sharp\). In particul
 }
 =\mathcal G_0.
 }
-\tag{5.54}
+\tag{5.48}
 \]
 Thus the algebraic intersection is a core and the closure of the formal spatial-age sum is exactly the pathwise generator.
 
 **Proof.**
-Choose \(\lambda\) so large that \(C_N/\sqrt{\lambda}<1\). Equation (5.52) gives
+Choose \(\lambda\) so large that \(C_N/\sqrt{\lambda}<1\). Equation (5.49) gives
 \[
 \lambda-T_\sharp-B
 =
@@ -1553,7 +1553,7 @@ On \(\mathscr C_\sharp\), conditioning on zero or one gate transition gives
 =
 (T_\sharp+B)F.
 \]
-Since \(\mathcal G_\sharp\) is dissipative, \(T_\sharp+B\) is dissipative on its core and therefore on its full domain. The range condition and Lumer--Phillips show that \(T_\sharp+B\) is maximal dissipative. The pathwise generator \(\mathcal G_\sharp\) is also maximal dissipative and extends the closure of its restriction to \(\mathscr C_\sharp\). Maximality gives (5.53).
+Since \(\mathcal G_\sharp\) is dissipative, \(T_\sharp+B\) is dissipative on its core and therefore on its full domain. The range condition and Lumer--Phillips show that \(T_\sharp+B\) is maximal dissipative. The pathwise generator \(\mathcal G_\sharp\) is also maximal dissipative and extends the closure of its restriction to \(\mathscr C_\sharp\). Maximality gives (5.50).
 
 By Lemma 5.7, \(D(\mathcal L_N)=D(K)\). At each fixed configuration the spatial and no-switch age semigroups commute because they act on different variables. Thus
 \[
@@ -1570,7 +1570,7 @@ on this intersection. The formal sum therefore agrees with \(\mathcal G_0\) ther
 }
 =\mathcal G_\epsilon.
 }
-\tag{5.55}
+\tag{5.49}
 \] \(\square\)
 
 The finite-offset core statement is made in the natural invariant Hilbert space \(\mathcal H_\epsilon\). The finite-phase boundary-value realization on unweighted \(L^2(dx)\) is related to the invariant-space Markov generator by the identity-embedding resolvent intertwining of Proposition 5.9; its unitary conjugate is the singular operator described in Section 5.6. This distinction is used in the fixed-configuration convergence argument: the BVP resolvent is first identified with the Markov resolvent on common bounded data, and the Radon--Nikodym unitary is then applied separately.
@@ -1604,7 +1604,7 @@ It is bounded and satisfies
 \,\nu_0(dx)\pi(d\sigma)
 \le \frac{L_{\rm tot}}{L_{\rm tot}-N\epsilon}
 \|f\|_{\mathcal H_{\rm u}}^2.
-\tag{5.56a}
+\tag{5.50a}
 \]
 Its range is dense: for \(f\in\mathcal H_{\epsilon,\rm inv}\), the truncations
 \(f_n=f\,\mathbf1_{\{r_\epsilon\ge n^{-1}\}}\) belong to \(\mathcal H_{\rm u}\) and converge to \(f\) in \(\mathcal H_{\epsilon,\rm inv}\). The range is proper. Indeed, a function behaving as
@@ -1628,11 +1628,11 @@ I_\epsilon R_\epsilon^{\rm u}(s)
 =
 R_{\epsilon,\rm inv}(s)I_\epsilon.
 }
-\tag{5.57}
+\tag{5.51}
 \]
 
 **Proof.**
-For bounded phase-indexed data, the Dynkin-formula identification in Theorem 5.1 identifies the boundary-value resolvent with the probabilistic resolvent of the same finite-offset process. The latter is the resolvent of \(\mathcal G_{\epsilon,\rm inv}\). Hence (5.57) holds on bounded data. Bounded functions are dense in \(\mathcal H_{\rm u}\); Theorem 5.1 gives boundedness of \(R_\epsilon^{\rm u}(s)\), the contraction-semigroup resolvent satisfies
+For bounded phase-indexed data, the Dynkin-formula identification in Theorem 5.1 identifies the boundary-value resolvent with the probabilistic resolvent of the same finite-offset process. The latter is the resolvent of \(\mathcal G_{\epsilon,\rm inv}\). Hence (5.54) holds on bounded data. Bounded functions are dense in \(\mathcal H_{\rm u}\); Theorem 5.1 gives boundedness of \(R_\epsilon^{\rm u}(s)\), the contraction-semigroup resolvent satisfies
 \[
 \|R_{\epsilon,\rm inv}(s)\|
 \le(\operatorname{Re}s)^{-1},
@@ -1651,7 +1651,7 @@ I_\epsilon f\in D(\mathcal G_{\epsilon,\rm inv}),\
 \in I_\epsilon\mathcal H_{\rm u}
 \right\},
 }
-\tag{5.58}
+\tag{5.52}
 \]
 with
 \[
@@ -1665,7 +1665,7 @@ For each fixed \(\epsilon>0\), multiplication by \(m_\epsilon=r_\epsilon^{1/2}\)
 \(J_\epsilon:\mathcal H_{\epsilon,\rm inv}\to\mathcal H_{\rm u}\).
 The conjugated generator
 \(\widetilde{\mathcal G}_\epsilon=J_\epsilon\mathcal G_{\epsilon,\rm inv}J_\epsilon^{-1}\)
-has full domain \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\). On the image of the classical edgewise-\(H^2\) boundary-value domain, its differential expression and transformed interface traces are given by (5.59)--(5.64).
+has full domain \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\). On the image of the classical edgewise-\(H^2\) boundary-value domain, its differential expression and transformed interface traces are given by (5.56)--(5.61).
 
 **Proof.**
 We now compute the distinct unitary conjugation. Set
@@ -1697,7 +1697,7 @@ V_{\sigma,j}''
 \right]
 +(QV)_{\sigma,j}.
 }
-\tag{5.59}
+\tag{5.53}
 \]
 Outside the interface strips, \(m_\epsilon\) is constant and the spatial expression is \(D_jV''\). In the left and right strips adjacent to \(a_r\), respectively,
 \[
@@ -1711,7 +1711,7 @@ D_j^{-1}(\widetilde{\mathcal G}_\epsilon-Q)V
 +\frac{3}{4(x-a_r)^2}V,
 &&a_r<x<a_r+\epsilon.
 \end{aligned}
-\tag{5.60}
+\tag{5.54}
 \]
 These expressions are understood on the transformed domain; the singular terms combine to \(m_\epsilon D_j(m_\epsilon^{-1}V)''\), which is the \(L^2\) image of the original spatial generator.
 
@@ -1732,19 +1732,19 @@ The ordinary traces satisfy \(V(a_r^-)=V(a_r^+)=0\), while the gate-dependent in
 P_r^C\left[\gamma_{r,-}V-m_*^{-1}V(a_r-\epsilon)\right]=0,
 \qquad
 P_r^C\left[\gamma_{r,+}V-m_*^{-1}V(a_r+\epsilon)\right]=0.
-\tag{5.61}
+\tag{5.55}
 \]
 The open-state rows become
 \[
 P_r^O(\gamma_{r,-}V-\gamma_{r,+}V)=0,
-\tag{5.62}
+\tag{5.56}
 \]
 \[
 P_r^O\left\{
 p_{r,-}\left[\gamma_{r,-}V-m_*^{-1}V(a_r-\epsilon)\right]
 +p_{r,+}\left[\gamma_{r,+}V-m_*^{-1}V(a_r+\epsilon)\right]
 \right\}=0.
-\tag{5.63}
+\tag{5.57}
 \]
 At each restart point \(b=a_r-\epsilon\) or \(b=a_r+\epsilon\), \(m_\epsilon\) is continuous and its logarithmic derivative has jump \(-1/(2\epsilon)\). Since \(u=m_\epsilon^{-1}V\) is \(H^2\) across that interior point, the transformed function satisfies
 \[
@@ -1752,11 +1752,11 @@ At each restart point \(b=a_r-\epsilon\) or \(b=a_r+\epsilon\), \(m_\epsilon\) i
 V'(b^+)-V'(b^-)
 =-\frac{1}{2\epsilon}V(b).
 }
-\tag{5.64}
+\tag{5.58}
 \]
 The reflecting outer conditions are unchanged because \(m_\epsilon\) is constant near the outer endpoints. At a fixed interface, the closed-state rows are atomic pure-jump Feller--Wentzell conditions on the two separate sides, while the open-state row corresponds to the atomic jump measure \(p_{r,-}\delta_{a_r-\epsilon}+p_{r,+}\delta_{a_r+\epsilon}\) at the glued interface. The one-interface pure-jump Feller--Wentzell case and its semigroup on a boundary-compatible subspace of bounded continuous functions are treated in [7, Sec. 5]. The Hilbert-space intertwining and unitary-conjugation results above identify the corresponding \(L^2\) realizations for the present finite-interface model.
 
-Equations (5.59)--(5.64) give the action and trace conditions of the unitary conjugate on the image of the classical edgewise-\(H^2\) boundary-value domain. The full transformed domain is \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\), obtained by graph closure in the conjugated operator norm. These formulas show why the unitary conjugate is not the unweighted boundary-value operator of Section 5.1: the former has singular drift and potential terms, weighted interface traces, and derivative jumps at the restart points, whereas the latter has the original second-derivative expression and ordinary edgewise-\(H^2\) boundary rows. \\square
+Equations (5.56)--(5.61) give the action and trace conditions of the unitary conjugate on the image of the classical edgewise-\(H^2\) boundary-value domain. The full transformed domain is \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\), obtained by graph closure in the conjugated operator norm. These formulas show why the unitary conjugate is not the unweighted boundary-value operator of Section 5.1: the former has singular drift and potential terms, weighted interface traces, and derivative jumps at the restart points, whereas the latter has the original second-derivative expression and ordinary edgewise-\(H^2\) boundary rows. \\square
 
 Finally, the unweighted boundary-value operator has its own graph core. Let \(\Gamma_\epsilon\) be the finite-dimensional trace map collecting the reflecting outer rows and all projected finite-offset interface rows in Section 5.1. Its domain is
 \[
@@ -1776,7 +1776,7 @@ u_{\sigma,j}\in C^\infty(\overline I_j):
 \Gamma_\epsilon u=0
 \right\}
 }
-\tag{5.65}
+\tag{5.59}
 \]
 is a graph core for the closed operator \(\mathcal A_\epsilon^{\rm u}\).
 
@@ -1795,7 +1795,7 @@ f(b)=\sum_{k=1}^{m_b}\alpha_{b,k}f(z_{b,k}),
 For a closed gate, the two incident sides are separate boundary vertices and each has one same-side restart point. For an open gate, the two sides form one vertex and the restart distribution has weights \(p_{r,-}\) and \(p_{r,+}\). In every case,
 \[
 \operatorname{dist}(z_{b,k},\mathcal V_{\rm int})\ge\epsilon.
-\tag{5.66}
+\tag{5.60}
 \]
 
 Let \(K_j(t,x,y)\) be the heat kernel on layer \(I_j\) with Dirichlet conditions at internal endpoints and Neumann conditions at reflecting outer endpoints. The one-dimensional Gaussian and boundary-gradient estimates on a finite interval imply, for \(0<t\le T\),
@@ -1810,7 +1810,7 @@ and, for every restart point \(z\) and internal endpoint \(b\),
 \[
 D_j|\partial_{n_b}K_j(t,z,b)|
 \le C_{\epsilon,T}.
-\tag{5.67}
+\tag{5.61}
 \]
 The last bound follows from the boundary Gaussian estimate
 \[
@@ -1820,7 +1820,7 @@ D_j|\partial_{n_b}K_j(t,z,b)|
 \]
 and \(|z-b|\ge\epsilon\). All constants can be chosen uniformly over the finitely many layers and gate configurations.
 
-Let \(\rho_0\in L^\infty(dx)\) be an initial spatial density. Denote by \(F_b(t)\) the total forward probability flux arriving at boundary vertex \(b\), including all previous resets, and by \(F_b^{(0)}(t)\) the flux before the first reset. The second estimate in (5.67) gives
+Let \(\rho_0\in L^\infty(dx)\) be an initial spatial density. Denote by \(F_b(t)\) the total forward probability flux arriving at boundary vertex \(b\), including all previous resets, and by \(F_b^{(0)}(t)\) the flux before the first reset. The second estimate in (5.64) gives
 \[
 F_b^{(0)}(t)\le C_Tt^{-1/2}\|\rho_0\|_\infty.
 \]
@@ -1828,7 +1828,7 @@ Conditioning on the last reset gives the finite Volterra system
 \[
 F_b(t)=F_b^{(0)}(t)
 +\sum_{b'}\int_0^tR_{bb'}(t-s)F_{b'}(s)\,ds,
-\tag{5.68}
+\tag{5.62}
 \]
 where
 \[
@@ -1838,7 +1838,7 @@ R_{bb'}(t)
 \left|\partial_{n_b}
 K_{j(b',k)}(t,z_{b',k},b)\right|.
 \]
-The return kernel is bounded on \((0,T]\) by (5.67). Since the number of boundary vertices is finite, write
+The return kernel is bounded on \((0,T]\) by (5.64). Since the number of boundary vertices is finite, write
 \[
 F(t)=\sum_bF_b(t),\qquad
 F(t)\le at^{-1/2}+b\int_0^tF(s)\,ds.
@@ -1854,7 +1854,7 @@ Substitution returns the bound
 \sum_bF_b(t)
 \le C_{\epsilon,T}t^{-1/2}\|\rho_0\|_\infty,
 \qquad 0<t\le T.
-\tag{5.69}
+\tag{5.63}
 \]
 
 The forward density is the sum of the killed heat evolution and the contributions injected at the restart points:
@@ -1865,7 +1865,7 @@ The forward density is the sum of the killed heat evolution and the contribution
 \int_0^tF_b(s)K_{j(b,k)}(t-s,z_{b,k},y)\,ds.
 \]
 The killed heat semigroup is sub-Markov and symmetric on each layer, so
-\(\|\rho_t^{(0)}\|_\infty\le\|\rho_0\|_\infty\). Combining (5.67) and (5.69), and using
+\(\|\rho_t^{(0)}\|_\infty\le\|\rho_0\|_\infty\). Combining (5.64) and (5.66), and using
 \[
 \int_0^t\frac{ds}{\sqrt{s(t-s)}}=\pi,
 \]
@@ -1876,7 +1876,7 @@ gives the frozen-configuration density estimate
 \le M_{\epsilon,T}^{\rm sp}\|\rho_0\|_{L^\infty(dx)},
 \qquad 0<t\le T.
 }
-\tag{5.70}
+\tag{5.64}
 \]
 Here \(S^\dagger\) is the forward action on densities with respect to Lebesgue measure. We take \(M_{\epsilon,T}^{\rm sp}\ge1\) and choose it uniformly over the finite set of configurations.
 
@@ -1886,7 +1886,7 @@ We next include the finite-state phase process. Let \(\Sigma\) be its state spac
 \pi_{\max}=\max_{\sigma\in\Sigma}\pi_\sigma,\qquad
 q_*=\max_\sigma\sum_{\sigma'\ne\sigma}q_{\sigma\sigma'}.
 \]
-Condition on a phase path with \(n\) jumps on \([0,t]\). The spatial forward evolution is a composition of \(n+1\) frozen-configuration density operators. By (5.70), its \(L^\infty(dx)\) norm is at most
+Condition on a phase path with \(n\) jumps on \([0,t]\). The spatial forward evolution is a composition of \(n+1\) frozen-configuration density operators. By (5.67), its \(L^\infty(dx)\) norm is at most
 \((M_{\epsilon,T}^{\rm sp})^{n+1}\). The number of phase jumps is stochastically dominated by a Poisson random variable with mean \(q_*t\). More explicitly, for a density vector \(h=(h_\sigma)\) relative to \(dx\otimes\pi\),
 \[
 (\mathcal P_t^{\epsilon,\dagger}h)_{\sigma'}(y)
@@ -1905,7 +1905,7 @@ C_\pi M_{\epsilon,T}^{\rm sp}
 \exp\!\left[q_*t(M_{\epsilon,T}^{\rm sp}-1)\right]
 \|h\|_{L^\infty(dx\otimes\pi)},
 }
-\tag{5.71}
+\tag{5.65}
 \]
 where one may take \(C_\pi=S\pi_{\max}/\pi_{\min}\). In particular, for the unit density,
 \[
@@ -1915,7 +1915,7 @@ where one may take \(C_\pi=S\pi_{\max}/\pi_{\min}\). In particular, for the unit
 C_{\epsilon,T}^{\rm ph}
 =C_\pi M_{\epsilon,T}^{\rm sp}
 e^{q_*T(M_{\epsilon,T}^{\rm sp}-1)}.
-\tag{5.72}
+\tag{5.66}
 \]
 
 **Theorem 5.11 (Unweighted finite-phase \(L^2\) generation).**
@@ -1930,7 +1930,7 @@ For every \(T<\infty\),
 \|\mathcal P_t^\epsilon\|_{\mathcal H_{\rm u}\to\mathcal H_{\rm u}}
 \le\sqrt{C_{\epsilon,T}^{\rm ph}}.
 }
-\tag{5.73}
+\tag{5.67}
 \]
 Its generator is exactly the unweighted boundary-value operator \(\mathcal A_\epsilon^{\rm u}\) of Section 5.1, with the edgewise-\(H^2\) domain and the finite-offset interface rows stated there.
 
@@ -1941,7 +1941,7 @@ For bounded \(f\), the Markov property and Jensen's inequality give
 \le \mathcal P_t^\epsilon|f|^2.
 \]
 Let
-\(\rho_t^\epsilon=\mathcal P_t^{\epsilon,\dagger}\mathbf1\) be the density of the forward image of \(dx\otimes\pi\). Then (5.72) yields
+\(\rho_t^\epsilon=\mathcal P_t^{\epsilon,\dagger}\mathbf1\) be the density of the forward image of \(dx\otimes\pi\). Then (5.69) yields
 \[
 \begin{aligned}
 \|\mathcal P_t^\epsilon f\|_{\mathcal H_{\rm u}}^2
@@ -1971,7 +1971,7 @@ M_\epsilon=\max\{1,\sqrt{C_{\epsilon,1}^{\rm ph}}\},
 \qquad
 \omega_\epsilon=\log M_\epsilon.
 \]
-The semigroup property and (5.73) imply
+The semigroup property and (5.70) imply
 \[
 \|\mathcal P_t^\epsilon\|
 \le M_\epsilon e^{\omega_\epsilon t}.
@@ -1984,7 +1984,7 @@ If \(\mathcal B_\epsilon^{\rm u}\) denotes its generator, then
 \frac{M_\epsilon}{(\lambda-\omega_\epsilon)^n},
 \qquad \lambda>\omega_\epsilon,\quad n\ge1.
 }
-\tag{5.74}
+\tag{5.68}
 \]
 This is the Hille--Yosida power-resolvent estimate [6].
 
@@ -1995,9 +1995,9 @@ Choose \(\lambda>\max\{\omega_\epsilon,0\}\). For bounded data, the resolvent of
 \qquad
 D(\mathcal B_\epsilon^{\rm u})=D(\mathcal A_\epsilon^{\rm u}).
 \]
-This identifies the generator domain with the edgewise-\(H^2\) boundary-value domain of Section 5.1. The smooth boundary-compatible class \(\mathscr D_\epsilon^{\rm u}\) from (5.65) is therefore a core for the unweighted \(C_0\) generator. \(\square\)
+This identifies the generator domain with the edgewise-\(H^2\) boundary-value domain of Section 5.1. The smooth boundary-compatible class \(\mathscr D_\epsilon^{\rm u}\) from (5.62) is therefore a core for the unweighted \(C_0\) generator. \(\square\)
 
-The constants in (5.70)--(5.74) are for fixed \(\epsilon>0\); the return-kernel estimate uses the positive restart distance and is not asserted uniformly as \(\epsilon\downarrow0\). The uniform first-resolvent estimate and strong resolvent limit as \(\epsilon\downarrow0\) remain those of Theorem 5.1. The present theorem supplies the \(C_0\)-generation and Hille--Yosida power bounds for each finite offset.
+The constants in (5.67)--(5.71) are for fixed \(\epsilon>0\); the return-kernel estimate uses the positive restart distance and is not asserted uniformly as \(\epsilon\downarrow0\). The uniform first-resolvent estimate and strong resolvent limit as \(\epsilon\downarrow0\) remain those of Theorem 5.1. The present theorem supplies the \(C_0\)-generation and Hille--Yosida power bounds for each finite offset.
 
 The construction is a finite-vertex extension of the Feller--Wentzell diffusion-with-jumps framework on metric graphs; see Bonaccorsi, Colantoni, D’Ovidio, and Pagnini [8]. The new estimate here is the forward-density bound obtained from the finite renewal system for boundary fluxes, which transfers the Markov evolution to the unweighted Lebesgue \(L^2\) space. Section 5.8 then uses the finite-dimensional boundary matrix to obtain a uniform sectorial resolvent estimate and compact-time strong semigroup convergence on the unweighted finite-phase space.
 
@@ -2038,7 +2038,7 @@ and its boundary-matrix entry is exactly
 M_\epsilon(s)=1-\phi_s(L-\epsilon)
 =\frac{2\sinh(k(L-\epsilon/2))\sinh(k\epsilon/2)}
 {\cosh(kL)}.
-\tag{5.75a}
+\tag{5.69a}
 \]
 Thus \(M_\epsilon(s)\sim \epsilon sL/D\) at low frequency, \(M_\epsilon(s)\sim\epsilon\sqrt{s/D}\) when \(L^{-2}D\ll |s|\ll D\epsilon^{-2}\), and \(M_\epsilon(s)\) is bounded away from zero when \(|s|\gtrsim D\epsilon^{-2}\). For a single open interface with reflecting outer endpoints at distances \(L_-\) and \(L_+\), the exact scalar entry is
 \[
@@ -2093,7 +2093,7 @@ p_{1,-}\eta_1+p_{1,+}d_2&-p_{1,+}q_2\\
 -p_{2,-}q_2&p_{2,-}d_2+p_{2,+}\eta_3
 \end{pmatrix},
 \quad (v_1,v_2).
-\tag{5.75e}
+\tag{5.69e}
 \]
 These are the complete boundary matrices for \(N=2\), including both the side-specific closed-state rows and the diffusion-weighted open-state rows. The diagonal symmetrizers for the four configurations, in the same vertex orders, are
 \[
@@ -2104,7 +2104,7 @@ CO&(1,p_{2,-},1)&2\\
 OC&(1,p_{1,+},1)&2\\
 OO&(p_{2,-},p_{1,+})&1
 \end{array}
-\tag{5.75f}
+\tag{5.69f}
 \]
 The kernel dimensions equal the number of connected components of the corresponding boundary-vertex forest. For the full configuration, define the boundary-vertex set
 \[
@@ -2128,14 +2128,14 @@ where
 d_e=1-\frac{\sinh(k_e(\ell_e-\epsilon))}{\sinh(k_e\ell_e)},
 \qquad
 q_e=\frac{\sinh(k_e\epsilon)}{\sinh(k_e\ell_e)}.
-\tag{5.75b}
+\tag{5.69b}
 \]
 If the other endpoint is reflecting, the edge solution is
 \(u_e(x)=c_v\cosh(k_e(\ell_e-x))/\cosh(k_e\ell_e)\), and its contribution is
 \[
 \omega_{v,e}d_e^{N}c_v,\qquad
 d_e^{N}=1-\frac{\cosh(k_e(\ell_e-\epsilon))}{\cosh(k_e\ell_e)}.
-\tag{5.75c}
+\tag{5.69c}
 \]
 These formulas give every entry of the boundary matrix. In particular,
 \[
@@ -2144,7 +2144,7 @@ M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g},
 (L_{\mathbf g}c)_v
 =\sum_{\substack{e=(v,w)\\w\in\mathcal V_{\mathbf g}}}
 \frac{\omega_{v,e}}{\ell_e}(c_v-c_w).
-\tag{5.75d}
+\tag{5.69d}
 \]
 The graph of boundary vertices is a forest because the physical medium is one-dimensional. Hence there are positive weights \(\mu_v\), unique up to one factor on each connected component, such that
 \(\mu_v\omega_{v,e}=\mu_w\omega_{w,e}\) on every internal edge. In the weighted inner product with weights \(\mu_v\), \(L_{\mathbf g}\) is self-adjoint and nonnegative, with kernel consisting of vectors constant on each connected component.
@@ -2158,7 +2158,7 @@ For \(u_0=(s-A_{\mathbf g,0})^{-1}f\), the open continuity rows already hold. Th
 \|A_{\mathbf g,0}(s-A_{\mathbf g,0})^{-1}\|
 &\le C_\theta.
 \end{aligned}
-\tag{5.75g}
+\tag{5.69g}
 \]
 The last estimate and the edgewise equation
 \(D_j u_{0,j}''=su_{0,j}-f_j\) imply
@@ -2177,7 +2177,7 @@ with the analogous right-side estimate. Consequently,
 \[
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
 \le C_\theta\epsilon^{3/2}.
-\tag{5.75h}
+\tag{5.69h}
 \]
 For the complementary high-frequency estimate, the one-dimensional trace inequality on each fixed edge gives
 \[
@@ -2189,7 +2189,7 @@ The quadratic form of \(-A_{\mathbf g,0}\) is
 \(\sum_jD_j\|v_j'\|_{L^2(I_j)}^2\), so
 \(\|v'\|_{L^2(\bigsqcup I_j)}
 \le D_{\min}^{-1/2}\|(-A_{\mathbf g,0})^{1/2}v\|_2\).
-Applying the trace inequality to \(v=(s-A_{\mathbf g,0})^{-1}f\) and using the first two bounds in (5.75g) yields
+Applying the trace inequality to \(v=(s-A_{\mathbf g,0})^{-1}f\) and using the first two bounds in (5.72g) yields
 \[
 \sup_{x\in\overline I_j}
 \|\delta_x(s-A_{\mathbf g,0})^{-1}\|_{L^2\to\mathbb C}
@@ -2202,7 +2202,7 @@ Since each row of \(B_{\mathbf g,\epsilon}\) is a fixed finite linear combinatio
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
 \le C_\theta\min\{\epsilon^{3/2},|s|^{-3/4}\}.
 }
-\tag{5.75}
+\tag{5.69}
 \]
 The homogeneous boundary Poisson operator has a complementary high-frequency estimate. On an edge \(e=(v,w)\) of length \(\ell_e\), its homogeneous solution is
 \[
@@ -2233,7 +2233,7 @@ For bounded \(|s|\le s_*\), the edge solutions and their \(s=0\) limits are unif
 |s|^{-1/4},& |s|\ge s_*.
 \end{cases}
 }
-\tag{5.76}
+\tag{5.70}
 \]
 
 **Lemma 5.12 (Boundary-matrix scaling).**
@@ -2247,14 +2247,14 @@ For every \(0<\theta<\pi/2\), there are \(\epsilon_0>0\), \(C_\theta<\infty\), a
 (\epsilon\sqrt{|s|})^{-1},&s_*\le |s|\le D_{\max}\epsilon^{-2},\\
 1,&|s|\ge D_{\max}\epsilon^{-2},
 \end{cases}
-\tag{5.77}
+\tag{5.71}
 \]
 where \(D_{\max}=\max_jD_j\), and \(s_*\) is chosen large enough for the high-frequency edge-transfer estimates.
 
 **Proof.**
 The principal roots satisfy \(\operatorname{Re}k_e\ge c_\theta|k_e|\) throughout \(\Sigma_{\pi-\theta}\). We divide the proof into low, compact, and high frequencies.
 
-At \(s=0\), (5.75d) gives \(M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g}\). The diagonal symmetrizer \(\mu\) constructed above makes \(L_{\mathbf g}\) self-adjoint and nonnegative. Its kernel consists of constants on the connected components of the boundary-vertex forest.
+At \(s=0\), (5.72d) gives \(M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g}\). The diagonal symmetrizer \(\mu\) constructed above makes \(L_{\mathbf g}\) self-adjoint and nonnegative. Its kernel consists of constants on the connected components of the boundary-vertex forest.
 
 The low-frequency expansions of the exact edge factors are
 \[
@@ -2288,7 +2288,7 @@ An edge ending at a reflecting outer endpoint contributes the positive diagonal 
 C_{e,\epsilon}^{N}
 =\omega_{v,e}\frac{\ell_e-\epsilon/2}{D_e}.
 \]
-The exact Taylor expansions of (5.75b)--(5.75c) therefore give
+The exact Taylor expansions of (5.72b)--(5.72c) therefore give
 \[
 \boxed{
 \frac1\epsilon M_{\mathbf g,\epsilon}(s)
@@ -2343,7 +2343,7 @@ uniformly in \(\epsilon\). The \(O(|s|^2)\) remainder is a relative \(O(|s|)\) p
 \qquad 0<|s|\le s_0.
 }
 \]
-This is the first line of (5.77), now obtained from positivity of the full finite-\(\epsilon\) capacity matrix rather than only its compression to the Laplacian kernel.
+This is the first line of (5.74), now obtained from positivity of the full finite-\(\epsilon\) capacity matrix rather than only its compression to the Laplacian kernel.
 
 On the compact annulus \(s_0\le |s|\le s_*\), the matrices
 \(\epsilon^{-1}M_{\mathbf g,\epsilon}(s)\) converge uniformly as \(\epsilon\downarrow0\) to the zero-offset boundary derivative matrix \(N_{\mathbf g}(s)\). If \(N_{\mathbf g}(s)c=0\), then \(\Phi_{\mathbf g}(s)c\) satisfies the zero-offset Neumann conditions at closed interfaces and the zero-offset flux-matching condition at open interfaces. It is therefore an eigenfunction of the self-adjoint nonpositive operator \(A_{\mathbf g,0}\) with eigenvalue \(s\), which is impossible for \(s\in\Sigma_{\pi-\theta}\). Thus \(N_{\mathbf g}(s)\) is invertible on the compact annulus. There are finitely many configurations, so compactness gives
@@ -2411,9 +2411,9 @@ The resolvent correction is exact:
 -\Phi_{\mathbf g}(s)M_{\mathbf g,\epsilon}(s)^{-1}
 B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}.
 }
-\tag{5.78}
+\tag{5.72}
 \]
-Combining (5.75)--(5.77) gives the explicit estimates
+Combining (5.72)--(5.74) gives the explicit estimates
 \[
 \left\|\Phi M^{-1}BR_0(s)\right\|
 \le C_\theta
@@ -2434,7 +2434,7 @@ s\in\Sigma_{\pi-\theta}}}
 |s|\,\|(s-A_{\mathbf g,\epsilon})^{-1}\|_{L^2(dx)\to L^2(dx)}
 \le C_\theta.
 }
-\tag{5.79}
+\tag{5.73}
 \]
 
 **Theorem 5.13 (Uniform sectoriality and unweighted semigroup convergence).**
@@ -2443,7 +2443,7 @@ For fixed finite \(N\), positive layer widths and diffusivities, and \(0<\epsilo
 \sup_{\mathbf g}\sup_{0<\epsilon\le\epsilon_0}
 \sup_{t\ge0}\|e^{tA_{\mathbf g,\epsilon}}\|
 \le M_\theta
-\tag{5.80}
+\tag{5.74}
 \]
 for a constant independent of \(\epsilon\).
 
@@ -2462,7 +2462,7 @@ Since \(Q\) is bounded and independent of \(\epsilon\), the bounded perturbation
 \|e^{t\mathcal A_\epsilon}\|_{\mathcal H_{\rm ph}\to\mathcal H_{\rm ph}}
 \le M_\theta e^{M_\theta\|Q\|T}.
 }
-\tag{5.81}
+\tag{5.75}
 \]
 Together with the strong resolvent convergence (5.5), the Trotter--Kato theorem yields
 \[
@@ -2472,16 +2472,16 @@ Together with the strong resolvent convergence (5.5), the Trotter--Kato theorem 
 \longrightarrow0
 \quad\text{for every }f\in\mathcal H_{\rm ph}.
 }
-\tag{5.82}
+\tag{5.76}
 \]
 
-The key cancellation is visible in (5.78): the boundary matrix inverse grows as the offset shrinks, while the boundary residual of the zero-offset resolvent vanishes at the matching rate. The three frequency regimes in Lemma 5.12 control this product uniformly. The result is a uniform semigroup bound and compact-time strong semigroup convergence on the original unweighted Hilbert space.
+The key cancellation is visible in (5.75): the boundary matrix inverse grows as the offset shrinks, while the boundary residual of the zero-offset resolvent vanishes at the matching rate. The three frequency regimes in Lemma 5.12 control this product uniformly. The result is a uniform semigroup bound and compact-time strong semigroup convergence on the original unweighted Hilbert space.
 
 The use of sectorial methods for non-local Wentzell boundary operators on \(L^2\)-spaces is developed in Kunze, Mui, and Ploß [9]. The present boundary conditions are finite atomic restart evaluations; their uniform offset estimate is obtained here from the explicit finite-dimensional boundary matrix rather than from a bounded integral-kernel perturbation.
 
 ### 5.9 Explicit \(N=2\) matrices and independent configuration audit
 
-The four configuration matrices and their diagonal symmetrizers have already been derived from the general edge assembly in Section 5.8, equations (5.72e) and (5.72f). We use those expressions here to record the zero-frequency graph-Laplacian limit and the compressed capacity coefficients for the independent two-interface audit.
+The four configuration matrices and their diagonal symmetrizers have already been derived from the general edge assembly in Section 5.8, equations (5.69e) and (5.69f). We use those expressions here to record the zero-frequency graph-Laplacian limit and the compressed capacity coefficients for the independent two-interface audit.
 
 At zero frequency,
 \[
@@ -2515,11 +2515,11 @@ OO&
 p_{2,-}\dfrac{L_2}{2D_2}
 +p_{2,+}\dfrac{L_3}{D_3}\right).
 \end{array}
-\tag{5.88}
+\tag{5.77}
 \]
 Every entry is strictly positive. Since the capacity coefficient is symmetric in the \(\mu_g\)-weighted inner product, its compression to the kernel is positive definite. This verifies the low-frequency nondegeneracy required in Lemma 5.12 for all four two-interface configurations.
 
-An independent implementation assembles the matrices both edge by edge and in the explicit forms (5.83)--(5.86). For the fixed test input
+An independent implementation assembles the matrices edge by edge and compares them with the four configuration formulas in Section 5.8. For the fixed test input
 \[
 (L_1,L_2,L_3)=(0.73,0.91,0.68),\quad
 (D_1,D_2,D_3)=(0.42,1.35,2.10),\quad
@@ -2899,7 +2899,7 @@ The numerical checks give:
 - Direct-FV refinement from four to eight cells per layer changes the curves by at most \(0.1329\%\) and \(0.1002\%\).
 - The complex-\(s\) source residuals are below \(2.5\times10^{-13}\), and the full gate-resolvent mass-identity residuals are below \(4.3\times10^{-13}\).
 
-The age-grid refinement is reported separately. Increasing from four to six bins per gate state for N=2 and from two to three for N=3 changes the stationary-initial curves by at most \(1.56\%\) and \(1.41\%\), respectively. Across all deterministic initial gate configurations, the maximum changes are \(3.23\%\) and \(3.32\%\). An additional N=2 check at \(t=1\) gives a \(1.007\%\) change in the stationary-initial profile between six and eight age bins per state. We also refined N=3 from three to four age bins per gate state at \(t=(0.1,0.5,1,4,12)\), using the same finite offset \(\epsilon/\ell=0.01\) and Talbot degree 16 for both age grids. The stationary-initial Renewal curves change by \(1.4486\%,0.6265\%,0.5037\%,0.0870\%,5.61\times10^{-5}\%\), respectively. The maximum over the eight deterministic initial gate configurations is \(1.5986\%,3.3743\%,2.9808\%,0.2316\%,1.00\times10^{-4}\%\). Direct FV with four spatial cells per layer reproduces the same age-grid trend. Talbot degree-12/16 differences are below \(2.2\times10^{-8}\), the degree-16 mass error is below \(2.4\times10^{-11}\), and the direct-FV mass error is \(8.1\times10^{-14}\). Thus the four-bin refinement confirms the transient profiles and quantifies the remaining early-time age-discretization sensitivity. The N=3 age-grid refinement is summarized in Figure 10.
+The age-grid refinement is reported separately. Increasing from four to six bins per gate state for N=2 and from two to three for N=3 changes the stationary-initial curves by at most \(1.56\%\) and \(1.41\%\), respectively. Across all deterministic initial gate configurations, the maximum changes are \(3.23\%\) and \(3.32\%\). An additional N=2 check at \(t=1\) gives a \(1.007\%\) change in the stationary-initial profile between six and eight age bins per state. We also refined N=3 from three to four age bins per gate state at \(t=(0.1,0.5,1,4,12)\), using the same finite offset \(\epsilon/\ell=0.01\) and Talbot degree 16 for both age grids. The stationary-initial Renewal curves change by \(1.4486\%,0.6265\%,0.5037\%,0.0870\%,5.58\times10^{-5}\%\), respectively. The maximum over the eight deterministic initial gate configurations is \(1.5986\%,3.3743\%,2.9808\%,0.2316\%,1.00\times10^{-4}\%\). Direct FV with four spatial cells per layer reproduces the same age-grid trend. Talbot degree-12/16 differences are below \(2.2\times10^{-8}\), the degree-16 mass error is below \(2.4\times10^{-11}\), and the direct-FV mass error is \(8.1\times10^{-14}\). Thus the four-bin refinement confirms the transient profiles and quantifies the remaining early-time age-discretization sensitivity. The N=3 age-grid refinement is summarized in Figure 10.
 
 A targeted third-offset check tests the first-order error law for the same time-domain observable at \(t=1\). For each \(N\), all three offsets use the same stationary product initial age law, the same initial particle position \(x_0=0.31\ell\), the primary age discretization, and Talbot degree 16. The resulting stationary-initial layer-occupation vectors are:
 
@@ -2912,7 +2912,7 @@ A targeted third-offset check tests the first-order error law for the same time-
 | 3 | 0.005 | (0.385195575, 0.285887769, 0.194730921, 0.134185735) |
 | 3 | 0.0025 | (0.385009620, 0.286082569, 0.194834734, 0.134073077) |
 
-Let \(\Delta_{01}=P(0.01)-P(0.005)\) and \(\Delta_{12}=P(0.005)-P(0.0025)\). The successive full-vector difference ratios are 2.0102 (N=2) and 2.0108 (N=3); the corresponding deepest-layer scalar ratios are 2.0118 and 2.0099. The Richardson estimates from the two adjacent offset pairs differ by \(5.69\times10^{-6}\) and \(6.31\times10^{-6}\) in relative Euclidean norm. The maximum probability-mass errors over all initial gate configurations are \(8.34\times10^{-12}\) and \(2.17\times10^{-11}\). These values verify first-order offset convergence for the selected time, initial age law, and layer-occupation observable.
+Let \(\Delta_{01}=P(0.01)-P(0.005)\) and \(\Delta_{12}=P(0.005)-P(0.0025)\). The successive full-vector difference ratios are 2.0102 (N=2) and 2.0108 (N=3); the corresponding deepest-layer scalar ratios are 2.0118 and 2.0099. The Richardson estimates from the two adjacent offset pairs differ by \(5.66\times10^{-6}\) and \(6.31\times10^{-6}\) in relative Euclidean norm. The maximum probability-mass errors over all initial gate configurations are \(8.34\times10^{-12}\) and \(2.17\times10^{-11}\). These values verify first-order offset convergence for the selected time, initial age law, and layer-occupation observable.
 
 At \(t=12\), a second offset extrapolation using \(\epsilon/\ell=0.005\) and \(0.0025\) gives
 \[
@@ -2979,7 +2979,7 @@ The plotting data files are:
 
 The Renewal construction separates spatial propagation from gate-state evolution. Its central reduction is the replacement of spatially distributed unknowns by two restart/source functions per interface. For finite \(N\), the source system couples only neighboring interfaces and is block tridiagonal after pairing the two source points at each interface.
 
-The central contribution is the finite-\(N\) Renewal reduction itself. Its key mechanism is the common-random-time propagation of the full collection of gate states and ages during each layer crossing; this produces an exact \(2N\)-source system with nearest-neighbour interface coupling. The matched-mean exponential control is a secondary physical application of this construction. For the tested all-closed, age-zero N=3 initialization, the continuous-clock calculation gives lower deepest-layer occupation at the early sampled times and higher occupation at the later sampled times, with a maximum sampled difference of +3.019 percentage points at \(t=2\). In the tested models, the spatial-age unknown count is reduced by factors of six for \(N=2\) and \(5.33\) for \(N=3\). The reported Renewal--FV probe discrepancy decreases approximately linearly across the sampled offsets. The measured runtime depends on the timing protocol and implementation. The corrected N=2 run shows no speedup. For N=3, the corrected direct comparison shows no speedup at the smaller age dimension and a 2.07x speedup at the larger one; a separate Block Thomas benchmark reports 1.81--2.29x.
+The central contribution is the finite-\(N\) Renewal reduction itself. Its key mechanism is the common-random-time propagation of the full collection of gate states and ages during each layer crossing; this produces an exact \(2N\)-source system with nearest-neighbour interface coupling. The matched-mean exponential control is a secondary physical application of this construction. For the tested all-closed, age-zero N=3 initialization, the continuous-clock calculation gives lower deepest-layer occupation at the early sampled times and higher occupation at the later sampled times, with a maximum sampled difference of +3.019 percentage points at \(t=2\). In the tested models, the spatial-age unknown count is reduced by factors of six for \(N=2\) and \(5.29\) for \(N=3\). The reported Renewal--FV probe discrepancy decreases approximately linearly across the sampled offsets. The measured runtime depends on the timing protocol and implementation. The corrected N=2 run shows no speedup. For N=3, the corrected direct comparison shows no speedup at the smaller age dimension and a 2.07x speedup at the larger one; a separate Block Thomas benchmark reports 1.81--2.29x.
 
 Talbot inversion of the layer-integrated resolvent yields the time-domain layer occupations at eight sampled times. The zero-offset Richardson estimates agree with direct space-age FV evolution to within \(0.0812\%\) for N=2 and \(0.0502\%\) for N=3. The eight N=3 initial gate configurations exhibit distinct early-time penetration profiles and approach the width-proportional equilibrium. The tested age-grid refinements change stationary-initial curves by at most \(1.56\%\) for N=2 (four to six bins) and \(1.45\%\) for N=3 (three to four bins); the corresponding deterministic-initial changes reach \(3.23\%\) and \(3.37\%\). For the N=3 three-to-four-bin refinement, the maximum deterministic-initial change falls to \(0.232\%\) by \(t=4\) and below \(10^{-4}\%\) by \(t=12\), quantifying the concentration of age-discretization sensitivity in the early transient.
 
@@ -2993,7 +2993,7 @@ The first-exit construction is the principal result of this work. It resolves th
 
 The operator analysis establishes two distinct levels of results. For finite-phase-type gates, we prove a uniform Hilbert-resolvent estimate for the finite-offset generators, strong resolvent convergence on the entire Hilbert space, and operator-norm resolvent convergence at rate \(O(\sqrt{\epsilon})\) uniformly on compact subsets of the right half-plane. For continuous-age Weibull gates, we establish the stationary-age invariant measure and the \(L^2\)-contractivity of the joint age semigroup. The zero-offset joint process preserves the product measure \(dx\,\Pi_N\), so its equilibrium particle density is uniform in space and the equilibrium occupation of layer \(j\) is \(\ell_j/L_{\rm tot}\). The finite-offset interlaced semigroup and resolvent now converge strongly to the zero-offset realization after unitary identification of the invariant Hilbert spaces. For continuous-age Weibull shapes \(k_{r,g}\ge1\), the full zero-offset generator domain is characterized by the no-switch tensor-product generator plus the reset-gain operator, and the algebraic spatial-age sum is a core. The finite-offset Markov realization has the corresponding core in its invariant Hilbert space. For finite-phase gates, the unweighted and invariant-space resolvents are connected by a bounded dense identity embedding, while their unitary identification yields a distinct singular operator. For each fixed finite offset, the unweighted boundary-value operator has a smooth generator core and generates a positive \(C_0\) semigroup on \(L^2(dx\otimes\pi)\). The boundary-matrix sectorial estimate gives a uniform semigroup bound and compact-time strong semigroup convergence to the zero-offset finite-phase process.
 
-The numerical examples demonstrate the spatial reduction and the layer-resolved transport predictions in two- and three-interface Weibull media. Compared with direct space-age finite-volume discretization, the Renewal formulation reduces the tested spatial-age unknown counts by factors of \(6\) and \(5.33\). The stacked full-probe relative Frobenius discrepancies are below \(0.7\%\), while the computed layer-integrated occupation resolvents agree with direct FV to within \(0.38\%\). The layer sums satisfy \(\sum_j\widehat P_j(s)=1/s\) to within \(10^{-12}\). Runtime depends on the implementation and resolution: the corrected two-interface benchmark shows no speed advantage, while the three-interface Block Thomas benchmark is faster at the higher tested age resolution.
+The numerical examples demonstrate the spatial reduction and the layer-resolved transport predictions in two- and three-interface Weibull media. Compared with direct space-age finite-volume discretization, the Renewal formulation reduces the tested spatial-age unknown counts by factors of \(6\) and \(5.29\). The stacked full-probe relative Frobenius discrepancies are below \(0.7\%\), while the computed layer-integrated occupation resolvents agree with direct FV to within \(0.38\%\). The layer sums satisfy \(\sum_j\widehat P_j(s)=1/s\) to within \(10^{-12}\). Runtime depends on the implementation and resolution: the corrected two-interface benchmark shows no speed advantage, while the three-interface Block Thomas benchmark is faster at the higher tested age resolution.
 
 The Talbot time-domain reconstruction makes the gate-history dependence explicit. For the sampled N=2 and N=3 Weibull models, first-order Richardson estimates of the zero-offset Renewal trajectories agree with direct space-age FV to within \(0.0812\%\) and \(0.0502\%\). The third-offset check at \(t=1\) gives successive full-vector difference ratios of 2.0102 and 2.0108, and deepest-layer ratios of 2.0118 and 2.0099. The initial gate configuration changes the early-time probability transferred into deeper layers. The separate matched-mean continuous-clock benchmark gives a deepest-layer occupation contrast of -0.580, +0.414, and +3.019 percentage points at \(t=0.5,1,2\), respectively. Age-grid refinement and spatial-grid refinement remain separately quantified.
 
