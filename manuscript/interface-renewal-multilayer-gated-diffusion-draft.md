@@ -2169,7 +2169,11 @@ For the complementary high-frequency estimate, the one-dimensional trace inequal
 \|v'\|_{L^2(I_j)}+\|v\|_{L^2(I_j)}^2\bigr),
 \qquad x\in\overline I_j.
 \]
-Applying this to \(v=(s-A_{\mathbf g,0})^{-1}f\) and using the first two bounds in (5.75a) yields
+The quadratic form of \(-A_{\mathbf g,0}\) is
+\(\sum_jD_j\|v_j'\|_{L^2(I_j)}^2\), so
+\(\|v'\|_{L^2(\bigsqcup I_j)}
+\le D_{\min}^{-1/2}\|(-A_{\mathbf g,0})^{1/2}v\|_2\).
+Applying the trace inequality to \(v=(s-A_{\mathbf g,0})^{-1}f\) and using the first two bounds in (5.75g) yields
 \[
 \sup_{x\in\overline I_j}
 \|\delta_x(s-A_{\mathbf g,0})^{-1}\|_{L^2\to\mathbb C}
