@@ -20,12 +20,12 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE_COMMIT = "3b4f8f28a907f88097268adfa046e70df6981f54"
-SOURCE_BRANCH = "revision/related-work-and-final-cleanup-20261211"
+SOURCE_COMMIT = "f3f27dc7335acb62e0b90fc5625e24db96afbe4b"
+SOURCE_BRANCH = "revision/diffusivity-weighted-restart-interpretation-20261211"
 SOURCE_PATH = "manuscript/interface-renewal-multilayer-gated-diffusion-draft.md"
-SOURCE_BLOB_SHA1 = "d35b9d5f7e2fc86688794e8b3cb13123484ee526"
+SOURCE_BLOB_SHA1 = "435407737254dcb7157c911768feacec9fdc0b30"
 PREVIOUS_R2_SHA256 = "ceca1438da3654c0ea9613dec1a4c1f41d81aff9bccc80900bdd6d45ad8fbddf"
-PACKAGE_NAME = "interface-renewal-submission-package-20261211-r5.zip"
+PACKAGE_NAME = "interface-renewal-submission-package-20261211-r6.zip"
 
 MANUSCRIPT_METADATA = {
     "authors": [
