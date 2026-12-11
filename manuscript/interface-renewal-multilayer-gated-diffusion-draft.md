@@ -57,7 +57,7 @@ The N=2 and N=3 Weibull calculations validate the layer-resolved observables aga
 
 The interface reduction concerns the spatial degrees of freedom. It replaces the spatially distributed unknowns in the layer interiors by two source functions per interface, while retaining the full joint gate-state and age-state space. Physically, the resolvent records how the probability of finding the particle in each layer depends on the initial particle position and on the initial gate states and ages. The first-hit kernel weighs the distribution of Brownian travel times against the probability that each gate has changed state during that same travel interval. Thus the relative sizes of the layer diffusion times and gate residence times determine the gate configuration sampled at successive interface encounters. In particular, the finite-state gate factor \(2^N\) remains. The reduction therefore provides a structured way to calculate transport through a serial collection of dynamic barriers without discretizing the full spatial interior for every gate-age state.
 
-The remainder of the paper is organized as follows. Section 2 specifies the layered transport model and the gate-dependent restart rules. Section 3 derives the general-\(N\) first-exit Renewal equations and proves their fixed-offset well-posedness. Section 4 develops the finite-state matrix representation and its interface-local structure. Section 5 presents the Hilbert-space framework, including the finite-phase resolvent theorem, the continuous-age interlaced semigroups, the finite-offset strong-limit theorem, the common-core characterization of the joint generator, the relation between the weighted and unweighted finite-offset realizations, and the Hille--Yosida generation theorem on unweighted \(L^2(dx\otimes\pi)\). Section 5.8 proves uniform sectoriality and compact-time strong semigroup convergence on the unweighted finite-phase Hilbert space. Section 5.9 gives the four explicit \(N=2\) boundary matrices and records their independent finite-dimensional verification. Section 6 describes the numerical implementation and compares the two- and three-interface Weibull models with direct space-age finite-volume calculations.
+The paper is organized as follows. Section 2 specifies the layered transport model and gate-dependent restart rules. Section 3 derives the general-\(N\) first-exit Renewal equations and proves fixed-offset well-posedness; Section 4 develops the finite-state matrix representation. Section 5 establishes the finite-phase resolvent, continuous-age common-core, and unweighted sectoriality results. Section 5.9 reports the independent \(N=2\) matrix verification, with the explicit matrices and full audit in Supplementary Note S1. Section 6 presents the numerical implementation and the two- and three-interface Weibull applications; Supplementary Notes S2 and S3 contain the detailed time-domain validation and extended benchmark records. Section 7 combines discussion and conclusions.
 
 ## 2. Model and notation
 
@@ -2060,65 +2060,9 @@ p_-\left[1-\frac{\cosh(k_-(L_--\epsilon))}{\cosh(k_-L_-)}\right]
 \qquad k_\pm=\sqrt{s/D_\pm}.
 \]
 
-**The four \(N=2\) configurations.** Put
-\[
-\eta_j=1-\frac{\cosh(k_j(\ell_j-\epsilon))}{\cosh(k_j\ell_j)}
-\quad (j=1,3),\qquad
-d_2=1-\frac{\sinh(k_2(\ell_2-\epsilon))}{\sinh(k_2\ell_2)},
-\quad
-q_2=\frac{\sinh(k_2\epsilon)}{\sinh(k_2\ell_2)}.
-\]
-With the vertex orders displayed below, direct substitution of the four projected boundary rows in Section 5.1 gives
-\[
-\mathsf M_{CC}=
-\begin{pmatrix}
-\eta_1&0&0&0\\
-0&d_2&-q_2&0\\
-0&-q_2&d_2&0\\
-0&0&0&\eta_3
-\end{pmatrix},
-\quad (v_{1,-},v_{1,+},v_{2,-},v_{2,+}),
-\]
-\[
-\mathsf M_{CO}=
-\begin{pmatrix}
-\eta_1&0&0\\
-0&d_2&-q_2\\
-0&-p_{2,-}q_2&p_{2,-}d_2+p_{2,+}\eta_3
-\end{pmatrix},
-\quad (v_{1,-},v_{1,+},v_2),
-\]
-\[
-\mathsf M_{OC}=
-\begin{pmatrix}
-p_{1,-}\eta_1+p_{1,+}d_2&-p_{1,+}q_2&0\\
--q_2&d_2&0\\
-0&0&\eta_3
-\end{pmatrix},
-\quad (v_1,v_{2,-},v_{2,+}),
-\]
-and
-\[
-\mathsf M_{OO}=
-\begin{pmatrix}
-p_{1,-}\eta_1+p_{1,+}d_2&-p_{1,+}q_2\\
--p_{2,-}q_2&p_{2,-}d_2+p_{2,+}\eta_3
-\end{pmatrix},
-\quad (v_1,v_2).
-\tag{5.72b}
-\]
-These are the complete boundary matrices for \(N=2\), including both the side-specific closed-state rows and the diffusion-weighted open-state rows. The diagonal symmetrizers for the four configurations, in the same vertex orders, are
-\[
-\begin{array}{c|c|c}
-\mathbf g&\mu&\dim\ker L_{\mathbf g}\\ \hline
-CC&(1,1,1,1)&3\\
-CO&(1,p_{2,-},1)&2\\
-OC&(1,p_{1,+},1)&2\\
-OO&(p_{2,-},p_{1,+})&1
-\end{array}
-\tag{5.72c}
-\]
-The kernel dimensions equal the number of connected components of the corresponding boundary-vertex forest. For the full configuration, define the boundary-vertex set
+**Explicit \(N=2\) matrices.** The four configuration matrices and their diagonal symmetrizers are collected in Supplementary Note S1. The following edgewise assembly gives the general-\(N\) form used in the sectorial estimate.
+
+For the full configuration, define the boundary-vertex set
 \[
 \mathcal V_{\mathbf g}
 =\{v_{r,-},v_{r,+}:g_r=C\}\cup\{v_r:g_r=O\}.
@@ -2140,14 +2084,14 @@ where
 d_e=1-\frac{\sinh(k_e(\ell_e-\epsilon))}{\sinh(k_e\ell_e)},
 \qquad
 q_e=\frac{\sinh(k_e\epsilon)}{\sinh(k_e\ell_e)}.
-\tag{5.72d}
+\tag{5.72b}
 \]
 If the other endpoint is reflecting, the edge solution is
 \(u_e(x)=c_v\cosh(k_e(\ell_e-x))/\cosh(k_e\ell_e)\), and its contribution is
 \[
 \omega_{v,e}d_e^{N}c_v,\qquad
 d_e^{N}=1-\frac{\cosh(k_e(\ell_e-\epsilon))}{\cosh(k_e\ell_e)}.
-\tag{5.72e}
+\tag{5.72c}
 \]
 These formulas give every entry of the boundary matrix. In particular,
 \[
@@ -2156,7 +2100,7 @@ M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g},
 (L_{\mathbf g}c)_v
 =\sum_{\substack{e=(v,w)\\w\in\mathcal V_{\mathbf g}}}
 \frac{\omega_{v,e}}{\ell_e}(c_v-c_w).
-\tag{5.72f}
+\tag{5.72d}
 \]
 The graph of boundary vertices is a forest because the physical medium is one-dimensional. Hence there are positive weights \(\mu_v\), unique up to one factor on each connected component, such that
 \(\mu_v\omega_{v,e}=\mu_w\omega_{w,e}\) on every internal edge. In the weighted inner product with weights \(\mu_v\), \(L_{\mathbf g}\) is self-adjoint and nonnegative, with kernel consisting of vectors constant on each connected component.
@@ -2170,7 +2114,7 @@ For \(u_0=(s-A_{\mathbf g,0})^{-1}f\), the open continuity rows already hold. Th
 \|A_{\mathbf g,0}(s-A_{\mathbf g,0})^{-1}\|
 &\le C_\theta.
 \end{aligned}
-\tag{5.72g}
+\tag{5.72e}
 \]
 The last estimate and the edgewise equation
 \(D_j u_{0,j}''=su_{0,j}-f_j\) imply
@@ -2189,7 +2133,7 @@ with the analogous right-side estimate. Consequently,
 \[
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
 \le C_\theta\epsilon^{3/2}.
-\tag{5.72h}
+\tag{5.72f}
 \]
 For the complementary high-frequency estimate, the one-dimensional trace inequality on each fixed edge gives
 \[
@@ -2201,7 +2145,7 @@ The quadratic form of \(-A_{\mathbf g,0}\) is
 \(\sum_jD_j\|v_j'\|_{L^2(I_j)}^2\), so
 \(\|v'\|_{L^2(\bigsqcup I_j)}
 \le D_{\min}^{-1/2}\|(-A_{\mathbf g,0})^{1/2}v\|_2\).
-Applying the trace inequality to \(v=(s-A_{\mathbf g,0})^{-1}f\) and using the first two bounds in (5.72g) yields
+Applying the trace inequality to \(v=(s-A_{\mathbf g,0})^{-1}f\) and using the first two bounds in (5.72e) yields
 \[
 \sup_{x\in\overline I_j}
 \|\delta_x(s-A_{\mathbf g,0})^{-1}\|_{L^2\to\mathbb C}
@@ -2214,7 +2158,7 @@ Since each row of \(B_{\mathbf g,\epsilon}\) is a fixed finite linear combinatio
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
 \le C_\theta\min\{\epsilon^{3/2},|s|^{-3/4}\}.
 }
-\tag{5.72}
+\tag{5.72g}
 \]
 The homogeneous boundary Poisson operator has a complementary high-frequency estimate. On an edge \(e=(v,w)\) of length \(\ell_e\), its homogeneous solution is
 \[
@@ -2266,7 +2210,7 @@ where \(D_{\max}=\max_jD_j\), and \(s_*\) is chosen large enough for the high-fr
 **Proof.**
 The principal roots satisfy \(\operatorname{Re}k_e\ge c_\theta|k_e|\) throughout \(\Sigma_{\pi-\theta}\). We divide the proof into low, compact, and high frequencies.
 
-At \(s=0\), (5.72f) gives \(M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g}\). The diagonal symmetrizer \(\mu\) constructed above makes \(L_{\mathbf g}\) self-adjoint and nonnegative. Its kernel consists of constants on the connected components of the boundary-vertex forest.
+At \(s=0\), (5.72d) gives \(M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g}\). The diagonal symmetrizer \(\mu\) constructed above makes \(L_{\mathbf g}\) self-adjoint and nonnegative. Its kernel consists of constants on the connected components of the boundary-vertex forest.
 
 The low-frequency expansions of the exact edge factors are
 \[
@@ -2300,7 +2244,7 @@ An edge ending at a reflecting outer endpoint contributes the positive diagonal 
 C_{e,\epsilon}^{N}
 =\omega_{v,e}\frac{\ell_e-\epsilon/2}{D_e}.
 \]
-The exact Taylor expansions of (5.72d)--(5.72e) therefore give
+The exact Taylor expansions of (5.72b)--(5.72c) therefore give
 \[
 \boxed{
 \frac1\epsilon M_{\mathbf g,\epsilon}(s)
@@ -2425,7 +2369,7 @@ B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}.
 }
 \tag{5.75}
 \]
-Combining (5.72)--(5.74) gives the explicit estimates
+Combining (5.72g)--(5.74) gives the explicit estimates
 \[
 \left\|\Phi M^{-1}BR_0(s)\right\|
 \le C_\theta
@@ -2491,55 +2435,9 @@ The key cancellation is visible in (5.75): the boundary matrix inverse grows as 
 
 The use of sectorial methods for non-local Wentzell boundary operators on \(L^2\)-spaces is developed in Kunze, Mui, and Ploß [9]. The present boundary conditions are finite atomic restart evaluations; their uniform offset estimate is obtained here from the explicit finite-dimensional boundary matrix rather than from a bounded integral-kernel perturbation.
 
-### 5.9 Explicit \(N=2\) matrices and independent configuration audit
+### 5.9 Independent \(N=2\) matrix verification
 
-The four configuration matrices and their diagonal symmetrizers have already been derived from the general edge assembly in Section 5.8, equations (5.72b) and (5.72c). We use those expressions here to record the zero-frequency graph-Laplacian limit and the compressed capacity coefficients for the independent two-interface audit.
-
-At zero frequency,
-\[
-d_2(0)=q_2(0)=\frac{\epsilon}{L_2},
-\qquad n_1(0)=n_3(0)=0.
-\]
-Thus the four matrices reduce to the corresponding weighted graph Laplacians multiplied by \(\epsilon\). The kernel dimensions are \(3,2,2,1\), respectively: each connected component contributes one constant mode.
-
-For completeness, the compression of the first frequency coefficient to the componentwise-constant kernel is strictly positive. Its vertex row sums are
-\[
-\begin{array}{c|c}
-\text{configuration}&\text{capacity row sums}\\ \hline
-CC&
-\left(\dfrac{L_1}{D_1},
-\dfrac{L_2}{2D_2},
-\dfrac{L_2}{2D_2},
-\dfrac{L_3}{D_3}\right)\\[2mm]
-CO&
-\left(\dfrac{L_1}{D_1},
-\dfrac{L_2}{2D_2},
-p_{2,-}\dfrac{L_2}{2D_2}
-+p_{2,+}\dfrac{L_3}{D_3}\right)\\[2mm]
-OC&
-\left(p_{1,-}\dfrac{L_1}{D_1}
-+p_{1,+}\dfrac{L_2}{2D_2},
-\dfrac{L_2}{2D_2},
-\dfrac{L_3}{D_3}\right)\\[2mm]
-OO&
-\left(p_{1,-}\dfrac{L_1}{D_1}
-+p_{1,+}\dfrac{L_2}{2D_2},
-p_{2,-}\dfrac{L_2}{2D_2}
-+p_{2,+}\dfrac{L_3}{D_3}\right).
-\end{array}
-\tag{5.80}
-\]
-Every entry is strictly positive. Since the capacity coefficient is symmetric in the \(\mu_g\)-weighted inner product, its compression to the kernel is positive definite. This verifies the low-frequency nondegeneracy required in Lemma 5.12 for all four two-interface configurations.
-
-An independent implementation assembles the matrices edge by edge and compares them with the four configuration formulas in Section 5.8. For the fixed test input
-\[
-(L_1,L_2,L_3)=(0.73,0.91,0.68),\quad
-(D_1,D_2,D_3)=(0.42,1.35,2.10),\quad
-\epsilon=0.013,
-\]
-the two assemblies agree exactly at all seven sampled complex frequencies. The weighted symmetry errors are below \(2.3\times10^{-16}\), and the smallest limiting capacity eigenvalue is \(0.1123456790\). The independent script also checks 700 sector-frequency matrices and 1680 high-frequency row tests; all sampled tests pass. These finite-dimensional checks validate the explicit assembly and its numerical conditioning for the declared test set. The general sectorial theorem continues to rest on the analytic estimates of Section 5.8.
-
-The source, fixed inputs, native results, and execution environment for this independent matrix check are included in the versioned reproducibility materials. This operator-matrix verification is separate from the N=2 Weibull transport benchmark in Section 6.2.
+The explicit \(N=2\) boundary matrices and diagonal symmetrizers, together with the independent edge-by-edge implementation, are documented in Supplementary Note S1. The implementation reproduces the explicit assembly at all seven sampled complex frequencies. The weighted-symmetry errors are below \(2.3\times10^{-16}\), the smallest limiting capacity eigenvalue is \(0.1123456790\), and all 700 sector-frequency matrices and 1680 high-frequency row tests pass. The audit is separate from the \(N=2\) Weibull transport benchmark in Section 6.2.
 
 ## 6. Numerical implementation and Weibull applications
 
@@ -2569,7 +2467,7 @@ Both methods use the same upwind age generator. The Renewal source equations are
 
 ### 6.2 Two-interface Weibull model
 
-The N=2 benchmark uses
+The \(N=2\) benchmark uses
 \[
 (k_C,\tau_C)=(1.5,0.8),\qquad
 (k_O,\tau_O)=(1.8,1.1),
@@ -2578,37 +2476,22 @@ with three equal-width diffusion layers
 \[
 (D_1,D_2,D_3)=(0.7,1.2,0.5),\qquad \ell=\frac13,
 \]
-so the total interval has unit length and the restart offset is \(\epsilon=0.01\ell\) in the main comparison.
-The Laplace parameter is \(s=0.7\), the age cutoff is 11, and each layer has eight spatial FV cells. Four and six age bins per physical gate state give \(M_a=64\) and \(144\).
+unit total length, and restart offset \(\epsilon=0.01\ell\). The Laplace parameter is \(s=0.7\), the age cutoff is 11, and each layer has eight spatial FV cells. Four and six age bins per physical gate state give \(M_a=64\) and \(144\).
 
-| Age bins per gate state | \(M_a\) | Direct FV unknowns | Renewal source unknowns | Reduction |
-|---:|---:|---:|---:|---:|
-| 4 | 64 | 1,536 | 256 | 6.00x |
-| 6 | 144 | 3,456 | 576 | 6.00x |
-
-The corrected N=2 driver defines a stacked-probe relative Frobenius discrepancy
+At both age resolutions, the Renewal formulation reduces the spatial-age unknown count by a factor of \(6.00\) relative to direct FV (Figure 2). The stacked-probe relative Frobenius discrepancy is
 \[
 E_{\rm stack}(\epsilon)=
 \frac{\left(\sum_{x\in\mathcal P}\|R_{\rm Ren}(x;\epsilon)-R_{\rm FV}(x)\|_F^2\right)^{1/2}}
 {\left(\sum_{x\in\mathcal P}\|R_{\rm FV}(x)\|_F^2\right)^{1/2}},
 \tag{6.4}
 \]
-where \(\mathcal P\) contains one observation point in each of the three diffusion layers. The age-state columns are all included. At \(\epsilon/\ell=0.01\), this discrepancy is \(0.6321\%\) and \(0.6297\%\) for four and six age bins per physical gate state. The maximum over the three probes of the corresponding gate-configuration age-marginal relative error is \(0.7219\%\) and \(0.7269\%\). The maximum source-system residual is \(2.96\times10^{-13}\), and the minimum sampled Renewal entry is positive.
+where \(\mathcal P\) contains one observation point in each layer and all joint gate-age columns are included. At \(\epsilon/\ell=0.01\), this error is \(0.6321\%\) and \(0.6297\%\) for four and six age bins, respectively. The maximum source-system residual is \(2.96\times10^{-13}\), and all sampled Renewal entries are positive. Across the tested offsets, the empirical slopes lie between 1.03 and 1.05 (full scan in Supplementary Note S3).
 
-The offset-dependent Renewal--FV probe discrepancy is:
-
-| \(\epsilon/\ell\) | Full-probe error, 4 bins | Full-probe error, 6 bins |
-|---:|---:|---:|
-| 0.04 | 2.6543% | 2.6462% |
-| 0.02 | 1.2964% | 1.2921% |
-| 0.01 | 0.6321% | 0.6297% |
-| 0.005 | 0.3051% | 0.3038% |
-
-The empirical slopes of the reported Renewal--FV probe discrepancy across adjacent offset values are 1.03--1.05. For the corrected six-bin timing, the three-run median is 0.33498 s for direct FV and 0.34948 s for Renewal, so this N=2 implementation does not show a runtime advantage. The sixfold structural reduction and the wall-clock timing are distinct results.
+For the six-bin calculation, the three-run median times are \(0.33498\,{\rm s}\) for direct FV and \(0.34948\,{\rm s}\) for Renewal. This corrected \(N=2\) implementation shows no runtime advantage; the sixfold structural reduction and wall-clock timing are distinct results. Full unknown counts and offset-scan data are tabulated in Supplementary Note S3.
 
 ### 6.3 Three-interface Weibull model
 
-The N=3 benchmark uses three independent alternating Weibull gates with
+The \(N=3\) benchmark uses three independent alternating Weibull gates with
 \[
 k_C=1.4,\quad k_O=1.8,\quad
 \tau_C=0.8,\quad\tau_O=1.05,
@@ -2617,77 +2500,22 @@ and four equal-width diffusion layers
 \[
 (D_1,D_2,D_3,D_4)=(0.7,1.2,0.5,1.0),\qquad \ell=\frac14,
 \]
-with unit total length and main-comparison offset \(\epsilon=0.01\ell\).
-The Laplace parameter is \(s=0.8\), the age cutoff is 8.4, and each layer has eight spatial FV cells. Two and three age bins per physical gate state give \(M_a=64\) and \(216\).
+unit total length, and restart offset \(\epsilon=0.01\ell\). The Laplace parameter is \(s=0.8\), the age cutoff is 8.4, and each layer has eight spatial FV cells. Two and three age bins per physical gate state give \(M_a=64\) and \(216\).
 
-| Age bins per gate state | \(M_a\) | Direct FV unknowns | Renewal source unknowns | Reduction |
-|---:|---:|---:|---:|---:|
-| 2 | 64 | 2,048 | 384 | 5.33x |
-| 3 | 216 | 6,912 | 1,296 | 5.33x |
-
-For the N=3 Weibull benchmark, the relative resolvent discrepancy is computed from the four-probe arrays
+The spatial-age unknown count is reduced by a factor of \(5.33\) (Figure 2). The four-probe relative resolvent discrepancy is
 \[
-\mathcal R_{\rm Ren}=\bigl(R_{\rm Ren}(x_0),\ldots,R_{\rm Ren}(x_3)\bigr),
-\qquad
-\mathcal R_{\rm FV}=\bigl(R_{\rm FV}(x_0),\ldots,R_{\rm FV}(x_3)\bigr),
-\]
-using
-\[
-\boxed{
 E_{\rm rel}(\epsilon)
 =\frac{\|\mathcal R_{\rm Ren}(\epsilon)-\mathcal R_{\rm FV}\|_F}
-{\|\mathcal R_{\rm FV}\|_F}.
-}
+{\|\mathcal R_{\rm FV}\|_F},
 \tag{6.4a}
 \]
-The Frobenius norm includes all four observation probes and every joint gate-age matrix entry. The probe locations are \(x_j=(j+0.69)\ell\), \(j=0,1,2,3\), with \(\ell=1/4\); the initial particle position is \(x_{\rm init}=0.31\ell\). Thus this is a stacked full-resolvent relative error, not an age-marginal error or an operator-norm estimate. The N=3 source uses the probe-dependent right-hand side \(B_i(x)=G_j(x,y_i)\), one common source-matrix factorization, and a separate reconstruction at each probe.
+where \(\mathcal R_{\rm Ren}\) and \(\mathcal R_{\rm FV}\) stack the four probe matrices and all joint gate-age entries. The probes are \(x_j=(j+0.69)\ell\), \(j=0,1,2,3\), and the initial particle position is \(x_{\rm init}=0.31\ell\). At \(\epsilon/\ell=0.01\), the discrepancy is \(0.6708945\%\) and \(0.6699350\%\) for two and three age bins, respectively. The maximum source-system residual is \(1.87\times10^{-13}\), and all sampled Renewal entries are positive. The offset-scan slopes lie between 1.03 and 1.05 (full scan in Supplementary Note S3).
 
-At \(\epsilon/\ell=0.01\), this metric is \(0.6708945\%\) and \(0.6699350\%\) for two and three age bins per physical gate state. The maximum source-system residual is \(1.87\times10^{-13}\), and all sampled Renewal entries are positive. The numerical inputs and executed source are included in the versioned reproducibility materials.
-
-The offset-dependent Renewal--FV probe discrepancy is:
-
-| \(\epsilon/\ell\) | Full-probe error, 2 bins | Full-probe error, 3 bins |
-|---:|---:|---:|
-| 0.04 | 2.8161% | 2.8105% |
-| 0.02 | 1.3750% | 1.3724% |
-| 0.01 | 0.6709% | 0.6699% |
-| 0.005 | 0.3240% | 0.3238% |
-
-The empirical slopes of the reported Renewal--FV probe discrepancy across adjacent offset values are 1.03--1.05.
-
-Pairing the two source points at each interface gives a block-tridiagonal system. The Block Thomas solution agrees with dense LU to within \(2.6\times10^{-14}\), with maximum linear residual \(1.85\times10^{-13}\).
-
-The corrected Renewal--FV comparison run records the following three-run medians:
-
-| Age bins per gate state | Direct FV median | Renewal median | FV/Renewal |
-|---:|---:|---:|---:|
-| 2 | 0.12044 s | 0.19622 s | 0.614 |
-| 3 | 1.52077 s | 0.73367 s | 2.073 |
-
-A separate Block Thomas implementation benchmark, with its own three-run timing record, reports:
-
-| Age bins per gate state | Direct FV median in Block Thomas run | Renewal + Block Thomas median | FV/Renewal |
-|---:|---:|---:|---:|
-| 2 | 0.07651 s | 0.04231 s | 1.808 |
-| 3 | 0.86010 s | 0.37531 s | 2.292 |
-
-The two timing tables are distinct benchmark records, not a single matched run series. Both show the expected resolution dependence: at the smaller age dimension the Renewal implementation may be slower, while at the larger dimension the block implementation is faster. We therefore report the structural unknown-count reduction as the formulation-level result and treat runtime as implementation- and protocol-dependent. The three timing protocols are displayed separately in Figure 4.
+Pairing the two source points at each interface gives a block-tridiagonal system. The Block Thomas solution agrees with dense LU to within \(2.6\times10^{-14}\), with maximum linear residual \(1.85\times10^{-13}\). Two timing protocols are retained separately: the corrected Renewal–FV benchmark gives FV/Renewal ratios \(0.614\) and \(2.073\) at age dimensions 64 and 216, while the independent Block Thomas benchmark gives \(1.808\) and \(2.292\). At the largest tested age dimension, the latter corresponds to a \(2.29\)-fold reduction in median runtime. Exact medians and both timing records are given in Supplementary Note S3 and Figure 4.
 
 ### 6.4 Summary and interpretation
 
-| Quantity | N=2 | N=3 |
-|---|---:|---:|
-| Diffusion layers | 3 | 4 |
-| Spatial cells per layer | 8 | 8 |
-| Renewal source points | 4 | 6 |
-| Spatial-age unknown reduction | 6.00x | 5.33x |
-| Full-probe error at \(\epsilon/\ell=0.01\) | 0.630% | 0.670% |
-| Empirical offset-scan slope | 1.03--1.05 | 1.03--1.05 |
-| Runtime result | No speedup in corrected N=2 run | N=3 timing is protocol-dependent; separate Block Thomas run reaches 2.29x |
-
-The two models provide complementary evidence. N=2 isolates the basic two-interface construction. N=3 demonstrates the same formulation with three independent non-exponential gates and a measured end-to-end speed advantage for the interface-paired Block Thomas implementation. The finite-offset Renewal--FV discrepancy scans for both models are shown in Figure 3. The operator-norm estimate in Theorem 5.1 is $O(\sqrt{\epsilon})$, whereas the empirical slopes in Table 6.4 are measured for selected stacked probe observables. These are different error quantities: the theorem controls the worst-case action on the full Hilbert space, while the numerical scan samples a fixed finite set of smooth resolvent probes. The observed first-order slope therefore characterizes these observables and does not change the general operator-norm rate.
-
-The calculations retain the full joint gate-state and age-state dimensions. Their purpose is to validate the interface Renewal reduction in non-Markovian multilayer diffusion, not to claim removal of the exponential gate-configuration factor.
+The \(N=2\) and \(N=3\) calculations give spatial-age unknown-count reductions of \(6.00\) and \(5.33\), with full-probe Renewal–FV discrepancies of \(0.630\%\) and \(0.670\%\) at \(\epsilon/\ell=0.01\). The sampled offset scans have empirical slopes between 1.03 and 1.05. The corrected \(N=2\) timing shows no speedup; the \(N=3\) Block Thomas implementation reaches a factor of \(2.29\) at the larger tested age dimension. The operator-norm estimate in Theorem 5.1 is \(O(\sqrt{\epsilon})\), while the selected finite-probe observables exhibit first-order offset slopes.
 
 ### 6.5 Physical interpretation of the Weibull benchmarks
 
@@ -2850,90 +2678,11 @@ The derived gate statistics and interface restart baselines are archived in \`fi
 
 ### 6.5.2 Time-domain layer occupation
 
-We reconstruct the time-dependent layer occupation probabilities by numerically inverting the complex-\(s\) layer-integrated Renewal resolvent with the fixed Talbot contour [10--12]. The primary inversion degree is 16; degree 12 is used at representative times as an independent contour-order check. After age discretization, the one-gate age generator is a finite matrix; its computed spectrum lies in the closed left half-plane, and the joint age spectrum is obtained by Kronecker sums. The fixed Talbot contour is accepted node by node: at every quadrature node the block interface source system must be solvable, its relative linear residual must be below \(10^{-10}\), and the contracted gate-age mass identity must be below \(10^{-10}\). For the shortest and longest sampled times, the largest node-wise source residuals are \(2.16\times10^{-13}\) (N=2) and \(3.69\times10^{-13}\) (N=3); the corresponding mass-identity residuals are \(7.17\times10^{-13}\) and \(2.63\times10^{-12}\). The degree-12/16 comparison tests quadrature-order stability on the accepted discretized contour. Nodewise solvability, the relative residual, and the contracted gate-age mass identity are the operational acceptance checks for the finite age discretization. The node coordinates and residual records are retained in \`reproducibility_minimal/results/talbot_contour_node_checks.json\`. The time series is evaluated at
-\[
-t\in\{0.1,0.25,0.5,1,2,4,8,12\}.
-\]
-For each model, the stationary product distribution of the discretized Weibull gate-age generators is used as the primary initial age law. All deterministic gate configurations with every gate age in its first age bin are also evaluated.
+We reconstruct the time-dependent layer occupations by inverting the complex-\(s\) layer-integrated Renewal resolvent with the fixed Talbot contour. The primary inversion degree is 16; degree 12 provides an independent contour-order check. At each contour node, the source system is required to be solvable, its relative residual below \(10^{-10}\), and the contracted gate-age mass identity below \(10^{-10}\). The stationary product distribution of the discretized Weibull gate-age generators is the primary initial age law, and the time series is evaluated at \(t\in\{0.1,0.25,0.5,1,2,4,8,12\}\). Finite-offset curves at \(\epsilon/\ell=0.01\) and \(0.005\) are combined by first-order Richardson extrapolation. Direct finite-volume evolution uses the sparse joint spatial-age generator, four and eight spatial cells per layer, and the same upwind age generator.
 
-The finite-offset values at \(\epsilon/\ell=0.01\) and \(0.005\) are both computed with Talbot degree 16. The reported zero-offset curves are first-order Richardson numerical estimates based on
-\[
-P_j^{(0)}(t)\simeq 2P_j(t;\epsilon/\ell=0.005)-P_j(t;\epsilon/\ell=0.01).
-\]
-Their first-order offset dependence is checked independently at \(t=1\) using the same stationary initial age law and the third offset \(\epsilon/\ell=0.0025\), as reported below.
-An independent direct finite-volume evolution is obtained from the sparse joint spatial-age generator using \(\exp(tA)\) via \`scipy.sparse.linalg.expm_multiply\`. Four and eight spatial cells per layer are used for the spatial refinement check; the Renewal and FV calculations share the same upwind Weibull age generator.
+The degree-12/16 trajectory differences are below \(1.7\times10^{-8}\). The maximum Richardson-curve mass errors are \(3.71\times10^{-11}\) for \(N=2\) and \(2.95\times10^{-11}\) for \(N=3\); direct-FV mass errors are \(6.18\times10^{-13}\) and \(2.69\times10^{-12}\). The maximum Richardson-extrapolated Renewal–FV curve differences are \(0.0812\%\) and \(0.0502\%\), while four-to-eight-cell FV refinement changes the curves by at most \(0.1329\%\) and \(0.1002\%\). Age-grid refinement changes the stationary-initial curves by at most \(1.56\%\) and \(1.41\%\), and the maximum changes across deterministic initial gate configurations are \(3.23\%\) and \(3.32\%\). Figures 8–10 show the transient trajectories, initial-configuration dependence, and \(N=3\) age-grid refinement.
 
-For the stationary product initial age law, the Richardson-extrapolated layer occupations are:
-
-| \(t\) | N=2: \((P_1,P_2,P_3)\) | N=3: \((P_1,P_2,P_3,P_4)\) |
-|---:|---|---|
-| 0.1 | (0.746676, 0.214176, 0.039149) | (0.719137, 0.221651, 0.052012, 0.007200) |
-| 0.25 | (0.624307, 0.269550, 0.106143) | (0.614862, 0.257126, 0.096314, 0.031698) |
-| 0.5 | (0.522701, 0.303231, 0.174068) | (0.506564, 0.282108, 0.141912, 0.069415) |
-| 1 | (0.417149, 0.327436, 0.255416) | (0.384822, 0.286279, 0.194940, 0.133959) |
-| 2 | (0.350403, 0.333412, 0.316185) | (0.292191, 0.266135, 0.233861, 0.207813) |
-| 4 | (0.334081, 0.333356, 0.332563) | (0.254732, 0.251959, 0.248247, 0.245062) |
-| 8 | (0.333333, 0.333337, 0.333330) | (0.250060, 0.250028, 0.249979, 0.249933) |
-| 12 | (0.333331, 0.333337, 0.333331) | (0.249998, 0.250003, 0.250002, 0.249997) |
-
-The stationary-initial time-domain trajectories and direct-FV comparisons are shown in Figure 8.
-
-For N=2, the original deterministic initial gate state \((O,C)\), with both ages in their first bins, gives
-\[
-\begin{aligned}
-P(0.5)&=(0.457690,0.379926,0.162384),\\
-P(2)&=(0.347652,0.334214,0.318134),\\
-P(4)&=(0.333978,0.333354,0.332667).
-\end{aligned}
-\]
-For N=3, the all-closed and all-open initial configurations give
-\[
-P_{CCC}(0.5)=(0.635148,0.250938,0.086898,0.027016),
-\]
-\[
-P_{OOO}(0.5)=(0.350713,0.284232,0.210593,0.154462).
-\]
-At \(t=4\), these profiles are
-\[
-P_{CCC}(4)=(0.256568,0.252713,0.247563,0.243155),
-\]
-\[
-P_{OOO}(4)=(0.252163,0.250900,0.249200,0.247736).
-\]
-The complete eight-configuration profiles at \(t=0.5\) and \(4\) are shown in Fig. 9. The early-time layer distribution retains a clear dependence on the initial gate configuration; the profiles approach the common width-proportional equilibrium as the gate-age process evolves.
-
-The numerical checks give:
-- Maximum relative Talbot degree-12/16 difference: \(1.58\times10^{-8}\) for N=2 and \(1.69\times10^{-8}\) for N=3.
-- Maximum Richardson-curve mass errors: \(3.71\times10^{-11}\) and \(2.95\times10^{-11}\).
-- All reconstructed Renewal layer occupations are positive.
-- Direct-FV mass errors: \(6.18\times10^{-13}\) and \(2.69\times10^{-12}\).
-- Maximum Richardson-extrapolated Renewal versus direct FV(8 cells/layer) relative curve differences: \(0.0812\%\) and \(0.0502\%\).
-- Direct-FV refinement from four to eight cells per layer changes the curves by at most \(0.1329\%\) and \(0.1002\%\).
-- The complex-\(s\) source residuals are below \(2.5\times10^{-13}\), and the full gate-resolvent mass-identity residuals are below \(4.3\times10^{-13}\).
-
-The age-grid refinement is reported separately. Increasing from four to six bins per gate state for N=2 and from two to three for N=3 changes the stationary-initial curves by at most \(1.56\%\) and \(1.41\%\), respectively. Across all deterministic initial gate configurations, the maximum changes are \(3.23\%\) and \(3.32\%\). An additional N=2 check at \(t=1\) gives a \(1.007\%\) change in the stationary-initial profile between six and eight age bins per state. We also refined N=3 from three to four age bins per gate state at \(t=(0.1,0.5,1,4,12)\), using the same finite offset \(\epsilon/\ell=0.01\) and Talbot degree 16 for both age grids. The stationary-initial Renewal curves change by \(1.4486\%,0.6265\%,0.5037\%,0.0870\%,5.58\times10^{-5}\%\), respectively. The maximum over the eight deterministic initial gate configurations is \(1.5986\%,3.3743\%,2.9808\%,0.2316\%,1.00\times10^{-4}\%\). Direct FV with four spatial cells per layer reproduces the same age-grid trend. Talbot degree-12/16 differences are below \(2.2\times10^{-8}\), the degree-16 mass error is below \(2.4\times10^{-11}\), and the direct-FV mass error is \(8.1\times10^{-14}\). Thus the four-bin refinement confirms the transient profiles and quantifies the remaining early-time age-discretization sensitivity. The N=3 age-grid refinement is summarized in Figure 10.
-
-A targeted third-offset check tests the first-order error law for the same time-domain observable at \(t=1\). For each \(N\), all three offsets use the same stationary product initial age law, the same initial particle position \(x_0=0.31\ell\), the primary age discretization, and Talbot degree 16. The resulting stationary-initial layer-occupation vectors are:
-
-| \(N\) | \(\epsilon/\ell\) | \(P(t=1)\) |
-|---:|---:|---|
-| 2 | 0.01 | (0.417814236, 0.326365703, 0.255820061) |
-| 2 | 0.005 | (0.417481451, 0.326900768, 0.255617781) |
-| 2 | 0.0025 | (0.417315828, 0.327166937, 0.255517235) |
-| 3 | 0.01 | (0.385569642, 0.285496250, 0.194521945, 0.134412163) |
-| 3 | 0.005 | (0.385195575, 0.285887769, 0.194730921, 0.134185735) |
-| 3 | 0.0025 | (0.385009620, 0.286082569, 0.194834734, 0.134073077) |
-
-Let \(\Delta_{01}=P(0.01)-P(0.005)\) and \(\Delta_{12}=P(0.005)-P(0.0025)\). The successive full-vector difference ratios are 2.0102 (N=2) and 2.0108 (N=3); the corresponding deepest-layer scalar ratios are 2.0118 and 2.0099. The Richardson estimates from the two adjacent offset pairs differ by \(5.66\times10^{-6}\) and \(6.31\times10^{-6}\) in relative Euclidean norm. The maximum probability-mass errors over all initial gate configurations are \(8.34\times10^{-12}\) and \(2.17\times10^{-11}\). These values verify first-order offset convergence for the selected time, initial age law, and layer-occupation observable.
-
-At \(t=12\), a second offset extrapolation using \(\epsilon/\ell=0.005\) and \(0.0025\) gives
-\[
-\begin{aligned}
-N=2:\quad &(0.33333287,0.33333426,0.33333287),\\
-N=3:\quad &(0.25000023,0.25000093,0.25000029,0.24999856).
-\end{aligned}
-\]
-Their distances to the equal-width equilibrium vectors are \(1.14\times10^{-6}\) and \(1.76\times10^{-6}\). The offset-halving difference ratios are 2.010 and 2.011, consistent with first-order finite-offset error.
+A targeted three-offset check at \(t=1\), using \(\epsilon/\ell=0.01,0.005,0.0025\), gives successive full-vector difference ratios of \(2.0102\) for \(N=2\) and \(2.0108\) for \(N=3\). The Richardson estimates from adjacent offset pairs differ by \(5.66\times10^{-6}\) and \(6.31\times10^{-6}\) in relative Euclidean norm. At \(t=12\), the extrapolated profiles lie within \(1.76\times10^{-6}\) of the width-proportional equilibrium. Supplementary Note S2 contains the full time-series table, deterministic initial-state profiles, age-grid refinements, and offset-convergence records.
 
 ### 6.5.3 Isolating non-exponential gate memory: a matched-mean control
 
@@ -2989,21 +2738,15 @@ The plotting data are supplied as machine-readable supplementary files.
 \`figure-data/stationary-gate-physics.json\`,
 \`figure-data/layer-time-domain-curve-data.json\`.
 
-## 7. Discussion
+## 7. Discussion and conclusion
 
-The Renewal formulation separates spatial propagation from gate-state evolution. Its principal reduction is the replacement of spatially distributed unknowns by two directional source functions per interface. For fixed finite $N$, the resulting source system couples only neighbouring interfaces and has a block-tridiagonal structure. The continuous formulation is exact; discretization of the joint gate-age variables remains necessary for non-exponential gates.
+The first-exit Renewal construction gives an exact finite-interface representation for single-particle transport through heterogeneous layers with independently switching gates. A Brownian first-exit time propagates the complete joint gate-state and age process to the same stopping time; pairing two restart sources at each interface yields a \(2N\)-source block-tridiagonal system and layer-occupation transforms.
 
-The operator results establish complementary parts of the framework. The finite-phase model has a uniform Hilbert-resolvent estimate and operator-norm resolvent convergence at rate $O(\sqrt{\epsilon})$ on compact subsets of the right half-plane. The continuous-age Weibull model has a stationary-age invariant measure, an $L^2$-contractive interlaced semigroup, a characterized zero-offset generator domain, and a common core for the spatial-age sum when $k_{r,g}\geq1$. The unweighted finite-phase realization additionally satisfies a uniform sectorial resolvent estimate and compact-time strong semigroup convergence. These results concern distinct operator realizations and are treated separately.
+The analysis establishes complementary operator results: finite-phase Hilbert-resolvent convergence with an \(O(\sqrt{\epsilon})\) operator-norm rate on compact subsets of the right half-plane; the stationary-age invariant measure, zero-offset generator domain, and common-core characterization for continuous-age Weibull gates; and uniform sectoriality with compact-time strong semigroup convergence in the unweighted finite-phase space.
 
-The numerical examples quantify both the spatial reduction and its computational limits. For the tested $N=2$ and $N=3$ systems, the spatial-age unknown counts are reduced by factors of 6 and 5.33, respectively. The stacked full-probe relative Frobenius discrepancies are below 0.7%, and the layer-integrated occupation resolvents agree with direct finite volumes to within 0.38%. The reduction in spatial unknowns does not remove the joint age-state dimension, which grows exponentially with the number of gates and polynomially with the age-bin count. Runtime therefore depends on model size, age resolution, and linear-algebra implementation: the corrected $N=2$ benchmark shows no speed advantage, while the $N=3$ Block Thomas implementation is faster at the higher tested age resolution.
+The \(N=2\) and \(N=3\) computations validate the layer-resolved Renewal observables against direct finite-volume evolution. The matched-mean continuous-clock benchmark shows how residence-time shape changes transient penetration: Weibull gates suppress deepest-layer occupation at early sampled times and enhance it later, with a \(3.02\)-percentage-point difference at \(t=2\).
 
-The matched-mean continuous-clock example isolates a physical effect of residence-time memory. Starting all gates closed at age zero, the Weibull model gives lower deepest-layer occupation at the two early sampled times and higher occupation at the later sampled times than the exponential control with the same mean dwell times. For $k>1$, the Weibull hazard starts at zero and increases with residence age, delaying early gate openings and concentrating more openings at later ages. This provides a mechanism for the early lag and later catch-up observed in this benchmark. The result is specific to the selected initial condition; the present numerical study does not map the full fast- and slow-switching regimes.
-
-## 8. Conclusion
-
-We have developed an exact Renewal representation for single-particle diffusion through a finite sequence of heterogeneous layers separated by independently switching stochastic gates. The common Brownian first-exit time propagates the complete gate-state and age process during each layer crossing. This produces exactly $2N$ directional interface source functions with nearest-neighbour coupling and yields layer-occupation observables from the same source system.
-
-The accompanying operator analysis establishes finite-phase resolvent convergence, the continuous-age generator domain and common-core result, and uniform sectoriality with compact-time semigroup convergence in the unweighted finite-phase realization. Numerical examples for two and three interfaces verify the source formulation against direct finite-volume calculations and demonstrate a transient difference between mean-matched Weibull and exponential gates. The framework provides a mathematical basis for analysing transport through serial dynamic barriers while retaining the residence-time memory of each gate.
+Together, the construction, operator theory, and numerical comparisons provide a unified framework for analysing single-particle transport through serial dynamic barriers while retaining the residence-time memory of each gate.
 
 ## Code and data availability
 
