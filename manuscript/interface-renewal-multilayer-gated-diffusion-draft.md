@@ -654,7 +654,7 @@ The energy identity and phase dissipativity give
 \qquad \sigma=\operatorname{Re}s.
 \tag{5.11}
 \]
-For \(s\in K\), set \(\sigma_K=\inf_{s\in K}\operatorname{Re}s>0\) and \(S_K=\sup_{s\in K}|s|\). Equation (5.10) gives \(Z\le C_K(F+X)\), so the boundary term in (5.11) is bounded by
+For \(s\in K\), set \(\sigma_K=\inf_{s\in K}\operatorname{Re}s>0\). Equation (5.10) gives \(Z\le C_K(F+X)\), so the boundary term in (5.11) is bounded by
 \[
 C_K\sqrt{\epsilon}(X+Y)(F+X)
 =C_K\sqrt{\epsilon}XF
@@ -673,7 +673,12 @@ C_K\sqrt{\epsilon}XY
 &\le \delta Y^2+C_{\delta,K}\epsilon X^2.
 \end{aligned}
 \]
-The remaining pure term \(C_K\sqrt{\epsilon}X^2\) is absorbed directly into \(\sigma_KX^2\) by choosing \(\epsilon\) sufficiently small. The \(C_{\delta,K}\epsilon X^2\) term from the mixed product is absorbed at the same time. Taking \(2\delta<\frac14\min(\sigma_K,1)\) and then fixing \(\epsilon_0(K,N,D,Q)\) leaves positive coefficients on both \(X^2\) and \(Y^2\). The term \(XF\) is then handled by one final Young inequality, yielding
+The remaining pure term \(C_K\sqrt{\epsilon}X^2\) is absorbed directly into \(\sigma_KX^2\) by choosing \(\epsilon\) sufficiently small. The \(C_{\delta,K}\epsilon X^2\) term from the mixed product is absorbed at the same time. Taking \(2\delta<\frac18\min(\sigma_K,1)\) and then fixing \(\epsilon_0(K,N,D,Q)\) leaves, for example,
+\[
+\frac{\sigma_K}{2}X^2+\frac12Y^2
+\le XF+C_K\epsilon F^2.
+\]
+The term \(XF\) is then handled by one final Young inequality, yielding
 \[
 X+Y\le C_{K,N,D,Q}F,
 \qquad 0<\epsilon<\epsilon_0,\quad s\in K.
@@ -2137,7 +2142,7 @@ For \(u_0=(s-A_{\mathbf g,0})^{-1}f\), the open continuity rows already hold. Th
 \|A_{\mathbf g,0}(s-A_{\mathbf g,0})^{-1}\|
 &\le C_\theta.
 \end{aligned}
-\tag{5.75a}
+\tag{5.75g}
 \]
 The last estimate and the edgewise equation
 \(D_j u_{0,j}''=su_{0,j}-f_j\) imply
@@ -2156,7 +2161,7 @@ with the analogous right-side estimate. Consequently,
 \[
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
 \le C_\theta\epsilon^{3/2}.
-\tag{5.75b}
+\tag{5.75h}
 \]
 For the complementary high-frequency estimate, the one-dimensional trace inequality on each fixed edge gives
 \[
