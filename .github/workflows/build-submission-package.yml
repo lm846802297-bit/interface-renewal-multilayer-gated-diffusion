@@ -1,9 +1,9 @@
-name: Build frozen manuscript submission package r7
+name: Build JPA editorial submission package r8
 
 on:
   push:
     branches:
-      - build/submission-package-20261211-r7
+      - build/jpa-submission-package-20261211-r8-final
     paths:
       - scripts/build_submission_package.py
       - .github/workflows/build-submission-package.yml
@@ -40,9 +40,9 @@ jobs:
       - name: Upload final package and standalone manuscript
         uses: actions/upload-artifact@v4
         with:
-          name: interface-renewal-submission-package-20261211-r7-final
+          name: interface-renewal-submission-package-20261211-r8-final-final
           path: |
-            submission/interface-renewal-submission-package-20261211-r7.zip
+            submission/interface-renewal-submission-package-20261211-r8-final.zip
             submission/paper.tex
             submission/paper.pdf
             submission/build-record.json
