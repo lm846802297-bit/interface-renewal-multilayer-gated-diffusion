@@ -2481,7 +2481,7 @@ The use of sectorial methods for non-local Wentzell boundary operators on \(L^2\
 
 ### 5.9 Explicit \(N=2\) matrices and independent configuration audit
 
-The four configuration matrices and their diagonal symmetrizers have already been derived from the general edge assembly in Section 5.8, equations (5.69e) and (5.69f). We use those expressions here to record the zero-frequency graph-Laplacian limit and the compressed capacity coefficients for the independent two-interface audit.
+The four configuration matrices and their diagonal symmetrizers have already been derived from the general edge assembly in Section 5.8, equations (5.72b) and (5.72c). We use those expressions here to record the zero-frequency graph-Laplacian limit and the compressed capacity coefficients for the independent two-interface audit.
 
 At zero frequency,
 \[
