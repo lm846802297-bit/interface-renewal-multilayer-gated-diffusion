@@ -2218,6 +2218,7 @@ For bounded \(|s|\le s_*\), the edge solutions and their \(s=0\) limits are unif
 \end{cases}
 }
 \tag{5.76}
+\]
 
 **Lemma 5.12 (Boundary-matrix scaling).**
 For every \(0<\theta<\pi/2\), there are \(\epsilon_0>0\), \(C_\theta<\infty\), and fixed frequencies \(0<s_0<s_*\), independent of the gate configuration, such that \(M_{\mathbf g,\epsilon}(s)\) is invertible for \(0<\epsilon\le\epsilon_0\), \(s\in\Sigma_{\pi-\theta}\), and
