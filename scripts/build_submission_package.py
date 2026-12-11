@@ -255,7 +255,7 @@ D(\mathcal A_0)=\left\{u:\begin{aligned}
         figure_blocks.append(
             "\\begin{figure}[htbp]\n"
             "\\centering\n"
-            f"\\includegraphics[width=0.92\\textwidth,height=0.43\\textheight,"
+            f"\\includegraphics[width=0.92\\textwidth,height=0.38\\textheight,"
             f"keepaspectratio]{{{image_rel}}}\n"
             f"\\caption{{{caption}}}\n"
             f"\\label{{{label}}}\n"
@@ -385,11 +385,11 @@ def main() -> None:
         f"--metadata=title={title}",
         "--variable=documentclass:article",
         "--variable=papersize:a4",
-        "--variable=fontsize:10pt",
-        "--variable=geometry:margin=0.88in",
+        "--variable=fontsize:12pt",
+        "--variable=geometry:margin=1in",
         "--variable=mainfont:Latin Modern Roman",
         "--variable=monofont:Latin Modern Mono",
-        "--variable=linestretch:1.08",
+        "--variable=linestretch:1.15",
         "--variable=colorlinks:true",
         "--variable=linkcolor:blue",
         "--variable=urlcolor:blue",
