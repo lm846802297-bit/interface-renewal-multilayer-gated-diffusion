@@ -2944,7 +2944,7 @@ The corrected matched-mean control is reproducible from the continuous-clock run
 
 [6] R. Nagel and U. Schlotterbeck, “Basic Results on Semigroups on Banach Spaces,” in R. Nagel (ed.), *One-parameter Semigroups of Positive Operators*, Lecture Notes in Mathematics **1184**, Springer, 1986, pp. 1–24. https://doi.org/10.1007/BFb0074922.
 
-[7] B. Kopytko and R. Shevchuk, “Modeling of the Diffusion Phenomenon in Media with Membranes by Generalized Diffusion Processes,” in *Selected Topics in Contemporary Mathematical Modeling*, 2017, pp. 87–108. https://doi.org/10.17512/STiCMM2017.06.
+[7] B. Kopytko and R. Schevchuk, “Modeling of the Diffusion Phenomenon in Media with Membranes by Generalized Diffusion Processes,” in *Selected Topics in Contemporary Mathematical Modeling*, 2017, pp. 87–108. https://doi.org/10.17512/STiCMM2017.06.
 
 [8] S. Bonaccorsi, F. Colantoni, M. D’Ovidio, and G. Pagnini, “Non-local Boundary Value Problems, stochastic resetting and Brownian motions on graphs,” arXiv:2209.14135v4 [math.PR], 2025. https://doi.org/10.48550/arXiv.2209.14135.
 
