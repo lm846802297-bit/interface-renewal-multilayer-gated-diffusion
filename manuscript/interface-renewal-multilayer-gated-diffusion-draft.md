@@ -812,7 +812,7 @@ For independent alternating Weibull gates, define the state-specific survival fu
 \Psi_{r,g}(a)=\exp[-(a/\tau_{r,g})^{k_{r,g}}],
 \qquad
 \mu_{r,g}=\tau_{r,g}\Gamma(1+1/k_{r,g}).
-\tag{5.16}
+\tag{5.16a}
 \]
 The invariant state-age density of gate \(r\) is
 \[
@@ -1303,7 +1303,15 @@ The product invariant measure and contraction follow by interlacing the \(\nu_\e
 \]
 so the probability of a gate transition in \([0,t]\) is at most \(t\Lambda_N\) under stationary initial ages. The no-transition event and strong continuity of the spatial and age-shift semigroups give the \(C_0\) property on a dense class; contraction extends it to all of \(\mathcal H_\epsilon\). Lumer--Phillips gives maximal dissipativity.
 
-For fixed \(\mathbf g\), Theorem 5.1 with a one-state phase space, \(Q=0\), and stationary weight one gives strong resolvent convergence of \(A_{\mathbf g,\epsilon}\) to \(A_{\mathbf g,0}\) on \(L^2(dx)\). On a dense class of smooth functions supported away from the interfaces, \(\mathscr J_\epsilon^{-1}f\to f\). The probabilistic resolvent agrees with the boundary-value resolvent on bounded data by the Dynkin-formula identification in Theorem 5.1; Proposition 5.9 below extends this to the identity-embedding intertwining on the full unweighted Hilbert space. To control conjugation on the varying resolvent output, use the uniform energy estimate (5.12) from Theorem 5.1 with Q=0: for u_epsilon=(lambda-A_{g,epsilon})^{-1}J_epsilon^{-1}f, both its L2 norm and its piecewise H1 seminorm are uniformly bounded. The one-dimensional Sobolev estimate therefore gives a uniform L-infinity bound on each layer. Since J_epsilon-I is uniformly bounded, differs from a constant O(epsilon) multiplier outside the interface strips, and the strips have total length 2N epsilon, we obtain (J_epsilon-I)u_epsilon -> 0 in L2. Hence the conjugated fixed-configuration resolvents converge on this dense class. The conjugated semigroups are contractions on the common space \(L^2(\nu_0)\); their resolvents are bounded by \(\lambda^{-1}\), so density extends convergence to the whole space. Trotter--Kato gives strong convergence of each conjugated spatial semigroup, locally uniformly on compact time intervals.
+For fixed \(\mathbf g\), Theorem 5.1 with a one-state phase space, \(Q=0\), and stationary weight one gives strong resolvent convergence of \(A_{\mathbf g,\epsilon}\) to \(A_{\mathbf g,0}\) on \(L^2(dx)\). On a dense class of smooth functions supported away from the interfaces, \(\mathscr J_\epsilon^{-1}f\to f\). The probabilistic resolvent agrees with the boundary-value resolvent on bounded data by the Dynkin-formula identification in Theorem 5.1; Proposition 5.9 below extends this to the identity-embedding intertwining on the full unweighted Hilbert space. To control conjugation on the varying resolvent output, use the uniform energy estimate (5.12) from Theorem 5.1 with \(Q=0\). For
+\[
+u_\epsilon=(\lambda-A_{\mathbf g,\epsilon})^{-1}J_\epsilon^{-1}f,
+\]
+both its \(L^2\) norm and its piecewise \(H^1\) seminorm are uniformly bounded. The one-dimensional Sobolev estimate therefore gives a uniform \(L^\infty\) bound on each layer. Since \(J_\epsilon-I\) is uniformly bounded, differs from a constant \(O(\epsilon)\) multiplier outside the interface strips, and the strips have total length \(2N\epsilon\), we obtain
+\[
+\|(J_\epsilon-I)u_\epsilon\|_{L^2}\longrightarrow0.
+\]
+Hence the conjugated fixed-configuration resolvents converge on this dense class. The conjugated semigroups are contractions on the common space \(L^2(\nu_0)\); their resolvents are bounded by \(\lambda^{-1}\), so density extends convergence to the whole space. Trotter--Kato gives strong convergence of each conjugated spatial semigroup, locally uniformly on compact time intervals.
 
 Couple all offsets to the same gate-age path. Almost every path has finitely many gate switches on \([0,t]\), so its spatial propagator is a finite product of the fixed-configuration semigroups. The product therefore converges strongly pathwise. Jensen's inequality and dominated convergence, with dominating function \(4\|F(\cdot,Z_t)\|_{L^2(\nu_0)}^2\), give (5.43); stationarity of \(\Pi_N\) makes the bound integrable. Taking Laplace transforms of the contraction semigroups gives (5.44). \(\square\)
 
@@ -1652,6 +1660,14 @@ I_\epsilon\mathcal A_\epsilon^{\rm u}f
 \]
 Thus the unweighted boundary-value operator is the restriction of the invariant-space generator transported through the identity embedding, with both the state and its generator image required to lie in the embedded unweighted space. This is an intertwining relation, not a bounded similarity.
 
+**Proposition 5.10 (Unitary conjugation of the invariant-space generator).**
+For each fixed \(\epsilon>0\), multiplication by \(m_\epsilon=r_\epsilon^{1/2}\) defines a unitary map
+\(J_\epsilon:\mathcal H_{\epsilon,\rm inv}\to\mathcal H_{\rm u}\).
+The conjugated generator
+\(\widetilde{\mathcal G}_\epsilon=J_\epsilon\mathcal G_{\epsilon,\rm inv}J_\epsilon^{-1}\)
+has full domain \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\). On the image of the classical edgewise-\(H^2\) boundary-value domain, its differential expression and transformed interface traces are given by (5.59)--(5.64).
+
+**Proof.**
 We now compute the distinct unitary conjugation. Set
 \[
 m_\epsilon(x)=r_\epsilon(x)^{1/2},\qquad
@@ -1740,7 +1756,7 @@ V'(b^+)-V'(b^-)
 \]
 The reflecting outer conditions are unchanged because \(m_\epsilon\) is constant near the outer endpoints. At a fixed interface, the closed-state rows are atomic pure-jump Feller--Wentzell conditions on the two separate sides, while the open-state row corresponds to the atomic jump measure \(p_{r,-}\delta_{a_r-\epsilon}+p_{r,+}\delta_{a_r+\epsilon}\) at the glued interface. The one-interface pure-jump Feller--Wentzell case and its semigroup on a boundary-compatible subspace of bounded continuous functions are treated in [7, Sec. 5]. The Hilbert-space intertwining and unitary-conjugation results above identify the corresponding \(L^2\) realizations for the present finite-interface model.
 
-Equations (5.59)--(5.64) give the action and trace conditions of the unitary conjugate on the image of the classical edgewise-\(H^2\) boundary-value domain. The full transformed domain is \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\), obtained by graph closure in the conjugated operator norm. These formulas show why the unitary conjugate is not the unweighted boundary-value operator of Section 5.1: the former has singular drift and potential terms, weighted interface traces, and derivative jumps at the restart points, whereas the latter has the original second-derivative expression and ordinary edgewise-\(H^2\) boundary rows.
+Equations (5.59)--(5.64) give the action and trace conditions of the unitary conjugate on the image of the classical edgewise-\(H^2\) boundary-value domain. The full transformed domain is \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\), obtained by graph closure in the conjugated operator norm. These formulas show why the unitary conjugate is not the unweighted boundary-value operator of Section 5.1: the former has singular drift and potential terms, weighted interface traces, and derivative jumps at the restart points, whereas the latter has the original second-derivative expression and ordinary edgewise-\(H^2\) boundary rows. \\square
 
 Finally, the unweighted boundary-value operator has its own graph core. Let \(\Gamma_\epsilon\) be the finite-dimensional trace map collecting the reflecting outer rows and all projected finite-offset interface rows in Section 5.1. Its domain is
 \[
@@ -2465,73 +2481,7 @@ The use of sectorial methods for non-local Wentzell boundary operators on \(L^2\
 
 ### 5.9 Explicit \(N=2\) matrices and independent configuration audit
 
-We now write the four boundary matrices for two interfaces and three layers. This provides a direct finite-dimensional check of the general edge assembly in Section 5.8.
-
-For layer \(j\), define
-\[
-d_j=1-\frac{\sinh(k_j(L_j-\epsilon))}{\sinh(k_jL_j)},
-\qquad
-q_j=\frac{\sinh(k_j\epsilon)}{\sinh(k_jL_j)},
-\qquad
-n_j=1-\frac{\cosh(k_j(L_j-\epsilon))}{\cosh(k_jL_j)},
-\]
-where \(k_j=\sqrt{s/D_j}\). The outer-edge factor \(n_j\) is the Neumann-endpoint contribution. Let \(p_{r,\pm}\) be the open-interface weights defined in Section 2.
-
-We order the boundary vertices as indicated in each case. For \(CC\), the vertices are \((v_{1,-},v_{1,+},v_{2,-},v_{2,+})\), and
-\[
-M_{CC}(s,\epsilon)=
-\begin{pmatrix}
-n_1&0&0&0\\
-0&d_2&-q_2&0\\
-0&-q_2&d_2&0\\
-0&0&0&n_3
-\end{pmatrix}.
-\tag{5.83}
-\]
-
-For \(CO\), the vertices are \((v_{1,-},v_{1,+},v_2)\), and
-\[
-M_{CO}(s,\epsilon)=
-\begin{pmatrix}
-n_1&0&0\\
-0&d_2&-q_2\\
-0&-p_{2,-}q_2&p_{2,-}d_2+p_{2,+}n_3
-\end{pmatrix}.
-\tag{5.84}
-\]
-
-For \(OC\), the vertices are \((v_1,v_{2,-},v_{2,+})\), and
-\[
-M_{OC}(s,\epsilon)=
-\begin{pmatrix}
-p_{1,-}n_1+p_{1,+}d_2&-p_{1,+}q_2&0\\
--q_2&d_2&0\\
-0&0&n_3
-\end{pmatrix}.
-\tag{5.85}
-\]
-
-For \(OO\), the vertices are \((v_1,v_2)\), and
-\[
-M_{OO}(s,\epsilon)=
-\begin{pmatrix}
-p_{1,-}n_1+p_{1,+}d_2&-p_{1,+}q_2\\
--p_{2,-}q_2&p_{2,-}d_2+p_{2,+}n_3
-\end{pmatrix}.
-\tag{5.86}
-\]
-
-The dimensions are \(4,3,3,2\), respectively, agreeing with \(2n_C+n_O\). The matrices are generally nonsymmetric in the Euclidean inner product. Their positive diagonal symmetrizers are
-\[
-\begin{aligned}
-\mu_{CC}&=(1,1,1,1),\\
-\mu_{CO}&=(1,p_{2,-},1),\\
-\mu_{OC}&=(1,p_{1,+},1),\\
-\mu_{OO}&=(p_{2,-},p_{1,+}).
-\end{aligned}
-\tag{5.87}
-\]
-For each configuration, \(W_gM_gW_g^{-1}\) is symmetric when \(W_g=\operatorname{diag}(\sqrt{\mu_g})\). This follows directly from the edge balance relation \(\mu_v\omega_{v,e}=\mu_w\omega_{w,e}\).
+The four configuration matrices and their diagonal symmetrizers have already been derived from the general edge assembly in Section 5.8, equations (5.72e) and (5.72f). We use those expressions here to record the zero-frequency graph-Laplacian limit and the compressed capacity coefficients for the independent two-interface audit.
 
 At zero frequency,
 \[
