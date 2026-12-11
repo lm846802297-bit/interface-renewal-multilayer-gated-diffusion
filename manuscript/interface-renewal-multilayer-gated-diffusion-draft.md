@@ -1661,10 +1661,15 @@ I_\epsilon\mathcal A_\epsilon^{\rm u}f
 Thus the unweighted boundary-value operator is the restriction of the invariant-space generator transported through the identity embedding, with both the state and its generator image required to lie in the embedded unweighted space. This is an intertwining relation, not a bounded similarity.
 
 **Proposition 5.10 (Unitary conjugation of the invariant-space generator).**
-For each fixed \(\epsilon>0\), multiplication by \(m_\epsilon=r_\epsilon^{1/2}\) defines a unitary map
-\(J_\epsilon:\mathcal H_{\epsilon,\rm inv}\to\mathcal H_{\rm u}\).
+For each fixed \(\epsilon>0\), let \(m_\epsilon=r_\epsilon^{1/2}\), where \(r_\epsilon=d\nu_\epsilon/d\nu_0\) is defined above. Multiplication by \(m_\epsilon\) defines a unitary map
+\[
+J_\epsilon:\mathcal H_{\epsilon,\rm inv}\longrightarrow\mathcal H_{\rm u}.
+\]
 The conjugated generator
-\(\widetilde{\mathcal G}_\epsilon=J_\epsilon\mathcal G_{\epsilon,\rm inv}J_\epsilon^{-1}\)
+\[
+\widetilde{\mathcal G}_\epsilon
+=J_\epsilon\mathcal G_{\epsilon,\rm inv}J_\epsilon^{-1}
+\]
 has full domain \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\). On the image of the classical edgewise-\(H^2\) boundary-value domain, its differential expression and transformed interface traces are given by (5.56)--(5.61).
 
 **Proof.**
@@ -1754,7 +1759,11 @@ V'(b^+)-V'(b^-)
 }
 \tag{5.61}
 \]
-The reflecting outer conditions are unchanged because \(m_\epsilon\) is constant near the outer endpoints. At a fixed interface, the closed-state rows are atomic pure-jump Feller--Wentzell conditions on the two separate sides, while the open-state row corresponds to the atomic jump measure \(p_{r,-}\delta_{a_r-\epsilon}+p_{r,+}\delta_{a_r+\epsilon}\) at the glued interface. The one-interface pure-jump Feller--Wentzell case and its semigroup on a boundary-compatible subspace of bounded continuous functions are treated in [7, Sec. 5]. The Hilbert-space intertwining and unitary-conjugation results above identify the corresponding \(L^2\) realizations for the present finite-interface model.
+The reflecting outer conditions are unchanged because \(m_\epsilon\) is constant near the outer endpoints. At a fixed interface, the closed-state rows are atomic pure-jump Feller--Wentzell conditions on the two separate sides, while the open-state row corresponds to the atomic jump measure
+\[
+p_{r,-}\delta_{a_r-\epsilon}+p_{r,+}\delta_{a_r+\epsilon}
+\]
+at the glued interface. The one-interface pure-jump Feller--Wentzell case and its semigroup on a boundary-compatible subspace of bounded continuous functions are treated in [7, Sec. 5]. The Hilbert-space intertwining and unitary-conjugation results above identify the corresponding \(L^2\) realizations for the present finite-interface model.
 
 Equations (5.56)--(5.61) give the action and trace conditions of the unitary conjugate on the image of the classical edgewise-\(H^2\) boundary-value domain. The full transformed domain is \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\), obtained by graph closure in the conjugated operator norm. These formulas show why the unitary conjugate is not the unweighted boundary-value operator of Section 5.1: the former has singular drift and potential terms, weighted interface traces, and derivative jumps at the restart points, whereas the latter has the original second-derivative expression and ordinary edgewise-\(H^2\) boundary rows. \\square
 
@@ -2673,7 +2682,7 @@ The two timing tables are distinct benchmark records, not a single matched run s
 | Empirical offset-scan slope | 1.03--1.05 | 1.03--1.05 |
 | Runtime result | No speedup in corrected N=2 run | N=3 timing is protocol-dependent; separate Block Thomas run reaches 2.29x |
 
-The two models provide complementary evidence. N=2 isolates the basic two-interface construction. N=3 demonstrates the same formulation with three independent non-exponential gates and a measured end-to-end speed advantage for the interface-paired Block Thomas implementation. The finite-offset Renewal--FV discrepancy scans for both models are shown in Figure 3. The operator-norm estimate in Theorem 5.1 is (O(\sqrt{\epsilon})), whereas the empirical slopes in Table 6.4 are measured for selected stacked probe observables. These are different error quantities: the theorem controls the worst-case action on the full Hilbert space, while the numerical scan samples a fixed finite set of smooth resolvent probes. The observed first-order slope therefore characterizes these observables and does not change the general operator-norm rate.
+The two models provide complementary evidence. N=2 isolates the basic two-interface construction. N=3 demonstrates the same formulation with three independent non-exponential gates and a measured end-to-end speed advantage for the interface-paired Block Thomas implementation. The finite-offset Renewal--FV discrepancy scans for both models are shown in Figure 3. The operator-norm estimate in Theorem 5.1 is $O(\sqrt{\epsilon})$, whereas the empirical slopes in Table 6.4 are measured for selected stacked probe observables. These are different error quantities: the theorem controls the worst-case action on the full Hilbert space, while the numerical scan samples a fixed finite set of smooth resolvent probes. The observed first-order slope therefore characterizes these observables and does not change the general operator-norm rate.
 
 The calculations retain the full joint gate-state and age-state dimensions. Their purpose is to validate the interface Renewal reduction in non-Markovian multilayer diffusion, not to claim removal of the exponential gate-configuration factor.
 
@@ -2816,8 +2825,8 @@ The particle therefore spends the largest Laplace-weighted fraction of its occup
 The independent probability-conservation checks give
 \[
 \begin{aligned}
-\sum_j\widehat P_j(0.7)&=1.4285714285717\quad (N=2),\\
-\sum_j\widehat P_j(0.8)&=1.2500000000005\quad (N=3),
+\sum_j\widehat P_j(0.7)&=1.428571428572\quad (N=2),\\
+\sum_j\widehat P_j(0.8)&=1.250000000001\quad (N=3),
 \end{aligned}
 \]
 in agreement with \(1/s\). The maximum row-wise mass-identity errors are \(8.0\times10^{-13}\) for N=2 and \(1.7\times10^{-12}\) for N=3; the maximum Renewal source residual is \(2.1\times10^{-13}\). All integrated resolvent matrix entries are positive.
