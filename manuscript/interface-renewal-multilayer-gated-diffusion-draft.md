@@ -1661,16 +1661,19 @@ I_\epsilon\mathcal A_\epsilon^{\rm u}f
 Thus the unweighted boundary-value operator is the restriction of the invariant-space generator transported through the identity embedding, with both the state and its generator image required to lie in the embedded unweighted space. This is an intertwining relation, not a bounded similarity.
 
 **Proposition 5.10 (Unitary conjugation of the invariant-space generator).**
-For each fixed \(\epsilon>0\), let \(m_\epsilon=r_\epsilon^{1/2}\), where \(r_\epsilon=d\nu_\epsilon/d\nu_0\) is defined above. Multiplication by \(m_\epsilon\) defines a unitary map
+For fixed \(\epsilon>0\), set \(m_\epsilon=r_\epsilon^{1/2}\), where \(r_\epsilon=d\nu_\epsilon/d\nu_0\). Multiplication by \(m_\epsilon\) defines a unitary operator
 \[
 J_\epsilon:\mathcal H_{\epsilon,\rm inv}\longrightarrow\mathcal H_{\rm u}.
 \]
-The conjugated generator
+Its conjugated generator is
 \[
 \widetilde{\mathcal G}_\epsilon
-=J_\epsilon\mathcal G_{\epsilon,\rm inv}J_\epsilon^{-1}
+=J_\epsilon\mathcal G_{\epsilon,\rm inv}J_\epsilon^{-1},
+\qquad
+D(\widetilde{\mathcal G}_\epsilon)
+=J_\epsilon D(\mathcal G_{\epsilon,\rm inv}).
 \]
-has full domain \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\). On the image of the classical edgewise-\(H^2\) boundary-value domain, its differential expression and transformed interface traces are given by (5.56)--(5.61).
+On the image of the classical edgewise-\(H^2\) boundary-value domain, its differential expression and transformed interface traces are given by (5.56)--(5.61).
 
 **Proof.**
 We now compute the distinct unitary conjugation. Set
@@ -1765,7 +1768,7 @@ p_{r,-}\delta_{a_r-\epsilon}+p_{r,+}\delta_{a_r+\epsilon}
 \]
 at the glued interface. The one-interface pure-jump Feller--Wentzell case and its semigroup on a boundary-compatible subspace of bounded continuous functions are treated in [7, Sec. 5]. The Hilbert-space intertwining and unitary-conjugation results above identify the corresponding \(L^2\) realizations for the present finite-interface model.
 
-Equations (5.56)--(5.61) give the action and trace conditions of the unitary conjugate on the image of the classical edgewise-\(H^2\) boundary-value domain. The full transformed domain is \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\), obtained by graph closure in the conjugated operator norm. These formulas show why the unitary conjugate is not the unweighted boundary-value operator of Section 5.1: the former has singular drift and potential terms, weighted interface traces, and derivative jumps at the restart points, whereas the latter has the original second-derivative expression and ordinary edgewise-\(H^2\) boundary rows. \\(\square\\)
+Equations (5.56)--(5.61) give the action and trace conditions of the unitary conjugate on the image of the classical edgewise-\(H^2\) boundary-value domain. The full transformed domain is \(J_\epsilon D(\mathcal G_{\epsilon,\rm inv})\), obtained by graph closure in the conjugated operator norm. These formulas show why the unitary conjugate is not the unweighted boundary-value operator of Section 5.1: the former has singular drift and potential terms, weighted interface traces, and derivative jumps at the restart points, whereas the latter has the original second-derivative expression and ordinary edgewise-\(H^2\) boundary rows. \(\square\)
 
 Finally, the unweighted boundary-value operator has its own graph core. Let \(\Gamma_\epsilon\) be the finite-dimensional trace map collecting the reflecting outer rows and all projected finite-offset interface rows in Section 5.1. Its domain is
 \[
