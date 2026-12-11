@@ -907,7 +907,7 @@ Fix one gate \(r\), and write \(\mathscr K_r=L^2(\Pi_{\widehat r})\) for the \(L
 \lambda\|v\|_{L^2(\Pi_N)}
 +\|\mathcal L_rv\|_{L^2(\Pi_N)}
 \right).
-\tag{5.35}
+\tag{5.26}
 \]
 The constant is the scalar two-state resolvent-trace constant; it is unchanged by tensoring with the identity on the remaining gate coordinates.
 
@@ -1021,7 +1021,7 @@ Let \(\mathcal L_N\) be the generator of the product of the \(N\) independent st
 \le C_{r,\lambda}^{\rm joint}
 \|(\lambda-\mathcal L_N)u\|_{L^2(\Pi_N)}.
 }
-\tag{5.26}
+\tag{5.30}
 \]
 The trace is first defined on the algebraic tensor core and extends uniquely to \(D(\mathcal L_N)\) in its graph norm.
 
@@ -1074,7 +1074,7 @@ For \(k_{r,g}\ge1\), the exact commutator identity and the risk-rate moments now
 \|(\lambda-\mathcal L_N)u\|_{L^2(\Pi_N)},
 \qquad u\in D(\mathcal L_N).
 }
-\tag{5.27}
+\tag{5.31}
 \]
 This strengthens (5.28): it controls the reset commutator by the joint age-generator graph norm, not by the partial graph norm of \(\mathcal L_r\).
 
@@ -1117,7 +1117,7 @@ we obtain
 \|u\|_{H^2(I_r;D(\mathcal L_N))
 \oplus H^2(I_{r+1};D(\mathcal L_N))}.
 }
-\tag{5.28}
+\tag{5.32}
 \]
 The estimate is a joint **mixed Bochner graph-norm** bound. It is not yet a bound by the graph norm of the full spatial-age operator \(A_{\rm diff}+\mathcal L_N\).
 
@@ -1144,7 +1144,7 @@ For \(F\in\mathcal H_N=L^2(dx\,\Pi_N)\), define
 =\mathbb E_z\!\left[
 \mathcal U_Z(t,0)F(\cdot,Z_t)
 \right].
-\tag{5.29}
+\tag{5.33}
 \]
 
 **Proposition 5.4 (Interlaced zero-offset contraction semigroup).**  
@@ -1190,7 +1190,7 @@ with age traces chosen so that the reset terms are well-defined in \(\mathcal H_
 F_{\mathbf g^{(r)}}(\cdot,\mathbf a^{(r\to0)})
 -F_{\mathbf g}(\cdot,\mathbf a)
 \right].
-\tag{5.30}
+\tag{5.34}
 \]
 This follows by conditioning over zero or one gate transition during a short time interval and using the generator of \(S_{\mathbf g}\) between transitions. The domain \(\mathscr D_0\) is dense; the present proposition identifies the action of \(\mathcal G\) there. It does not assert that \(\mathscr D_0\), or the algebraic intersection \(D(A_{\rm diff})\cap D(\mathcal L_N)\), is a core for \(\mathcal G\).
 
@@ -1201,7 +1201,7 @@ The pathwise construction supplies a canonical maximal-dissipative realization o
 The formal zero-offset generator is
 \[
 \mathcal A_0=A_{\rm diff}+\mathcal L_N.
-\tag{5.31}
+\tag{5.35}
 \]
 The spatial diffusion form domain depends on the gate configuration, while \(\mathcal L_N\) changes the configuration and resets one age coordinate. Separate dissipativity of the two components does not by itself establish closedness or maximal dissipativity of their sum.
 
@@ -1218,14 +1218,14 @@ w_\epsilon(x)=
 |x-a_r|/\epsilon,& |x-a_r|<\epsilon\text{ for some }r,\\
 1,&\text{otherwise}.
 \end{cases}
-\tag{5.32}
+\tag{5.36}
 \]
 The interface neighbourhoods are disjoint and
 \(\int w_\epsilon dx=L_{\rm tot}-N\epsilon\). Set
 \[
 \nu_\epsilon(dx)=\frac{w_\epsilon(x)}{L_{\rm tot}-N\epsilon}\,dx,
 \qquad \nu_0(dx)=\frac{dx}{L_{\rm tot}}.
-\tag{5.33}
+\tag{5.37}
 \]
 
 **Lemma 5.5 (Common invariant spatial measure).**
@@ -1254,7 +1254,7 @@ Since each interface removes area \(\epsilon\),
 \[
 \|\nu_\epsilon-\nu_0\|_{\rm TV}
 \le \frac{N\epsilon}{L_{\rm tot}-N\epsilon}\longrightarrow0.
-\tag{5.34}
+\tag{5.38}
 \]
 The measure is common to all configurations because the open restart weights are diffusion-weighted.
 
@@ -1272,7 +1272,7 @@ The latter is (5.19) up to a constant normalization. With
 r_\epsilon(x)=\frac{L_{\rm tot}w_\epsilon(x)}{L_{\rm tot}-N\epsilon},
 \qquad
 (\mathscr J_\epsilon F)(x,z)=r_\epsilon(x)^{1/2}F(x,z),
-\tag{5.36}
+\tag{5.39}
 \]
 \(\mathscr J_\epsilon:\mathcal H_\epsilon\to\mathcal H_0\) is unitary and converges strongly to the identity as a multiplier on \(\mathcal H_0\).
 
@@ -1285,14 +1285,14 @@ Interlace the semigroups \(S_{\mathbf g,\epsilon}\) along the same autonomous no
 \|\mathscr J_\epsilon\mathcal P_t^\epsilon\mathscr J_\epsilon^{-1}F
 -\mathcal P_t^0F\|_{\mathcal H_0}\longrightarrow0
 \quad(F\in\mathcal H_0,\ t\ge0).
-\tag{5.37}
+\tag{5.40}
 \]
 4. For every \(\lambda>0\),
 \[
 \mathscr J_\epsilon(\lambda-\mathcal G_\epsilon)^{-1}
 \mathscr J_\epsilon^{-1}F
 \longrightarrow(\lambda-\mathcal G_0)^{-1}F
-\tag{5.38}
+\tag{5.41}
 \]
 strongly in \(\mathcal H_0\), with uniform resolvent norm at most \(\lambda^{-1}\).
 
@@ -1335,7 +1335,7 @@ The no-switch age semigroup is
 \prod_{r=1}^N
 \frac{\Psi_{r,g_r}(a_r+t)}{\Psi_{r,g_r}(a_r)}
 f(\mathbf a+t\mathbf 1).
-\tag{5.39}
+\tag{5.42}
 \]
 It advances every age by the same physical time and weights the path by the probability that no gate switches during that interval. Its generator on the tensor core is
 \[
@@ -1343,7 +1343,7 @@ It advances every age by the same physical time and weights the path by the prob
 =
 \sum_{r=1}^N
 \left[\partial_{a_r}f(\mathbf a)-h_{r,g_r}(a_r)f(\mathbf a)\right].
-\tag{5.40}
+\tag{5.43}
 \]
 
 For one gate, the unitary map
@@ -1383,7 +1383,7 @@ M_r\int_0^\infty e^{-2\lambda a}
 \Psi_{r,g_r}(a)\,da
 \right)^{1/2}
 \|(\lambda-K_{\mathbf g})f\|_{L^2(\Pi_{\mathbf g})}.
-\tag{5.41}
+\tag{5.44}
 \]
 Moreover,
 \[
@@ -1393,7 +1393,7 @@ J_{r,g}
 =
 \frac{k_{r,g}}{M_r\tau_{r,g}}
 \Gamma\left(2-\frac1{k_{r,g}}\right),
-\tag{5.42}
+\tag{5.45}
 \]
 and
 \[
@@ -1401,7 +1401,7 @@ and
 \le C_N\lambda^{-1/2},
 \qquad
 C_N^2=\frac N2\sum_{r=1}^N M_r\max_{g\in\{C,O\}}J_{r,g}.
-\tag{5.43}
+\tag{5.46}
 \]
 
 **Proof.**
@@ -1443,7 +1443,7 @@ T_{\mathbf g,\sharp}
 \operatorname{Gen}\bigl(S_{\mathbf g,\sharp}(t)\otimes K_{\mathbf g}(t)\bigr),
 \qquad
 T_\sharp=\bigoplus_{\mathbf g}T_{\mathbf g,\sharp}.
-\tag{5.44}
+\tag{5.47}
 \]
 The standard tensor-product semigroup theorem states that the generator of \(S(t)\otimes K(t)\) is the closure of \(A\otimes I+I\otimes K\) on the algebraic tensor product of generator cores [6, Sec. 3.7]. It follows that
 \[
@@ -1480,7 +1480,7 @@ The joint reset-gain operator is
 =
 \sum_{r=1}^N h_{r,g_r}(a_r)
 F_{\mathbf g^{(r)}}(\mathbf a^{(r\to0)}).
-\tag{5.45}
+\tag{5.48}
 \]
 For clarity, the spatial factor in the age-zero trace formula can be displayed explicitly. Fix \(r\), put \(G=(\lambda-T_{\mathbf g,\sharp})F\), and define
 \(\iota_{r,t}G(x,\widehat{\mathbf a})=G(x,\widehat{\mathbf a},a_r=t)\).
@@ -1490,7 +1490,7 @@ Evaluating the no-switch resolvent characteristic at \(a_r=0\) gives
 =\int_0^\infty e^{-\lambda t}\Psi_{r,g_r}(t)
 \bigl(S_{\mathbf g,\sharp}(t)\otimes K_{\widehat r,\mathbf g}(t)\bigr)
 \iota_{r,t}G\,dt.
-\tag{5.46a}
+\tag{5.49a}
 \]
 Both factors in this tensor semigroup are contractions: the spatial factor is contractive on \(L^2(\nu_\sharp)\) by invariance of \(\nu_\sharp\), and the remaining-age factor is contractive on \(L^2(\Pi_{\widehat r})\). Since
 \(d\Pi_{r,g_r}(t)=\Psi_{r,g_r}(t)\,dt/M_r\), Cauchy--Schwarz gives
@@ -1500,7 +1500,7 @@ Both factors in this tensor semigroup are contractions: the spatial factor is co
 \left(M_r\int_0^\infty e^{-2\lambda t}
 \Psi_{r,g_r}(t)\,dt\right)^{1/2}
 \|G\|_{L^2(\nu_\sharp\otimes\Pi_{\mathbf g})}.
-\tag{5.46b}
+\tag{5.49b}
 \]
 The right-hand constant is independent of \(\sharp\), because both spatial semigroups are contractions in their own invariant spaces. Summing over \(r\) exactly as in (5.46) therefore yields the same bound for both offsets. Consequently,
 \[
@@ -1508,7 +1508,7 @@ The right-hand constant is independent of \(\sharp\), because both spatial semig
 \|B(\lambda-T_\sharp)^{-1}\|
 \le C_N\lambda^{-1/2},
 }
-\tag{5.46}
+\tag{5.49}
 \]
 with the same \(C_N\) as in (5.46), independent of the offset.
 
@@ -1520,7 +1520,7 @@ D(\mathcal G_\sharp)=D(T_\sharp),
 \qquad
 \mathcal G_\sharp=T_\sharp+B.
 }
-\tag{5.47}
+\tag{5.50}
 \]
 The class \(\mathscr C_\sharp\) is a core for \(\mathcal G_\sharp\). In particular, at zero offset,
 \[
@@ -1531,7 +1531,7 @@ The class \(\mathscr C_\sharp\) is a core for \(\mathcal G_\sharp\). In particul
 }
 =\mathcal G_0.
 }
-\tag{5.48}
+\tag{5.51}
 \]
 Thus the algebraic intersection is a core and the closure of the formal spatial-age sum is exactly the pathwise generator.
 
@@ -1570,7 +1570,7 @@ on this intersection. The formal sum therefore agrees with \(\mathcal G_0\) ther
 }
 =\mathcal G_\epsilon.
 }
-\tag{5.49}
+\tag{5.52}
 \] \(\square\)
 
 The finite-offset core statement is made in the natural invariant Hilbert space \(\mathcal H_\epsilon\). The finite-phase boundary-value realization on unweighted \(L^2(dx)\) is related to the invariant-space Markov generator by the identity-embedding resolvent intertwining of Proposition 5.9; its unitary conjugate is the singular operator described in Section 5.6. This distinction is used in the fixed-configuration convergence argument: the BVP resolvent is first identified with the Markov resolvent on common bounded data, and the Radon--Nikodym unitary is then applied separately.
@@ -1604,7 +1604,7 @@ It is bounded and satisfies
 \,\nu_0(dx)\pi(d\sigma)
 \le \frac{L_{\rm tot}}{L_{\rm tot}-N\epsilon}
 \|f\|_{\mathcal H_{\rm u}}^2.
-\tag{5.50a}
+\tag{5.53a}
 \]
 Its range is dense: for \(f\in\mathcal H_{\epsilon,\rm inv}\), the truncations
 \(f_n=f\,\mathbf1_{\{r_\epsilon\ge n^{-1}\}}\) belong to \(\mathcal H_{\rm u}\) and converge to \(f\) in \(\mathcal H_{\epsilon,\rm inv}\). The range is proper. Indeed, a function behaving as
@@ -1628,7 +1628,7 @@ I_\epsilon R_\epsilon^{\rm u}(s)
 =
 R_{\epsilon,\rm inv}(s)I_\epsilon.
 }
-\tag{5.51}
+\tag{5.54}
 \]
 
 **Proof.**
@@ -1651,7 +1651,7 @@ I_\epsilon f\in D(\mathcal G_{\epsilon,\rm inv}),\
 \in I_\epsilon\mathcal H_{\rm u}
 \right\},
 }
-\tag{5.52}
+\tag{5.55}
 \]
 with
 \[
@@ -1697,7 +1697,7 @@ V_{\sigma,j}''
 \right]
 +(QV)_{\sigma,j}.
 }
-\tag{5.53}
+\tag{5.56}
 \]
 Outside the interface strips, \(m_\epsilon\) is constant and the spatial expression is \(D_jV''\). In the left and right strips adjacent to \(a_r\), respectively,
 \[
@@ -1711,7 +1711,7 @@ D_j^{-1}(\widetilde{\mathcal G}_\epsilon-Q)V
 +\frac{3}{4(x-a_r)^2}V,
 &&a_r<x<a_r+\epsilon.
 \end{aligned}
-\tag{5.54}
+\tag{5.57}
 \]
 These expressions are understood on the transformed domain; the singular terms combine to \(m_\epsilon D_j(m_\epsilon^{-1}V)''\), which is the \(L^2\) image of the original spatial generator.
 
@@ -1732,19 +1732,19 @@ The ordinary traces satisfy \(V(a_r^-)=V(a_r^+)=0\), while the gate-dependent in
 P_r^C\left[\gamma_{r,-}V-m_*^{-1}V(a_r-\epsilon)\right]=0,
 \qquad
 P_r^C\left[\gamma_{r,+}V-m_*^{-1}V(a_r+\epsilon)\right]=0.
-\tag{5.55}
+\tag{5.58}
 \]
 The open-state rows become
 \[
 P_r^O(\gamma_{r,-}V-\gamma_{r,+}V)=0,
-\tag{5.56}
+\tag{5.59}
 \]
 \[
 P_r^O\left\{
 p_{r,-}\left[\gamma_{r,-}V-m_*^{-1}V(a_r-\epsilon)\right]
 +p_{r,+}\left[\gamma_{r,+}V-m_*^{-1}V(a_r+\epsilon)\right]
 \right\}=0.
-\tag{5.57}
+\tag{5.60}
 \]
 At each restart point \(b=a_r-\epsilon\) or \(b=a_r+\epsilon\), \(m_\epsilon\) is continuous and its logarithmic derivative has jump \(-1/(2\epsilon)\). Since \(u=m_\epsilon^{-1}V\) is \(H^2\) across that interior point, the transformed function satisfies
 \[
@@ -1752,7 +1752,7 @@ At each restart point \(b=a_r-\epsilon\) or \(b=a_r+\epsilon\), \(m_\epsilon\) i
 V'(b^+)-V'(b^-)
 =-\frac{1}{2\epsilon}V(b).
 }
-\tag{5.58}
+\tag{5.61}
 \]
 The reflecting outer conditions are unchanged because \(m_\epsilon\) is constant near the outer endpoints. At a fixed interface, the closed-state rows are atomic pure-jump Feller--Wentzell conditions on the two separate sides, while the open-state row corresponds to the atomic jump measure \(p_{r,-}\delta_{a_r-\epsilon}+p_{r,+}\delta_{a_r+\epsilon}\) at the glued interface. The one-interface pure-jump Feller--Wentzell case and its semigroup on a boundary-compatible subspace of bounded continuous functions are treated in [7, Sec. 5]. The Hilbert-space intertwining and unitary-conjugation results above identify the corresponding \(L^2\) realizations for the present finite-interface model.
 
@@ -1776,7 +1776,7 @@ u_{\sigma,j}\in C^\infty(\overline I_j):
 \Gamma_\epsilon u=0
 \right\}
 }
-\tag{5.59}
+\tag{5.62}
 \]
 is a graph core for the closed operator \(\mathcal A_\epsilon^{\rm u}\).
 
@@ -1795,7 +1795,7 @@ f(b)=\sum_{k=1}^{m_b}\alpha_{b,k}f(z_{b,k}),
 For a closed gate, the two incident sides are separate boundary vertices and each has one same-side restart point. For an open gate, the two sides form one vertex and the restart distribution has weights \(p_{r,-}\) and \(p_{r,+}\). In every case,
 \[
 \operatorname{dist}(z_{b,k},\mathcal V_{\rm int})\ge\epsilon.
-\tag{5.60}
+\tag{5.63}
 \]
 
 Let \(K_j(t,x,y)\) be the heat kernel on layer \(I_j\) with Dirichlet conditions at internal endpoints and Neumann conditions at reflecting outer endpoints. The one-dimensional Gaussian and boundary-gradient estimates on a finite interval imply, for \(0<t\le T\),
@@ -1810,7 +1810,7 @@ and, for every restart point \(z\) and internal endpoint \(b\),
 \[
 D_j|\partial_{n_b}K_j(t,z,b)|
 \le C_{\epsilon,T}.
-\tag{5.61}
+\tag{5.64}
 \]
 The last bound follows from the boundary Gaussian estimate
 \[
@@ -1828,7 +1828,7 @@ Conditioning on the last reset gives the finite Volterra system
 \[
 F_b(t)=F_b^{(0)}(t)
 +\sum_{b'}\int_0^tR_{bb'}(t-s)F_{b'}(s)\,ds,
-\tag{5.62}
+\tag{5.65}
 \]
 where
 \[
@@ -1854,7 +1854,7 @@ Substitution returns the bound
 \sum_bF_b(t)
 \le C_{\epsilon,T}t^{-1/2}\|\rho_0\|_\infty,
 \qquad 0<t\le T.
-\tag{5.63}
+\tag{5.66}
 \]
 
 The forward density is the sum of the killed heat evolution and the contributions injected at the restart points:
@@ -1876,7 +1876,7 @@ gives the frozen-configuration density estimate
 \le M_{\epsilon,T}^{\rm sp}\|\rho_0\|_{L^\infty(dx)},
 \qquad 0<t\le T.
 }
-\tag{5.64}
+\tag{5.67}
 \]
 Here \(S^\dagger\) is the forward action on densities with respect to Lebesgue measure. We take \(M_{\epsilon,T}^{\rm sp}\ge1\) and choose it uniformly over the finite set of configurations.
 
@@ -1905,7 +1905,7 @@ C_\pi M_{\epsilon,T}^{\rm sp}
 \exp\!\left[q_*t(M_{\epsilon,T}^{\rm sp}-1)\right]
 \|h\|_{L^\infty(dx\otimes\pi)},
 }
-\tag{5.65}
+\tag{5.68}
 \]
 where one may take \(C_\pi=S\pi_{\max}/\pi_{\min}\). In particular, for the unit density,
 \[
@@ -1915,7 +1915,7 @@ where one may take \(C_\pi=S\pi_{\max}/\pi_{\min}\). In particular, for the unit
 C_{\epsilon,T}^{\rm ph}
 =C_\pi M_{\epsilon,T}^{\rm sp}
 e^{q_*T(M_{\epsilon,T}^{\rm sp}-1)}.
-\tag{5.66}
+\tag{5.69}
 \]
 
 **Theorem 5.11 (Unweighted finite-phase \(L^2\) generation).**
@@ -1930,7 +1930,7 @@ For every \(T<\infty\),
 \|\mathcal P_t^\epsilon\|_{\mathcal H_{\rm u}\to\mathcal H_{\rm u}}
 \le\sqrt{C_{\epsilon,T}^{\rm ph}}.
 }
-\tag{5.67}
+\tag{5.70}
 \]
 Its generator is exactly the unweighted boundary-value operator \(\mathcal A_\epsilon^{\rm u}\) of Section 5.1, with the edgewise-\(H^2\) domain and the finite-offset interface rows stated there.
 
@@ -1984,7 +1984,7 @@ If \(\mathcal B_\epsilon^{\rm u}\) denotes its generator, then
 \frac{M_\epsilon}{(\lambda-\omega_\epsilon)^n},
 \qquad \lambda>\omega_\epsilon,\quad n\ge1.
 }
-\tag{5.68}
+\tag{5.71}
 \]
 This is the Hille--Yosida power-resolvent estimate [6].
 
@@ -2038,7 +2038,7 @@ and its boundary-matrix entry is exactly
 M_\epsilon(s)=1-\phi_s(L-\epsilon)
 =\frac{2\sinh(k(L-\epsilon/2))\sinh(k\epsilon/2)}
 {\cosh(kL)}.
-\tag{5.69a}
+\tag{5.72a}
 \]
 Thus \(M_\epsilon(s)\sim \epsilon sL/D\) at low frequency, \(M_\epsilon(s)\sim\epsilon\sqrt{s/D}\) when \(L^{-2}D\ll |s|\ll D\epsilon^{-2}\), and \(M_\epsilon(s)\) is bounded away from zero when \(|s|\gtrsim D\epsilon^{-2}\). For a single open interface with reflecting outer endpoints at distances \(L_-\) and \(L_+\), the exact scalar entry is
 \[
@@ -2093,7 +2093,7 @@ p_{1,-}\eta_1+p_{1,+}d_2&-p_{1,+}q_2\\
 -p_{2,-}q_2&p_{2,-}d_2+p_{2,+}\eta_3
 \end{pmatrix},
 \quad (v_1,v_2).
-\tag{5.69e}
+\tag{5.72e}
 \]
 These are the complete boundary matrices for \(N=2\), including both the side-specific closed-state rows and the diffusion-weighted open-state rows. The diagonal symmetrizers for the four configurations, in the same vertex orders, are
 \[
@@ -2104,7 +2104,7 @@ CO&(1,p_{2,-},1)&2\\
 OC&(1,p_{1,+},1)&2\\
 OO&(p_{2,-},p_{1,+})&1
 \end{array}
-\tag{5.69f}
+\tag{5.72f}
 \]
 The kernel dimensions equal the number of connected components of the corresponding boundary-vertex forest. For the full configuration, define the boundary-vertex set
 \[
@@ -2128,14 +2128,14 @@ where
 d_e=1-\frac{\sinh(k_e(\ell_e-\epsilon))}{\sinh(k_e\ell_e)},
 \qquad
 q_e=\frac{\sinh(k_e\epsilon)}{\sinh(k_e\ell_e)}.
-\tag{5.69b}
+\tag{5.72b}
 \]
 If the other endpoint is reflecting, the edge solution is
 \(u_e(x)=c_v\cosh(k_e(\ell_e-x))/\cosh(k_e\ell_e)\), and its contribution is
 \[
 \omega_{v,e}d_e^{N}c_v,\qquad
 d_e^{N}=1-\frac{\cosh(k_e(\ell_e-\epsilon))}{\cosh(k_e\ell_e)}.
-\tag{5.69c}
+\tag{5.72c}
 \]
 These formulas give every entry of the boundary matrix. In particular,
 \[
@@ -2144,7 +2144,7 @@ M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g},
 (L_{\mathbf g}c)_v
 =\sum_{\substack{e=(v,w)\\w\in\mathcal V_{\mathbf g}}}
 \frac{\omega_{v,e}}{\ell_e}(c_v-c_w).
-\tag{5.69d}
+\tag{5.72d}
 \]
 The graph of boundary vertices is a forest because the physical medium is one-dimensional. Hence there are positive weights \(\mu_v\), unique up to one factor on each connected component, such that
 \(\mu_v\omega_{v,e}=\mu_w\omega_{w,e}\) on every internal edge. In the weighted inner product with weights \(\mu_v\), \(L_{\mathbf g}\) is self-adjoint and nonnegative, with kernel consisting of vectors constant on each connected component.
@@ -2158,7 +2158,7 @@ For \(u_0=(s-A_{\mathbf g,0})^{-1}f\), the open continuity rows already hold. Th
 \|A_{\mathbf g,0}(s-A_{\mathbf g,0})^{-1}\|
 &\le C_\theta.
 \end{aligned}
-\tag{5.69g}
+\tag{5.72g}
 \]
 The last estimate and the edgewise equation
 \(D_j u_{0,j}''=su_{0,j}-f_j\) imply
@@ -2177,7 +2177,7 @@ with the analogous right-side estimate. Consequently,
 \[
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
 \le C_\theta\epsilon^{3/2}.
-\tag{5.69h}
+\tag{5.72h}
 \]
 For the complementary high-frequency estimate, the one-dimensional trace inequality on each fixed edge gives
 \[
@@ -2202,7 +2202,7 @@ Since each row of \(B_{\mathbf g,\epsilon}\) is a fixed finite linear combinatio
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
 \le C_\theta\min\{\epsilon^{3/2},|s|^{-3/4}\}.
 }
-\tag{5.69}
+\tag{5.72}
 \]
 The homogeneous boundary Poisson operator has a complementary high-frequency estimate. On an edge \(e=(v,w)\) of length \(\ell_e\), its homogeneous solution is
 \[
@@ -2233,7 +2233,7 @@ For bounded \(|s|\le s_*\), the edge solutions and their \(s=0\) limits are unif
 |s|^{-1/4},& |s|\ge s_*.
 \end{cases}
 }
-\tag{5.70}
+\tag{5.73}
 \]
 
 **Lemma 5.12 (Boundary-matrix scaling).**
@@ -2247,7 +2247,7 @@ For every \(0<\theta<\pi/2\), there are \(\epsilon_0>0\), \(C_\theta<\infty\), a
 (\epsilon\sqrt{|s|})^{-1},&s_*\le |s|\le D_{\max}\epsilon^{-2},\\
 1,&|s|\ge D_{\max}\epsilon^{-2},
 \end{cases}
-\tag{5.71}
+\tag{5.74}
 \]
 where \(D_{\max}=\max_jD_j\), and \(s_*\) is chosen large enough for the high-frequency edge-transfer estimates.
 
@@ -2411,7 +2411,7 @@ The resolvent correction is exact:
 -\Phi_{\mathbf g}(s)M_{\mathbf g,\epsilon}(s)^{-1}
 B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}.
 }
-\tag{5.72}
+\tag{5.75}
 \]
 Combining (5.72)--(5.74) gives the explicit estimates
 \[
@@ -2434,7 +2434,7 @@ s\in\Sigma_{\pi-\theta}}}
 |s|\,\|(s-A_{\mathbf g,\epsilon})^{-1}\|_{L^2(dx)\to L^2(dx)}
 \le C_\theta.
 }
-\tag{5.73}
+\tag{5.76}
 \]
 
 **Theorem 5.13 (Uniform sectoriality and unweighted semigroup convergence).**
@@ -2443,7 +2443,7 @@ For fixed finite \(N\), positive layer widths and diffusivities, and \(0<\epsilo
 \sup_{\mathbf g}\sup_{0<\epsilon\le\epsilon_0}
 \sup_{t\ge0}\|e^{tA_{\mathbf g,\epsilon}}\|
 \le M_\theta
-\tag{5.74}
+\tag{5.77}
 \]
 for a constant independent of \(\epsilon\).
 
@@ -2462,7 +2462,7 @@ Since \(Q\) is bounded and independent of \(\epsilon\), the bounded perturbation
 \|e^{t\mathcal A_\epsilon}\|_{\mathcal H_{\rm ph}\to\mathcal H_{\rm ph}}
 \le M_\theta e^{M_\theta\|Q\|T}.
 }
-\tag{5.75}
+\tag{5.78}
 \]
 Together with the strong resolvent convergence (5.5), the Trotter--Kato theorem yields
 \[
@@ -2472,7 +2472,7 @@ Together with the strong resolvent convergence (5.5), the Trotter--Kato theorem 
 \longrightarrow0
 \quad\text{for every }f\in\mathcal H_{\rm ph}.
 }
-\tag{5.76}
+\tag{5.79}
 \]
 
 The key cancellation is visible in (5.75): the boundary matrix inverse grows as the offset shrinks, while the boundary residual of the zero-offset resolvent vanishes at the matching rate. The three frequency regimes in Lemma 5.12 control this product uniformly. The result is a uniform semigroup bound and compact-time strong semigroup convergence on the original unweighted Hilbert space.
@@ -2515,7 +2515,7 @@ OO&
 p_{2,-}\dfrac{L_2}{2D_2}
 +p_{2,+}\dfrac{L_3}{D_3}\right).
 \end{array}
-\tag{5.77}
+\tag{5.80}
 \]
 Every entry is strictly positive. Since the capacity coefficient is symmetric in the \(\mu_g\)-weighted inner product, its compression to the kernel is positive definite. This verifies the low-frequency nondegeneracy required in Lemma 5.12 for all four two-interface configurations.
 
