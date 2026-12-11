@@ -2673,7 +2673,7 @@ The two timing tables are distinct benchmark records, not a single matched run s
 | Empirical offset-scan slope | 1.03--1.05 | 1.03--1.05 |
 | Runtime result | No speedup in corrected N=2 run | N=3 timing is protocol-dependent; separate Block Thomas run reaches 2.29x |
 
-The two models provide complementary evidence. N=2 isolates the basic two-interface construction. N=3 demonstrates the same formulation with three independent non-exponential gates and a measured end-to-end speed advantage for the interface-paired Block Thomas implementation. The finite-offset Renewal--FV discrepancy scans for both models are shown in Figure 3.
+The two models provide complementary evidence. N=2 isolates the basic two-interface construction. N=3 demonstrates the same formulation with three independent non-exponential gates and a measured end-to-end speed advantage for the interface-paired Block Thomas implementation. The finite-offset Renewal--FV discrepancy scans for both models are shown in Figure 3. The operator-norm estimate in Theorem 5.1 is (O(\sqrt{\epsilon})), whereas the empirical slopes in Table 6.4 are measured for selected stacked probe observables. These are different error quantities: the theorem controls the worst-case action on the full Hilbert space, while the numerical scan samples a fixed finite set of smooth resolvent probes. The observed first-order slope therefore characterizes these observables and does not change the general operator-norm rate.
 
 The calculations retain the full joint gate-state and age-state dimensions. Their purpose is to validate the interface Renewal reduction in non-Markovian multilayer diffusion, not to claim removal of the exponential gate-configuration factor.
 
