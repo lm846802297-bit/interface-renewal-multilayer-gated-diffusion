@@ -526,7 +526,7 @@ materials provide the audit trail, data, code, and validation records.
 ## Frozen source
 
 - Repository: https://github.com/lm846802297-bit/interface-renewal-multilayer-gated-diffusion
-- Source branch at freeze: main
+- Source branch at freeze: {SOURCE_BRANCH}
 - Frozen source commit: {SOURCE_COMMIT}
 - Authoritative Markdown: {SOURCE_PATH}
 - Generated TeX: paper.tex
@@ -577,7 +577,7 @@ No physical transport simulations were rerun for this typesetting build.
     pointer = f"""AUTHORITATIVE MANUSCRIPT SOURCE
 
 Repository: lm846802297-bit/interface-renewal-multilayer-gated-diffusion
-Source branch at freeze: main
+Source branch at freeze: {SOURCE_BRANCH}
 Frozen commit: {SOURCE_COMMIT}
 Path: {SOURCE_PATH}
 Git blob: {SOURCE_BLOB_SHA1}
