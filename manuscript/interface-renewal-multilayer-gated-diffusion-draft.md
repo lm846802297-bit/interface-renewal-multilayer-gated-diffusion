@@ -654,13 +654,26 @@ The energy identity and phase dissipativity give
 \qquad \sigma=\operatorname{Re}s.
 \tag{5.11}
 \]
-For \(s\in K\), set \(\sigma_K=\inf_{s\in K}\operatorname{Re}s>0\) and \(S_K=\sup_{s\in K}|s|\). Substituting (5.10) into (5.11), and applying Young's inequality to \(\sqrt\epsilon XF\), \(\sqrt\epsilon YF\), and \(\sqrt\epsilon XY\), gives
+For \(s\in K\), set \(\sigma_K=\inf_{s\in K}\operatorname{Re}s>0\) and \(S_K=\sup_{s\in K}|s|\). Equation (5.10) gives \(Z\le C_K(F+X)\), so the boundary term in (5.11) is bounded by
 \[
-\sigma_KX^2+Y^2
-\le XF+\delta(X^2+Y^2)+C_{\delta,K}\epsilon F^2
-+C_K\epsilon X^2.
+C_K\sqrt{\epsilon}(X+Y)(F+X)
+=C_K\sqrt{\epsilon}XF
++C_K\sqrt{\epsilon}YF
++C_K\sqrt{\epsilon}X^2
++C_K\sqrt{\epsilon}XY.
 \]
-Choose \(\delta<\frac14\min(\sigma_K,1)\), then choose \(\epsilon_0(K,N,D,Q)\) so that the final \(C_K\epsilon X^2\) term is absorbed. It follows that
+For any fixed sufficiently small \(\delta>0\), Young's inequality gives
+\[
+\begin{aligned}
+C_K\sqrt{\epsilon}XF
+&\le \delta X^2+C_{\delta,K}\epsilon F^2,\\
+C_K\sqrt{\epsilon}YF
+&\le \delta Y^2+C_{\delta,K}\epsilon F^2,\\
+C_K\sqrt{\epsilon}XY
+&\le \delta Y^2+C_{\delta,K}\epsilon X^2.
+\end{aligned}
+\]
+The remaining pure term \(C_K\sqrt{\epsilon}X^2\) is absorbed directly into \(\sigma_KX^2\) by choosing \(\epsilon\) sufficiently small. The \(C_{\delta,K}\epsilon X^2\) term from the mixed product is absorbed at the same time. Taking \(2\delta<\frac14\min(\sigma_K,1)\) and then fixing \(\epsilon_0(K,N,D,Q)\) leaves positive coefficients on both \(X^2\) and \(Y^2\). The term \(XF\) is then handled by one final Young inequality, yielding
 \[
 X+Y\le C_{K,N,D,Q}F,
 \qquad 0<\epsilon<\epsilon_0,\quad s\in K.
@@ -1432,7 +1445,21 @@ T_\sharp F=\mathscr A_\sharp F+KF,
 \qquad
 (\mathscr A_\sharp F)_{\mathbf g}=A_{\mathbf g,\sharp}F_{\mathbf g}.
 \]
-Set \(\mathscr C_\sharp=\bigoplus_{\mathbf g}\mathscr C_{\mathbf g,\sharp}\). The tensor-product construction makes \(\mathscr C_\sharp\) a core for \(T_\sharp\) and for the spatial direct-sum generator \(\mathscr A_\sharp\). It is also a core for \(\mathcal L_N\): choose a dense common spatial class \(\mathcal V_\sharp\subset\bigcap_{\mathbf g}D(A_{\mathbf g,\sharp})\), then \(\mathcal V_\sharp\odot\mathcal C_{\rm age}\) is a core for the age generator and is contained in \(\mathscr C_\sharp\). At zero offset one may take smooth functions supported away from all interfaces; at finite offset the finitely many boundary evaluation constraints can be imposed by local smooth corrections on arbitrarily small intervals, preserving density in \(L^2(\nu_\epsilon)\). Thus \(\mathscr C_\sharp\) is a common core for both partial generators and the interlaced generator.
+Set \(\mathscr C_\sharp=\bigoplus_{\mathbf g}\mathscr C_{\mathbf g,\sharp}\). The tensor-product construction makes \(\mathscr C_\sharp\) a core for \(T_\sharp\) and for the spatial direct-sum generator \(\mathscr A_\sharp\). To see explicitly that it is a core for \(\mathcal L_N\) as well, choose a common spatial class for all configurations. At zero offset let
+\[
+\mathcal V_0=\bigoplus_{j=1}^{N+1}C_c^\infty(I_j).
+\]
+For fixed \(\epsilon>0\), let
+\[
+\mathcal V_\epsilon
+=\bigoplus_{j=1}^{N+1}
+C_c^\infty\!\left(I_j\setminus
+\{a_r-\epsilon,a_r,a_r+\epsilon:1\le r\le N\}\right).
+\]
+Each class is dense in its corresponding spatial \(L^2(\nu_\sharp)\) space, since only finitely many points are removed and \(\nu_\sharp\) is absolutely continuous with positive density almost everywhere. Its functions vanish in neighborhoods of every interface and every restart point, so they satisfy all boundary evaluation conditions for every gate configuration. Hence
+\(\mathcal V_\sharp\subseteq\bigcap_{\mathbf g}D(A_{\mathbf g,\sharp})\).
+Since \(\mathcal C_{\rm age}\) is a core for \(K\), the tensor class
+\(\mathcal V_\sharp\odot\mathcal C_{\rm age}\) is a core for \(\mathcal L_N\) and is contained in \(\mathscr C_\sharp\). Thus \(\mathscr C_\sharp\) is a common core for both partial generators and the interlaced generator.
 
 The joint reset-gain operator is
 \[
@@ -1442,8 +1469,27 @@ The joint reset-gain operator is
 F_{\mathbf g^{(r)}}(\mathbf a^{(r\to0)}).
 \tag{5.51}
 \]
-The trace argument for (5.47) now uses the contraction semigroup
-\(S_{\mathbf g,\sharp}(t)\otimes K_{\widehat r,\mathbf g}(t)\) on the spatial and remaining-age variables. Its norm is at most one for both \(\sharp=0\) and \(\sharp=\epsilon\). Consequently,
+For clarity, the spatial factor in the age-zero trace formula can be displayed explicitly. Fix \(r\), put \(G=(\lambda-T_{\mathbf g,\sharp})F\), and define
+\(\iota_{r,t}G(x,\widehat{\mathbf a})=G(x,\widehat{\mathbf a},a_r=t)\).
+Evaluating the no-switch resolvent characteristic at \(a_r=0\) gives
+\[
+\gamma_{r,\mathbf g}F
+=\int_0^\infty e^{-\lambda t}\Psi_{r,g_r}(t)
+\bigl(S_{\mathbf g,\sharp}(t)\otimes K_{\widehat r,\mathbf g}(t)\bigr)
+\iota_{r,t}G\,dt.
+\tag{5.52a}
+\]
+Both factors in this tensor semigroup are contractions: the spatial factor is contractive on \(L^2(\nu_\sharp)\) by invariance of \(\nu_\sharp\), and the remaining-age factor is contractive on \(L^2(\Pi_{\widehat r})\). Since
+\(d\Pi_{r,g_r}(t)=\Psi_{r,g_r}(t)\,dt/M_r\), Cauchy--Schwarz gives
+\[
+\|\gamma_{r,\mathbf g}F\|_{L^2(\nu_\sharp\otimes\Pi_{\widehat r})}
+\le
+\left(M_r\int_0^\infty e^{-2\lambda t}
+\Psi_{r,g_r}(t)\,dt\right)^{1/2}
+\|G\|_{L^2(\nu_\sharp\otimes\Pi_{\mathbf g})}.
+\tag{5.52b}
+\]
+The right-hand constant is independent of \(\sharp\), because both spatial semigroups are contractions in their own invariant spaces. Summing over \(r\) exactly as in (5.49) therefore yields the same bound for both offsets. Consequently,
 \[
 \boxed{
 \|B(\lambda-T_\sharp)^{-1}\|
@@ -2082,34 +2128,87 @@ M_{\mathbf g,\epsilon}(0)=\epsilon L_{\mathbf g},
 The graph of boundary vertices is a forest because the physical medium is one-dimensional. Hence there are positive weights \(\mu_v\), unique up to one factor on each connected component, such that
 \(\mu_v\omega_{v,e}=\mu_w\omega_{w,e}\) on every internal edge. In the weighted inner product with weights \(\mu_v\), \(L_{\mathbf g}\) is self-adjoint and nonnegative, with kernel consisting of vectors constant on each connected component.
 
-For \(u_0=(s-A_{\mathbf g,0})^{-1}f\), the open continuity rows already hold. The Taylor identities (5.7)--(5.8) show
+For \(u_0=(s-A_{\mathbf g,0})^{-1}f\), the open continuity rows already hold. The self-adjoint nonpositive operator \(A_{\mathbf g,0}\) has, uniformly on \(\Sigma_{\pi-\theta}\),
+\[
+\begin{aligned}
+\|(s-A_{\mathbf g,0})^{-1}\|&\le C_\theta |s|^{-1},\\
+\|(-A_{\mathbf g,0})^{1/2}(s-A_{\mathbf g,0})^{-1}\|
+&\le C_\theta |s|^{-1/2},\\
+\|A_{\mathbf g,0}(s-A_{\mathbf g,0})^{-1}\|
+&\le C_\theta.
+\end{aligned}
+\tag{5.75a}
+\]
+The last estimate and the edgewise equation
+\(D_j u_{0,j}''=su_{0,j}-f_j\) imply
+\(\|u_0''\|_{L^2(\bigsqcup I_j)}\le C_\theta\|f\|_2\).
+The zero-offset boundary conditions remove the first-order Taylor terms: at a closed interface the one-sided derivatives vanish, while at an open interface
+\[
+p_{r,-}u_{0,-}'(a_r^-)-p_{r,+}u_{0,+}'(a_r^+)=0
+\]
+by flux matching and (2.1). The integral Taylor remainder satisfies
+\[
+\left|u(a)-u(a-\epsilon)-\epsilon u'(a^-)\right|
+\le \frac{\epsilon^{3/2}}{\sqrt3}
+\|u''\|_{L^2(a-\epsilon,a)},
+\]
+with the analogous right-side estimate. Consequently,
 \[
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
-\le C\epsilon^{3/2}
+\le C_\theta\epsilon^{3/2}.
+\tag{5.75b}
 \]
-throughout the sector. Here the constant-mode part of the zero-offset resolvent is annihilated exactly by \(B_{\mathbf g,\epsilon}\); on the orthogonal complement of the componentwise constants, the zero-offset diffusion operator has a positive spectral gap. The identity
-\(u_0''=D^{-1}(su_0-f)\), together with the sectorial bound for \(s(s-A_{\mathbf g,0})^{-1}\), gives the uniform \(H^2\)-remainder estimate needed in (5.7)--(5.8). For high frequencies, the one-dimensional Green-kernel estimate
+For the complementary high-frequency estimate, the one-dimensional trace inequality on each fixed edge gives
+\[
+|v(x)|^2\le C\bigl(\|v\|_{L^2(I_j)}
+\|v'\|_{L^2(I_j)}+\|v\|_{L^2(I_j)}^2\bigr),
+\qquad x\in\overline I_j.
+\]
+Applying this to \(v=(s-A_{\mathbf g,0})^{-1}f\) and using the first two bounds in (5.75a) yields
 \[
 \sup_{x\in\overline I_j}
 \|\delta_x(s-A_{\mathbf g,0})^{-1}\|_{L^2\to\mathbb C}
-\le C|s|^{-3/4}
+\le C_\theta |s|^{-3/4},
+\qquad |s|\ge s_*.
 \]
-controls every boundary and restart-point evaluation in \(B_{\mathbf g,\epsilon}\). Thus
+Since each row of \(B_{\mathbf g,\epsilon}\) is a fixed finite linear combination of endpoint and restart-point evaluations, this gives the second bound and hence
 \[
+\boxed{
 \|B_{\mathbf g,\epsilon}(s-A_{\mathbf g,0})^{-1}\|
-\le C\min\{\epsilon^{3/2},|s|^{-3/4}\}.
+\le C_\theta\min\{\epsilon^{3/2},|s|^{-3/4}\}.
+}
 \tag{5.75}
 \]
-The homogeneous boundary Poisson operator satisfies
+The homogeneous boundary Poisson operator has a complementary high-frequency estimate. On an edge \(e=(v,w)\) of length \(\ell_e\), its homogeneous solution is
 \[
+u_e(x)=c_v\frac{\sinh(k_e(\ell_e-x))}{\sinh(k_e\ell_e)}
++c_w\frac{\sinh(k_ex)}{\sinh(k_e\ell_e)},
+\qquad k_e=\sqrt{s/D_e}.
+\]
+For \(s\in\Sigma_{\pi-\theta}\), \(\operatorname{Re}k_e\ge c_\theta|k_e|\). Choose \(s_*\) so that \(|k_e|\ell_e\ge1\) on every edge whenever \(|s|\ge s_*\). The two hyperbolic quotients are then bounded respectively by
+\(C_\theta e^{-c_\theta|k_e|x}\) and
+\(C_\theta e^{-c_\theta|k_e|(\ell_e-x)}\). Thus
+\[
+\int_0^{\ell_e}|u_e(x)|^2\,dx
+\le C_\theta |k_e|^{-1}(|c_v|^2+|c_w|^2).
+\]
+The analogous one-ended formula with a reflecting outer endpoint has the same bound. Summing over the finitely many edges gives
+\[
+\|\Phi_{\mathbf g}(s)c\|_{L^2}^2
+\le C_\theta |s|^{-1/2}
+\|c\|_{\mathbb C^{m_{\mathbf g}}}^2.
+\]
+For bounded \(|s|\le s_*\), the edge solutions and their \(s=0\) limits are uniformly bounded on the compact frequency set. Therefore
+\[
+\boxed{
 \|\Phi_{\mathbf g}(s)\|_{\mathbb C^{m_{\mathbf g}}\to L^2}
-\le C
+\le C_\theta
 \begin{cases}
 1,& |s|\le s_*,\\
 |s|^{-1/4},& |s|\ge s_*.
 \end{cases}
+}
 \tag{5.76}
-\]
 
 **Lemma 5.12 (Boundary-matrix scaling).**
 For every \(0<\theta<\pi/2\), there are \(\epsilon_0>0\), \(C_\theta<\infty\), and fixed frequencies \(0<s_0<s_*\), independent of the gate configuration, such that \(M_{\mathbf g,\epsilon}(s)\) is invertible for \(0<\epsilon\le\epsilon_0\), \(s\in\Sigma_{\pi-\theta}\), and
