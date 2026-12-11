@@ -1,0 +1,338 @@
+{
+  "package": "interface-renewal-submission-package-20261211-r9.zip",
+  "source": {
+    "repository": "lm846802297-bit/interface-renewal-multilayer-gated-diffusion",
+    "source_branch": "revision/jpa-editorial-cleanup-20261211",
+    "source_branch_head_at_freeze": "684f457669d2d959c4fcee0a6bbff239f5545f72",
+    "source_commit": "684f457669d2d959c4fcee0a6bbff239f5545f72",
+    "source_path": "manuscript/interface-renewal-multilayer-gated-diffusion-draft.md",
+    "source_git_blob_sha1": "a14e1669c391181c88128de652cf906a9c72c43f",
+    "build_branch_head": "469238392367622ae8dd16a0f994ca36461a0528"
+  },
+  "source_markdown": {
+    "path": "manuscript/interface-renewal-multilayer-gated-diffusion-draft.md",
+    "bytes": 163736,
+    "sha256": "6235129901207dbe96db261e50222ac9243a8574b4db497fa66ba4513bb30b0c",
+    "git_blob_sha1": "a14e1669c391181c88128de652cf906a9c72c43f"
+  },
+  "manuscript_metadata": {
+    "authors": [
+      {
+        "name": "Ming Li",
+        "affiliation": "School of Physics, Beihang University, Beijing 102206, China",
+        "orcid": "0009-0007-7322-010X",
+        "orcid_url": "https://orcid.org/0009-0007-7322-010X"
+      }
+    ]
+  },
+  "previous_external_review_r2": {
+    "filename": "interface-renewal-external-review-support-20261210-r2.zip",
+    "bytes": 1676424,
+    "sha256": "ceca1438da3654c0ea9613dec1a4c1f41d81aff9bccc80900bdd6d45ad8fbddf"
+  },
+  "build": {
+    "timestamp_utc": "2026-12-11T10:08:19.576542+00:00",
+    "source_date_epoch": 1796977045,
+    "runner": "ubuntu24",
+    "runner_image_version": "20261129.29.1",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "cpu_count": 4,
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "pandoc": "pandoc 3.1.3",
+    "xelatex": "XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)",
+    "latexmk": "Latexmk, John Collins, 31 Jan. 2024. Version 4.83",
+    "pdfinfo": "pdfinfo version 24.02.0",
+    "build_command": "python3 scripts/build_submission_package.py",
+    "build_tool": {
+      "path": "supplementary/build-tools/build_submission_package.py",
+      "sha256": "5723a7f5a2f2259c73aeb6eedba1725bd513375c0a152c85c5c396fb8a346ae1",
+      "git_blob_sha1": "568f24066057cb27a4f3763826c4718cefa2e15a"
+    },
+    "workflow": {
+      "path": "supplementary/build-tools/build-submission-package.yml",
+      "sha256": "ed40c7c5e13412b0a973ccfc6d79e5469a212dbb1531eff615adf020f2d45c93",
+      "git_blob_sha1": "4391b2b291e8052939f75f2edb7416b58747400a"
+    },
+    "pandoc_command": [
+      "pandoc",
+      "--from=markdown+raw_tex+tex_math_dollars+tex_math_single_backslash+pipe_tables+fenced_code_blocks",
+      "--to=latex",
+      "--standalone",
+      "--shift-heading-level-by=-1",
+      "--metadata=title=Single-Particle Transport through Multilayer Media with Multiple Stochastic Gates: An Interface Renewal Formulation",
+      "--variable=documentclass:article",
+      "--variable=papersize:a4",
+      "--variable=fontsize:12pt",
+      "--variable=geometry:margin=1in",
+      "--variable=mainfont:Latin Modern Roman",
+      "--variable=monofont:Latin Modern Mono",
+      "--variable=linestretch:1.15",
+      "--variable=colorlinks:true",
+      "--variable=linkcolor:blue",
+      "--variable=urlcolor:blue",
+      "--include-in-header=header.tex",
+      "--output=paper.tex",
+      "paper_build.md"
+    ],
+    "latexmk_command": [
+      "latexmk",
+      "-xelatex",
+      "-interaction=nonstopmode",
+      "-halt-on-error",
+      "-file-line-error",
+      "paper.tex"
+    ],
+    "typesetting_transforms": [
+      "Used the first Markdown H1 as document metadata.",
+      "Shifted remaining Markdown heading levels by one to retain section hierarchy.",
+      "Inserted blank-line boundaries before the two frozen section headings that otherwise remained attached to preceding paragraphs.",
+      "Added Ming Li, Beihang University affiliation, and ORCID to the submission title page without changing the frozen Markdown.",
+      "Used texorpdfstring for the Section 3 heading to keep the PDF bookmark free of math-mode tokens.",
+      "Inserted a legal line-break opportunity in the narrow Model / interface table header.",
+      "Rendered the prose question box as a framed parbox instead of a minipage inside math mode.",
+      "Reflowed the zero-offset domain boundary conditions into aligned rows within the text width.",
+      "Inserted a paragraph break after the edgewise-domain display to separate its explanatory prose.",
+      "Started the expanded related-work paragraph and comparison table on a fresh page to keep the table together.",
+      "Added needspace guards before the Conclusion and Code/data availability headings and started References on a fresh page.",
+      "Enabled URL line breaking with xurl so long DOI and repository links remain inside the text block.",
+      "Converted the manuscript's eleven Figure 1-11 descriptions into formal vector-figure floats."
+    ],
+    "physical_transport_simulations_rerun": false
+  },
+  "outputs": {
+    "paper_tex": {
+      "path": "paper.tex",
+      "bytes": 177532,
+      "sha256": "b22a52260ad64d1834c3177d3b916d5f6bb6facba5e2a6ab8426ddeece4baf76"
+    },
+    "paper_pdf": {
+      "path": "paper.pdf",
+      "bytes": 469256,
+      "sha256": "728f0ddcf3972c91ebf95156b4e3db00e41173d28c97d84e3686c139679bf43b",
+      "pages": 69
+    },
+    "source_repository_archive": {
+      "path": "supplementary/source-repository-684f457669d2.tar.gz",
+      "bytes": 3744405,
+      "sha256": "606ac982bde86588d4aa47873dd40fd1d883dbf624cc5708c0690b55609e9c75"
+    },
+    "formal_figures": [
+      {
+        "path": "manuscript/figures/figure01_renewal_architecture.pdf",
+        "bytes": 16498,
+        "sha256": "cc89ffbd912f31fb8b83e9872d2cd986257215052ed47461601b836100cde34f",
+        "expected_sha256": "cc89ffbd912f31fb8b83e9872d2cd986257215052ed47461601b836100cde34f",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure01_renewal_architecture.png",
+        "bytes": 83651,
+        "sha256": "9ded0ea025f6413c31399f7207d45e05733fcbd28718c227b78ee3d0402fe05f",
+        "expected_sha256": "9ded0ea025f6413c31399f7207d45e05733fcbd28718c227b78ee3d0402fe05f",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure02_spatial_age_unknown_counts.pdf",
+        "bytes": 14718,
+        "sha256": "ef4f337d597faf0b7750753e9132899a642ec691ca7c289c1998e14d6ec922b1",
+        "expected_sha256": "ef4f337d597faf0b7750753e9132899a642ec691ca7c289c1998e14d6ec922b1",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure02_spatial_age_unknown_counts.png",
+        "bytes": 108753,
+        "sha256": "8b78cfa53d84dbe4000b143c885603669c415ae23a357bdeab60dc2156b0dc17",
+        "expected_sha256": "8b78cfa53d84dbe4000b143c885603669c415ae23a357bdeab60dc2156b0dc17",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure03_finite_offset_discrepancy.pdf",
+        "bytes": 20244,
+        "sha256": "85eabfb39d1d4df8b6cb3f11869fba7b9ce3cee1c16761a49907cfb944a84f49",
+        "expected_sha256": "85eabfb39d1d4df8b6cb3f11869fba7b9ce3cee1c16761a49907cfb944a84f49",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure03_finite_offset_discrepancy.png",
+        "bytes": 169096,
+        "sha256": "e19d0fd5d16060d8be6a4aaea0c0997e20f76c6319c92d4cedb74c867d480979",
+        "expected_sha256": "e19d0fd5d16060d8be6a4aaea0c0997e20f76c6319c92d4cedb74c867d480979",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure04_runtime_benchmarks.pdf",
+        "bytes": 17551,
+        "sha256": "d8b7af6f147fcc0303e236bd786d38822c9cb532d65b160decf168859fb036eb",
+        "expected_sha256": "d8b7af6f147fcc0303e236bd786d38822c9cb532d65b160decf168859fb036eb",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure04_runtime_benchmarks.png",
+        "bytes": 175422,
+        "sha256": "e1c292c245a170ebaecd4ca41f936c1fb3e13bfbb1e333e8e77b7a3b7efc200f",
+        "expected_sha256": "e1c292c245a170ebaecd4ca41f936c1fb3e13bfbb1e333e8e77b7a3b7efc200f",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure05_stationary_gate_configurations.pdf",
+        "bytes": 12985,
+        "sha256": "aec152cf2ef26681323a3c7e976657d0a7041efd98f1714e0de636c726ebd7b2",
+        "expected_sha256": "aec152cf2ef26681323a3c7e976657d0a7041efd98f1714e0de636c726ebd7b2",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure05_stationary_gate_configurations.png",
+        "bytes": 94311,
+        "sha256": "3a89d0727ca7ddeeafca33befe9eb7c94fb66687bc8ff3d1336e94e0bdae72ca",
+        "expected_sha256": "3a89d0727ca7ddeeafca33befe9eb7c94fb66687bc8ff3d1336e94e0bdae72ca",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure06_interface_restart_statistics.pdf",
+        "bytes": 16140,
+        "sha256": "c9ddf87d4e228f49f78c5fbd473d34471d1a1112eaae9f920c09321e71933357",
+        "expected_sha256": "c9ddf87d4e228f49f78c5fbd473d34471d1a1112eaae9f920c09321e71933357",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure06_interface_restart_statistics.png",
+        "bytes": 107052,
+        "sha256": "9f830110d8e9d4c81f36a18a2b71227551969ca3a8fb8fca0544ba3adc12337b",
+        "expected_sha256": "9f830110d8e9d4c81f36a18a2b71227551969ca3a8fb8fca0544ba3adc12337b",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/layer_occupation_shares.pdf",
+        "bytes": 21219,
+        "sha256": "c54c4f1cea6f61774a2a0384f8ccc94678fb34731bda83dafd35a54317222738",
+        "expected_sha256": "c54c4f1cea6f61774a2a0384f8ccc94678fb34731bda83dafd35a54317222738",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/layer_occupation_shares.png",
+        "bytes": 111423,
+        "sha256": "bff5a249b4020a93f9b5eea0daaf510b8323de54ee8eb1d04ae6c1d3fb7ff7aa",
+        "expected_sha256": "bff5a249b4020a93f9b5eea0daaf510b8323de54ee8eb1d04ae6c1d3fb7ff7aa",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/transient_layer_occupation.pdf",
+        "bytes": 23292,
+        "sha256": "2af598ec3422b982de6faa7aadd161a93bdc79602cb48954c203ba20facb3069",
+        "expected_sha256": "2af598ec3422b982de6faa7aadd161a93bdc79602cb48954c203ba20facb3069",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/transient_layer_occupation.png",
+        "bytes": 168947,
+        "sha256": "8ee981ad032bec24bf57ec8068aa9b2beddbbd3f454504db215765fce4535c0a",
+        "expected_sha256": "8ee981ad032bec24bf57ec8068aa9b2beddbbd3f454504db215765fce4535c0a",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/n3_initial_gate_configuration.pdf",
+        "bytes": 18915,
+        "sha256": "c4887bfc897d98ff34118ff33ff4b16f01e46d5e37f730af9ca901d132333e38",
+        "expected_sha256": "c4887bfc897d98ff34118ff33ff4b16f01e46d5e37f730af9ca901d132333e38",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/n3_initial_gate_configuration.png",
+        "bytes": 82966,
+        "sha256": "7ce5bf45ed3c76347b6871e50b411087cbc6be0ca90421dd249cb7c2bf331196",
+        "expected_sha256": "7ce5bf45ed3c76347b6871e50b411087cbc6be0ca90421dd249cb7c2bf331196",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/n3_age4_convergence.pdf",
+        "bytes": 24100,
+        "sha256": "ac479b25c977da3a003526cff6955a68e2f006883fbec9f410094fd9da4ca985",
+        "expected_sha256": "ac479b25c977da3a003526cff6955a68e2f006883fbec9f410094fd9da4ca985",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/n3_age4_convergence.png",
+        "bytes": 335723,
+        "sha256": "b2f7b16926781f913d8abe706d85462652d85251f9adae97fec7507c58c468a4",
+        "expected_sha256": "b2f7b16926781f913d8abe706d85462652d85251f9adae97fec7507c58c468a4",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure11_matched_mean_continuous_clocks.pdf",
+        "bytes": 15921,
+        "sha256": "5d9d10d8eea8455214a28f9b4bd6c9b2621829036c6fea59f5cfa432e1af7b9c",
+        "expected_sha256": "5d9d10d8eea8455214a28f9b4bd6c9b2621829036c6fea59f5cfa432e1af7b9c",
+        "verified": true
+      },
+      {
+        "path": "manuscript/figures/figure11_matched_mean_continuous_clocks.png",
+        "bytes": 104914,
+        "sha256": "9176c80d218963649ee74619039f5af140485beec2ab2d27ae1a42302cf01e92",
+        "expected_sha256": "9176c80d218963649ee74619039f5af140485beec2ab2d27ae1a42302cf01e92",
+        "verified": true
+      }
+    ],
+    "figure_pdf_page_checks": [
+      {
+        "path": "manuscript/figures/figure01_renewal_architecture.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/figure02_spatial_age_unknown_counts.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/figure03_finite_offset_discrepancy.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/figure04_runtime_benchmarks.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/figure05_stationary_gate_configurations.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/figure06_interface_restart_statistics.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/layer_occupation_shares.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/transient_layer_occupation.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/n3_initial_gate_configuration.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/n3_age4_convergence.pdf",
+        "pages": 1
+      },
+      {
+        "path": "manuscript/figures/figure11_matched_mean_continuous_clocks.pdf",
+        "pages": 1
+      }
+    ]
+  },
+  "validation": {
+    "source_blob_matches_frozen_commit": true,
+    "source_markdown_hash_recorded": true,
+    "formal_figure_pdf_png_hashes_match": true,
+    "formal_figure_pdf_pages": "11/11 single-page",
+    "pdf_text_checks": [
+      "title",
+      "Abstract",
+      "References",
+      "Figure 1",
+      "Figure 11"
+    ],
+    "manuscript_pdf_pages": 69
+  }
+}
