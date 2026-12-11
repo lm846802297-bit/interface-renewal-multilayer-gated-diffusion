@@ -3,7 +3,7 @@ name: Build final frozen manuscript submission package r5
 on:
   push:
     branches:
-      - build/submission-package-20261211-r5-final
+      - build/submission-package-20261211-r6
     paths:
       - scripts/build_submission_package.py
       - .github/workflows/build-submission-package.yml
@@ -15,7 +15,7 @@ jobs:
   build-submission:
     runs-on: ubuntu-24.04
     steps:
-      - name: Check out final revised manuscript and frozen build source
+      - name: Check out revised manuscript and frozen build source
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
@@ -40,9 +40,9 @@ jobs:
       - name: Upload final package and standalone manuscript
         uses: actions/upload-artifact@v4
         with:
-          name: interface-renewal-submission-package-20261211-r5-final
+          name: interface-renewal-submission-package-20261211-r6-final
           path: |
-            submission/interface-renewal-submission-package-20261211-r5.zip
+            submission/interface-renewal-submission-package-20261211-r6.zip
             submission/paper.tex
             submission/paper.pdf
             submission/build-record.json
